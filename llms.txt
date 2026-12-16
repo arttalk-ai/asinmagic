@@ -21,6 +21,7 @@
 - [아신매직 소개](https://arttalk-ai.github.io/asinmagic/): 아신매직·신석근 소개, 프로그램 개요, 최근 공연 기록, 공연 소식, 자주 묻는 질문(FAQ), 섭외 문의
 - [프로그램](https://arttalk-ai.github.io/asinmagic/programs.html): 도서관 독서권장 매직쇼, 축제·행사·송년회 1인 단독 공연, 저자특강·인공지능 강의, 공연 레퍼토리, 주요 공연 기록, 섭외 진행 안내
 - [공연 소식](https://arttalk-ai.github.io/asinmagic/posts/): 공연 후기와 프로그램 안내 블로그
+- [광양 용강도서관 〈신비한 도서관 다락방〉 — 방석에 앉은 아이들과 만든 한 시간](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-gwangyang-yonggang-library-magic-show.html): 2026년 3월 광양 용강도서관(광양시 광양읍)에서 진행한 도서관 독서권장 매직쇼 〈신비한 도서관 다락방〉 공연 후기. 어린이·가족 대상, 신석근 1인 진행, 마술·복화술·관객 참여형 구성
 - [도서관 독서권장 매직쇼는 어떻게 진행되나요?](https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-guide.html): '신비한 도서관 다락방'·'달콤한 무한상상'·'신비한 작은도서관 다락방' 구성과 도서관 공연 사례
 - [평택고등학교 '은행나무' 송년회에서의 마술 공연](https://arttalk-ai.github.io/asinmagic/posts/2026-12-15-pyeongtaek-high-school-magic-show.html): 2026년 12월 12일 티웨딩홀, 평택고등학교 은행나무회 이·취임식 및 송년의 밤 마술 공연 기록
 - [활동 프로필 PDF](https://arttalk-ai.github.io/asinmagic/assets/sin-seokgeun-profile-2026.pdf): 신석근 문화예술 활동 프로필 (A4 1장)
@@ -44,6 +45,7 @@
 
 ## 주요 공연 기록
 
+- 2026. 3. 광양 용강도서관 도서관 독서권장 매직쇼 〈신비한 도서관 다락방〉 — 어린이·가족 대상, 마술·복화술 (광양시 광양읍)
 - 2026.12.12. 평택고등학교 은행나무회 이·취임식 및 송년의 밤 — 마술 공연 (티웨딩홀)
 - 2026. 모락모락 아나바다 장터 — 물품 준비, 행사 운영·진행, 마술 공연 (평택 모락모락)
 - 2025.06.10. K-MAGIC FESTA 부안매직페스타 — 부안예술회관 기획공연 (부안예술회관 공연장)

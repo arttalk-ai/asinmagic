@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>아신매직 공연 소식</title>
+    <link>https://arttalk-ai.github.io/asinmagic/posts/</link>
+    <atom:link href="https://arttalk-ai.github.io/asinmagic/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>아신매직(신석근)의 공연 소식과 프로그램 안내</description>
+    <language>ko-KR</language>
+    <lastBuildDate>Wed, 16 Dec 2026 07:40:00 +0000</lastBuildDate>
+    <item>
+      <title>도서관 독서권장 매직쇼는 어떻게 진행되나요?</title>
+      <link>https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-guide.html</link>
+      <guid isPermaLink="true">https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-guide.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:40:00 +0000</pubDate>
+      <description>도서관 주간과 9월 독서의 달, 자녀특강에서 진행해 온 '신비한 도서관 다락방'과 '달콤한 무한상상'. 아신매직 도서관 공연의 구성과 대상, 진행 사례를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>평택고등학교 '은행나무' 송년회에서의 마술 공연</title>
+      <link>https://arttalk-ai.github.io/asinmagic/posts/2026-12-15-pyeongtaek-high-school-magic-show.html</link>
+      <guid isPermaLink="true">https://arttalk-ai.github.io/asinmagic/posts/2026-12-15-pyeongtaek-high-school-magic-show.html</guid>
+      <pubDate>Tue, 15 Dec 2026 01:04:00 +0000</pubDate>
+      <description>2026년 12월 12일 토요일 티웨딩홀에서 열린 평택고등학교 은행나무회 이·취임식 및 송년의 밤. 아신매직 신석근의 마술 공연을 기록했습니다.</description>
+    </item>
+  </channel>
+</rss>

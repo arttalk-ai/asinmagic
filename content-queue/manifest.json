@@ -78,42 +78,48 @@
       "source": "https://blog.naver.com/soopsoc/223716363082",
       "title": "이천 마장도서관 독서문화행사 — 어린이를 위한 도서관 매직쇼",
       "scheduled": "12/21 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "224171637079",
       "source": "https://blog.naver.com/soopsoc/224171637079",
       "title": "평택 억새축제 마술공연 — 가을 야외 문화행사 공연 사례",
       "scheduled": "12/21 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "223716269381",
       "source": "https://blog.naver.com/soopsoc/223716269381",
       "title": "성모유치원 마술공연 — 유아 눈높이 문화예술 프로그램",
       "scheduled": "12/21 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "224171722232",
       "source": "https://blog.naver.com/soopsoc/224171722232",
       "title": "평택 진위도서관 마술공연 — 지역 도서관 어린이 문화행사",
       "scheduled": "12/22 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "224171614645",
       "source": "https://blog.naver.com/soopsoc/224171614645",
       "title": "광명교육청 문화예술공연 — 마술과 함께하는 음악여행",
       "scheduled": "12/22 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "223716244832",
       "source": "https://blog.naver.com/soopsoc/223716244832",
       "title": "한별어린이집 어린이 매직쇼 — 보육기관 공연 사례",
       "scheduled": "12/22 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-19: 공개 네이버 원본 PC/모바일 URL 모두 웹 조회에서 접근 불가(Internal Error). 원문·원본 사진 미확보; 접근 차단 우회 없이 재시도 필요."
     },
     {
       "id": "224142425040",

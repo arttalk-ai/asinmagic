@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "224330004880",
+      "source": "https://blog.naver.com/soopsoc/224330004880",
+      "title": "아산 어린이날 행사 마술공연 — 가족이 함께 즐기는 야외 매직쇼",
+      "scheduled": "12/18 09:00",
+      "status": "published",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-asan-childrens-day.html"
+    },
+    {
+      "id": "223716371914",
+      "source": "https://blog.naver.com/soopsoc/223716371914",
+      "title": "대구 본리도서관 독서문화행사 — 어린이 독서권장 매직쇼",
+      "scheduled": "12/18 13:00",
+      "status": "published",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-daegu-bonri-library.html"
+    },
+    {
+      "id": "224329989513",
+      "source": "https://blog.naver.com/soopsoc/224329989513",
+      "title": "길리어드코리아 창립 15주년 기업행사 — 맞춤형 마술공연",
+      "scheduled": "12/18 18:00",
+      "status": "published",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gilead-korea-family-day.html"
+    },
+    {
+      "id": "224329964152",
+      "source": "https://blog.naver.com/soopsoc/224329964152",
+      "title": "평택 내리문화공원 수국전시회 — 야외 가족축제 마술공연",
+      "scheduled": "12/19 09:00",
+      "status": "source_ready",
+      "photoCount": 6
+    },
+    {
+      "id": "223716385788",
+      "source": "https://blog.naver.com/soopsoc/223716385788",
+      "title": "장성중앙도서관 어린이 문화프로그램 — 책과 마술이 만나는 공연",
+      "scheduled": "12/19 13:00",
+      "status": "source_ready",
+      "photoCount": 6
+    },
+    {
+      "id": "224329977047",
+      "source": "https://blog.naver.com/soopsoc/224329977047",
+      "title": "어르신 문화행사 마술공연 — 복지기관 관객과 나누는 즐거움",
+      "scheduled": "12/19 18:00",
+      "status": "source_ready",
+      "photoCount": 2
+    },
+    {
+      "id": "224329955042",
+      "source": "https://blog.naver.com/soopsoc/224329955042",
+      "title": "여주 점봉초등학교 찾아가는 마술공연 — 학생 참여형 문화예술교육",
+      "scheduled": "12/20 09:00",
+      "status": "source_ready",
+      "photoCount": 4
+    },
+    {
+      "id": "223716731706",
+      "source": "https://blog.naver.com/soopsoc/223716731706",
+      "title": "광주 일곡도서관 어린이 마술공연 — 독서문화행사 공연 사례",
+      "scheduled": "12/20 13:00",
+      "status": "source_ready",
+      "photoCount": 6
+    },
+    {
+      "id": "224171699330",
+      "source": "https://blog.naver.com/soopsoc/224171699330",
+      "title": "청주 직지 문화축제 마술공연 — 지역문화축제 프로그램 사례",
+      "scheduled": "12/20 18:00",
+      "status": "source_ready",
+      "photoCount": 4
+    },
+    {
+      "id": "223716363082",
+      "source": "https://blog.naver.com/soopsoc/223716363082",
+      "title": "이천 마장도서관 독서문화행사 — 어린이를 위한 도서관 매직쇼",
+      "scheduled": "12/21 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224171637079",
+      "source": "https://blog.naver.com/soopsoc/224171637079",
+      "title": "평택 억새축제 마술공연 — 가을 야외 문화행사 공연 사례",
+      "scheduled": "12/21 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223716269381",
+      "source": "https://blog.naver.com/soopsoc/223716269381",
+      "title": "성모유치원 마술공연 — 유아 눈높이 문화예술 프로그램",
+      "scheduled": "12/21 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "224171722232",
+      "source": "https://blog.naver.com/soopsoc/224171722232",
+      "title": "평택 진위도서관 마술공연 — 지역 도서관 어린이 문화행사",
+      "scheduled": "12/22 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224171614645",
+      "source": "https://blog.naver.com/soopsoc/224171614645",
+      "title": "광명교육청 문화예술공연 — 마술과 함께하는 음악여행",
+      "scheduled": "12/22 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223716244832",
+      "source": "https://blog.naver.com/soopsoc/223716244832",
+      "title": "한별어린이집 어린이 매직쇼 — 보육기관 공연 사례",
+      "scheduled": "12/22 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "224142425040",
+      "source": "https://blog.naver.com/soopsoc/224142425040",
+      "title": "인천 관교어린이도서관 독서권장 매직쇼 — 어린이 도서관 공연",
+      "scheduled": "12/23 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224171607323",
+      "source": "https://blog.naver.com/soopsoc/224171607323",
+      "title": "진도 K 글로벌축제 마술공연 — 지역축제 무대 프로그램",
+      "scheduled": "12/23 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "224118784160",
+      "source": "https://blog.naver.com/soopsoc/224118784160",
+      "title": "장기중학교 문화예술교육 — 인문학과 공연의 결합",
+      "scheduled": "12/23 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "224142421730",
+      "source": "https://blog.naver.com/soopsoc/224142421730",
+      "title": "송정작은도서관 마술공연 — 작은 도서관 문화행사 사례",
+      "scheduled": "12/24 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224142409648",
+      "source": "https://blog.naver.com/soopsoc/224142409648",
+      "title": "나주 영산강축제 — 마술·버블·벌룬 융복합 공연",
+      "scheduled": "12/24 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223716257712",
+      "source": "https://blog.naver.com/soopsoc/223716257712",
+      "title": "청북유치원 마술공연 — 어린이 문화예술체험",
+      "scheduled": "12/24 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223641535574",
+      "source": "https://blog.naver.com/soopsoc/223641535574",
+      "title": "마산 지혜의바다 도서관 마술공연 — 도서관 공간을 활용한 무대",
+      "scheduled": "12/25 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224118779107",
+      "source": "https://blog.naver.com/soopsoc/224118779107",
+      "title": "함평 국향대전 매직쇼 — 지역축제 가족 공연 사례",
+      "scheduled": "12/25 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223641292839",
+      "source": "https://blog.naver.com/soopsoc/223641292839",
+      "title": "진도 뽕할머니 이야기 복화술 — 지역 설화를 공연으로",
+      "scheduled": "12/25 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223450975564",
+      "source": "https://blog.naver.com/soopsoc/223450975564",
+      "title": "평택 지산초록도서관 독서권장 매직쇼 — 달콤한 무한상상",
+      "scheduled": "12/26 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224114104395",
+      "source": "https://blog.naver.com/soopsoc/224114104395",
+      "title": "익산 홀로그램 엑스포 — 신석근 마술사의 홀로그램 매직쇼",
+      "scheduled": "12/26 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223466911193",
+      "source": "https://blog.naver.com/soopsoc/223466911193",
+      "title": "성수도서관 다문화 인식개선 공연 — 문화 다양성을 주제로 한 마술",
+      "scheduled": "12/26 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223450447876",
+      "source": "https://blog.naver.com/soopsoc/223450447876",
+      "title": "경북 영양도서관 독서권장 마술공연 — 달콤한 무한상상",
+      "scheduled": "12/27 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "223450435801",
+      "source": "https://blog.naver.com/soopsoc/223450435801",
+      "title": "고성도서관 어린이 독서문화행사 — 달콤한 무한상상 매직쇼",
+      "scheduled": "12/27 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223450151756",
+      "source": "https://blog.naver.com/soopsoc/223450151756",
+      "title": "고창문화의전당 행복 DREAM 매직쇼 — 공연장 가족 문화행사",
+      "scheduled": "12/27 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223716354078",
+      "source": "https://blog.naver.com/soopsoc/223716354078",
+      "title": "청주 금빛도서관 마술공연 — 도서관 문화행사 사례",
+      "scheduled": "12/28 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224142419287",
+      "source": "https://blog.naver.com/soopsoc/224142419287",
+      "title": "평택예술제 마술공연 — 지역 예술축제 무대",
+      "scheduled": "12/28 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223450431562",
+      "source": "https://blog.naver.com/soopsoc/223450431562",
+      "title": "푸른어린이집 어린이날 매직쇼 — 어린이집 문화행사",
+      "scheduled": "12/28 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223444641749",
+      "source": "https://blog.naver.com/soopsoc/223444641749",
+      "title": "동해 도서관 독서권장 매직쇼 — 신비한 도서관 다락방",
+      "scheduled": "12/29 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224118796947",
+      "source": "https://blog.naver.com/soopsoc/224118796947",
+      "title": "웰컴투신관동 행사 마술공연 — 지역 문화행사 공연 사례",
+      "scheduled": "12/29 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223388748127",
+      "source": "https://blog.naver.com/soopsoc/223388748127",
+      "title": "오산 어린이집 마술공연 — 유아 대상 공연 사례",
+      "scheduled": "12/29 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223407119944",
+      "source": "https://blog.naver.com/soopsoc/223407119944",
+      "title": "대전학생교육문화원 도서관 마술공연 — 어린이 독서문화 프로그램",
+      "scheduled": "12/30 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "223481911337",
+      "source": "https://blog.naver.com/soopsoc/223481911337",
+      "title": "2024 평택야행 문화행사 — 축제 현장 기록과 공연 기획",
+      "scheduled": "12/30 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223388726038",
+      "source": "https://blog.naver.com/soopsoc/223388726038",
+      "title": "천안 유치원 마술공연 — 유아 문화예술체험",
+      "scheduled": "12/30 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223408760073",
+      "source": "https://blog.naver.com/soopsoc/223408760073",
+      "title": "삼천포도서관 도서관주간 특별행사 — 도서관 마술공연",
+      "scheduled": "12/31 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "224329975164",
+      "source": "https://blog.naver.com/soopsoc/224329975164",
+      "title": "평택 모락모락 아나바다 장터 — 생활문화행사 공연 및 운영 기록",
+      "scheduled": "12/31 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "223388724780",
+      "source": "https://blog.naver.com/soopsoc/223388724780",
+      "title": "평택 어린이집 졸업식 마술공연 — 보육기관 기념행사",
+      "scheduled": "12/31 18:00",
+      "status": "pending"
+    },
+    {
+      "id": "223381392889",
+      "source": "https://blog.naver.com/soopsoc/223381392889",
+      "title": "천안 시립어린이집 마술공연 — 어린이 문화예술 프로그램",
+      "scheduled": "2027/1/1 09:00",
+      "status": "pending"
+    },
+    {
+      "id": "223388723634",
+      "source": "https://blog.naver.com/soopsoc/223388723634",
+      "title": "천안 어린이집 공연 — 유아를 위한 마술공연 사례",
+      "scheduled": "2027/1/1 13:00",
+      "status": "pending"
+    },
+    {
+      "id": "224142413263",
+      "source": "https://blog.naver.com/soopsoc/224142413263",
+      "title": "야외 우천 행사 마술공연 사례 — 공연 진행과 안전을 고려한 축제 기획",
+      "scheduled": "2027/1/1 18:00",
+      "status": "pending"
+    }
+  ]
+}

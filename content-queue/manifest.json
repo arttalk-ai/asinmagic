@@ -75,9 +75,18 @@
       "source": "https://blog.naver.com/soopsoc/224329955042",
       "title": "여주 점봉초등학교 찾아가는 마술공연 — 학생 참여형 문화예술교육",
       "scheduled": "12/20 09:00",
-      "status": "source_ready",
+      "status": "verification_pending",
       "photoCount": 4,
-      "editorialNote": "공연자의 원래 SNS 기록에서 공연 전 음악이 나오자 학생들이 이미 들썩였고 공연 호응이 뜨거웠다고 직접 확인. 여주 점봉초는 여주 매류초나 주봉초와 별개. 다음 화요일 방문은 계획일 뿐 실제 재공연으로 쓰지 말 것. 정확한 공연일·세부 공연 순서·현장 대사는 별도 근거 없이는 단정하지 말고 사진도 사용 전 확인."
+      "editorialNote": "공연자의 원래 SNS 기록에서 공연 전 음악이 나오자 학생들이 이미 들썩였고 공연 호응이 뜨거웠다고 직접 확인. 여주 점봉초는 여주 매류초나 주봉초와 별개. 다음 화요일 방문은 계획일 뿐 실제 재공연으로 쓰지 말 것. 정확한 공연일·세부 공연 순서·현장 대사는 별도 근거 없이는 단정하지 말고 사진도 사용 전 확인.",
+      "publishedTitle": "여주 점봉초등학교 마술공연 — 링마술·복화술·LED로 함께한 찾아가는 인구교육",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html",
+      "mainCommit": "5423f753cb4070b9210f7b0b18d57b2460a5698a",
+      "photoVerification": "원본 JPEG 4장 직접 열람 및 main blob SHA 일치 확인, 사진별 alt 작성 및 폭 700px 중앙 정렬",
+      "eventDateNote": "현장 사진 현수막에서 2026 찾아가는 인구교육 확인, 개별 공연 날짜 미확인",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50556641905",
+      "deploymentStatus": "in_progress",
+      "deploymentConclusion": null,
+      "verificationNote": "main 반영 및 홈·목록·사이트맵·RSS·llms·JSON-LD 검증 완료. 공개 Pages URL과 JPEG 4개 직접 조회 시 웹 도구 Internal Error, 별도 HTTP 확인 DNS 해석 실패. 최종 공개 로딩 검증 보류. 재발행하지 말고 기존 URL 검증만 재시도."
     },
     {
       "id": "223716731706",

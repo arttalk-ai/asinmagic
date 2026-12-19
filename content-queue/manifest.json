@@ -58,8 +58,17 @@
       "source": "https://blog.naver.com/soopsoc/224329977047",
       "title": "어르신 문화행사 마술공연 — 복지기관 관객과 나누는 즐거움",
       "scheduled": "12/19 18:00",
-      "status": "source_ready",
-      "photoCount": 2
+      "status": "verification_pending",
+      "photoCount": 2,
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html",
+      "mainCommit": "25540d1880d4d62aebd34d2e75d435b3fbd7d0d3",
+      "publishedTitle": "경기 광주 요양원 어르신 마술공연 — 함께 웃고 소통한 한 시간",
+      "photoVerification": "원본 JPEG 2장 직접 열람 및 main blob SHA 일치 확인; 원본 2장만 확보되어 추가 이미지 생성하지 않음",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50468019211",
+      "verificationNote": "2026-12-19 18시 회차: main 반영 및 글·홈·목록·사이트맵·RSS·llms 동기화 확인. Pages 공개 글·목록·사진 URL 조회 Internal Error 및 실행 환경 DNS 실패로 실제 공개 화면 검증 보류. 재발행 금지, 공개 화면 검증만 재처리.",
+      "deploymentStatus": "in_progress",
+      "deploymentConclusion": null,
+      "eventDateNote": "원본에 정확한 날짜 없음. 기관명은 원문과 같이 비공개."
     },
     {
       "id": "224329955042",

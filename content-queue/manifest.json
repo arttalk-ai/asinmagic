@@ -30,8 +30,14 @@
       "source": "https://blog.naver.com/soopsoc/224329964152",
       "title": "평택 내리문화공원 수국전시회 — 야외 가족축제 마술공연",
       "scheduled": "12/19 09:00",
-      "status": "source_ready",
-      "photoCount": 6
+      "status": "deployment_pending",
+      "photoCount": 6,
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-pyeongtaek-naeri-hydrangea-festival.html",
+      "mainCommit": "5c3cef71b392c8ed1218152ee73a4f00f752f86b",
+      "photoVerification": "원본 JPEG 6장 직접 열람 및 main blob SHA 일치",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50414775587",
+      "verificationNote": "main 반영 및 목록/메타데이터 확인 완료; Pages 배포 실행 중이며 공개 URL과 JPEG 접근은 현재 웹 조회 환경 오류로 미확인. 다시 작성하거나 중복 발행하지 말고 공개 URL 확인 후 published로 변경.",
+      "eventDateNote": "원문 연도 표현과 상충하나 원본 사진의 현수막에서 2026-06-20~21 행사 기간 확인. 개별 공연 날짜 미확정."
     },
     {
       "id": "223716385788",

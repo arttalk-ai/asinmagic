@@ -58,16 +58,16 @@
       "source": "https://blog.naver.com/soopsoc/224329977047",
       "title": "어르신 문화행사 마술공연 — 복지기관 관객과 나누는 즐거움",
       "scheduled": "12/19 18:00",
-      "status": "verification_pending",
+      "status": "published",
       "photoCount": 2,
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html",
       "mainCommit": "25540d1880d4d62aebd34d2e75d435b3fbd7d0d3",
       "publishedTitle": "경기 광주 요양원 어르신 마술공연 — 함께 웃고 소통한 한 시간",
       "photoVerification": "원본 JPEG 2장 직접 열람 및 main blob SHA 일치 확인; 원본 2장만 확보되어 추가 이미지 생성하지 않음",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50468019211",
-      "verificationNote": "2026-12-19 18시 회차: main 반영 및 글·홈·목록·사이트맵·RSS·llms 동기화 확인. Pages 공개 글·목록·사진 URL 조회 Internal Error 및 실행 환경 DNS 실패로 실제 공개 화면 검증 보류. 재발행 금지, 공개 화면 검증만 재처리.",
-      "deploymentStatus": "in_progress",
-      "deploymentConclusion": null,
+      "verificationNote": "2026-12-19 공개 Pages 글과 공연 후기 목록을 브라우저에서 확인. 본문 사진 2장 모두 정상 로딩(각 700px).",
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
       "eventDateNote": "원본에 정확한 날짜 없음. 기관명은 원문과 같이 비공개."
     },
     {
@@ -84,7 +84,8 @@
       "title": "광주 일곡도서관 어린이 마술공연 — 독서문화행사 공연 사례",
       "scheduled": "12/20 13:00",
       "status": "source_ready",
-      "photoCount": 6
+      "photoCount": 6,
+      "editorialNote": "광주광역시 일곡도서관 독서권장 매직쇼에서 특히 아버님들의 반응이 뜨거웠다는 것은 공연자 확인. 원문에 담긴 대사·새 에피소드·후기 인용·세부 순서는 독립 확인 없이는 사실로 쓰지 말고 확인된 장면만 사용."
     },
     {
       "id": "224171699330",
@@ -92,7 +93,8 @@
       "title": "청주 직지 문화축제 마술공연 — 지역문화축제 프로그램 사례",
       "scheduled": "12/20 18:00",
       "status": "source_ready",
-      "photoCount": 4
+      "photoCount": 4,
+      "eventDateNote": "백업 원문에는 실제로 마술사로 참여해 야외 무대에서 공연했다는 1인칭 회고가 있음. 별도 2024년 참가 신청 기획만으로 개최 연도·일시·채택 프로그램을 단정할 수 없음. 실제 날짜는 자료나 현장 사진으로 뒷받침될 때만 사용하고, 사진별 내용은 발행 전에 직접 확인."
     },
     {
       "id": "223716363082",

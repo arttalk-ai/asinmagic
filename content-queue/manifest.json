@@ -44,8 +44,14 @@
       "source": "https://blog.naver.com/soopsoc/223716385788",
       "title": "장성중앙도서관 어린이 문화프로그램 — 책과 마술이 만나는 공연",
       "scheduled": "12/19 13:00",
-      "status": "source_ready",
-      "photoCount": 6
+      "status": "deployment_pending",
+      "photoCount": 6,
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html",
+      "mainCommit": "2905f066990406b920112a9d4c14765dc39f52ff",
+      "photoVerification": "원본 JPEG 6장 직접 열람, 각 장면 alt 작성 및 main blob SHA 일치 확인",
+      "verificationNote": "2026-12-19 13시 회차 main 반영 및 홈/목록/사이트맵/RSS/llms/JSON-LD 확인. 공개 Pages URL 및 JPEG 조회 오류, 별도 DNS 조회 실패로 실화면 미검증. 중복 발행 금지, 공개 확인 후 published 처리.",
+      "eventDateNote": "정확한 공연 날짜 미확인; 게시일과 구분함.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50440976891"
     },
     {
       "id": "224329977047",

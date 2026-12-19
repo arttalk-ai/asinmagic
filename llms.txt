@@ -18,6 +18,8 @@
 
 ## 주요 페이지
 
+- [여주 점봉초등학교 마술공연 — 링마술·복화술·LED로 함께한 찾아가는 인구교육](https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html): 2026년 여주 점봉초등학교에서 아신매직 신석근 마술사가 링마술, 인형 복화술, LED 퍼포먼스를 선보인 찾아가는 인구교육 공연 사례. 학생 참여형 학교 문화예술행사 준비에 참고할 수 있습니다.
+
 - [경기 광주 요양원 어르신 마술공연 — 함께 웃고 소통한 한 시간](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html): 경기도 광주시의 한 요양원에서 아신매직 신석근 마술사가 어르신들과 함께한 한 시간의 마술공연. 복지시설 문화행사와 찾아가는 공연을 준비할 때 참고할 실제 사례입니다.
 
 - [장성중앙도서관 어린이 독서권장 마술공연 — 책돌이와 다롱이가 전하는 책 이야기](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html): 장성중앙도서관에서 장성군 유치원 원생들과 함께한 아신매직 신석근의 ‘달콤한 무한상상’. 책돌이·다롱이 복화술, 링마술, 빛의 마술이 어우러진 독서문화행사 사례입니다.

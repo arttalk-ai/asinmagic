@@ -148,7 +148,9 @@
       "title": "평택 진위도서관 마술공연 — 지역 도서관 어린이 문화행사",
       "scheduled": "12/22 09:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 4장을 확인. 공연자가 2017년 첫 공연과 훗날 다시 찾아간 공연을 구분해 설명했으므로 두 방문을 합치지 말 것. 2024-08-22는 공식 공지 게시일이며 출연자와 재방문 날짜를 입증하지 않음. 아카이브 사진·현수막 근거 없이 재방문 공연일을 단정하지 말 것.",
+      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
     },
     {
       "id": "224171614645",
@@ -156,7 +158,9 @@
       "title": "광명교육청 문화예술공연 — 마술과 함께하는 음악여행",
       "scheduled": "12/22 13:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 4장을 확인. 공연자가 광명교육청 주관 광명극장 공연에서 성악 앙상블과 협업했고 어린 관객들이 공연 후 무대 뒤로 쪽지를 가져왔다고 확인. 짧은 네 문단에 맞춰 쓰고 쪽지의 내용·그림·이름, 세부 순서, 협업자 이름은 확인 없이는 쓰지 말 것.",
+      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
     },
     {
       "id": "223716244832",
@@ -164,7 +168,9 @@
       "title": "한별어린이집 어린이 매직쇼 — 보육기관 공연 사례",
       "scheduled": "12/22 18:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 6장을 확인. 원문과 사진 내용을 직접 대조하고 백업 폴더 날짜를 공연일로 단정하지 말 것.",
+      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
     },
     {
       "id": "224142425040",

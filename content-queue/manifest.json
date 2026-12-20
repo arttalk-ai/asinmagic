@@ -119,8 +119,9 @@
       "mainCommit": "326cfcba044f3752c59fcebfd29e0220cf2b68d1",
       "photoVerification": "2026-12-20 원본 JPEG 4장 직접 열람(공연 2장, 행사장 전경 1장, 포스터 1장). main tree에 동일 blob SHA 4개 확인. 사진별 실제 장면 alt, 중앙 정렬 최대 폭 700px 적용.",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50605026966",
-      "deploymentStatus": "in_progress",
-      "verificationNote": "main 반영 및 새 글·목록·홈·사이트맵·RSS·llms 링크 확인. 공개 Pages 글/목록 및 사진 4개 조회 내부 오류, 별도 HTTP 조회 DNS 해석 실패. 최종 발행으로 집계하지 않으며 동일 원본 재발행 금지. 후속 회차에서 배포 및 실제 공개 URL과 사진 검증만 재시도."
+      "deploymentStatus": "completed",
+      "verificationNote": "main 반영 및 새 글·목록·홈·사이트맵·RSS·llms 링크 확인. GitHub Pages 배포 워크플로 완료(success). 배포 전후 공개 Pages 글/목록 및 사진 조회 내부 오류, 별도 HTTP 조회 DNS 해석 실패. 최종 발행으로 집계하지 않으며 동일 원본 재발행 금지. 후속 회차에서 실제 공개 URL과 사진 검증만 재시도.",
+      "deploymentConclusion": "success"
     },
     {
       "id": "223716363082",

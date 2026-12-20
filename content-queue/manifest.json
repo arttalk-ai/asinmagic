@@ -111,9 +111,16 @@
       "source": "https://blog.naver.com/soopsoc/224171699330",
       "title": "청주 직지 문화축제 마술공연 — 지역문화축제 프로그램 사례",
       "scheduled": "12/20 18:00",
-      "status": "source_ready",
+      "status": "published_pending_verification",
       "photoCount": 4,
-      "eventDateNote": "백업 원문에는 실제로 마술사로 참여해 야외 무대에서 공연했다는 1인칭 회고가 있음. 별도 2024년 참가 신청 기획만으로 개최 연도·일시·채택 프로그램을 단정할 수 없음. 실제 날짜는 자료나 현장 사진으로 뒷받침될 때만 사용하고, 사진별 내용은 발행 전에 직접 확인."
+      "eventDateNote": "원본 사진 4의 현장 포스터에서 2024 직지문화축제(9월 4~8일) 확인. 개별 공연 일자는 미확정.",
+      "publishedTitle": "2024 청주 직지문화축제 마술공연 — 고인쇄박물관 야외 무대의 복화술과 꽃마술",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-cheongju-jikji-festival-magic-show.html",
+      "mainCommit": "326cfcba044f3752c59fcebfd29e0220cf2b68d1",
+      "photoVerification": "2026-12-20 원본 JPEG 4장 직접 열람(공연 2장, 행사장 전경 1장, 포스터 1장). main tree에 동일 blob SHA 4개 확인. 사진별 실제 장면 alt, 중앙 정렬 최대 폭 700px 적용.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50605026966",
+      "deploymentStatus": "in_progress",
+      "verificationNote": "main 반영 및 새 글·목록·홈·사이트맵·RSS·llms 링크 확인. 공개 Pages 글/목록 및 사진 4개 조회 내부 오류, 별도 HTTP 조회 DNS 해석 실패. 최종 발행으로 집계하지 않으며 동일 원본 재발행 금지. 후속 회차에서 배포 및 실제 공개 URL과 사진 검증만 재시도."
     },
     {
       "id": "223716363082",

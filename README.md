@@ -28,6 +28,8 @@ GitHub Pages(정적 HTML)로 배포하며, 검색엔진(Google·네이버 등)�
 
 ## 새 글 추가 방법
 
+**공연 기록 발행 필수 규칙:** 원본 공연 연도와 날짜는 공개 제목·본문·소제목·요약·사진 캡션/alt·검색 메타데이터·OG/Twitter·JSON-LD·홈/목록/RSS/llms.txt에 넣지 않습니다. 연도나 날짜가 드러나는 포스터는 게시하지 않고 실제 공연 사진을 사용합니다. 과거 기록을 최근 행사처럼 표현하지 말며, 내부 원본 ID와 실제 발행일(datePublished), 수정일은 정확히 유지합니다. 발행 직전 공개 문구와 사진을 확인합니다.
+
 1. `posts/` 안에 기존 글을 복사해 새 HTML 파일을 만듭니다. (예: `posts/2026-12-20-some-show.html`)
    - `<head>`의 `canonical`, `og:url`, `og:image`, JSON-LD의 URL을 새 주소로 모두 바꿉니다.
    - JSON-LD `BlogPosting`의 `headline`, `description`, `datePublished`, `image`를 채웁니다.

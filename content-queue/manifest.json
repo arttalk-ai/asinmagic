@@ -111,7 +111,7 @@
       "source": "https://blog.naver.com/soopsoc/224171699330",
       "title": "청주 직지 문화축제 마술공연 — 지역문화축제 프로그램 사례",
       "scheduled": "12/20 18:00",
-      "status": "published_pending_verification",
+      "status": "published",
       "photoCount": 4,
       "eventDateNote": "원본 사진 4의 현장 포스터에서 2024 직지문화축제(9월 4~8일) 확인. 개별 공연 일자는 미확정.",
       "publishedTitle": "2024 청주 직지문화축제 마술공연 — 고인쇄박물관 야외 무대의 복화술과 꽃마술",
@@ -120,7 +120,7 @@
       "photoVerification": "2026-12-20 원본 JPEG 4장 직접 열람(공연 2장, 행사장 전경 1장, 포스터 1장). main tree에 동일 blob SHA 4개 확인. 사진별 실제 장면 alt, 중앙 정렬 최대 폭 700px 적용.",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50605026966",
       "deploymentStatus": "completed",
-      "verificationNote": "main 반영 및 새 글·목록·홈·사이트맵·RSS·llms 링크 확인. GitHub Pages 배포 워크플로 완료(success). 배포 전후 공개 Pages 글/목록 및 사진 조회 내부 오류, 별도 HTTP 조회 DNS 해석 실패. 최종 발행으로 집계하지 않으며 동일 원본 재발행 금지. 후속 회차에서 실제 공개 URL과 사진 검증만 재시도.",
+      "verificationNote": "2026-12-20 KST 공개 Pages에서 본문, 공연 후기 목록 링크, 원본 사진 4장(각 700px) 로딩 확인. 기존 배포 확인만 수행, 재발행 없음.",
       "deploymentConclusion": "success"
     },
     {

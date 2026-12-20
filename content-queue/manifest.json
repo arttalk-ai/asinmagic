@@ -75,7 +75,7 @@
       "source": "https://blog.naver.com/soopsoc/224329955042",
       "title": "여주 점봉초등학교 찾아가는 마술공연 — 학생 참여형 문화예술교육",
       "scheduled": "12/20 09:00",
-      "status": "verification_pending",
+      "status": "published",
       "photoCount": 4,
       "editorialNote": "공연자의 원래 SNS 기록에서 공연 전 음악이 나오자 학생들이 이미 들썩였고 공연 호응이 뜨거웠다고 직접 확인. 여주 점봉초는 여주 매류초나 주봉초와 별개. 다음 화요일 방문은 계획일 뿐 실제 재공연으로 쓰지 말 것. 정확한 공연일·세부 공연 순서·현장 대사는 별도 근거 없이는 단정하지 말고 사진도 사용 전 확인.",
       "publishedTitle": "여주 점봉초등학교 마술공연 — 링마술·복화술·LED로 함께한 찾아가는 인구교육",
@@ -84,9 +84,9 @@
       "photoVerification": "원본 JPEG 4장 직접 열람 및 main blob SHA 일치 확인, 사진별 alt 작성 및 폭 700px 중앙 정렬",
       "eventDateNote": "현장 사진 현수막에서 2026 찾아가는 인구교육 확인, 개별 공연 날짜 미확인",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50556641905",
-      "deploymentStatus": "in_progress",
-      "deploymentConclusion": null,
-      "verificationNote": "main 반영 및 홈·목록·사이트맵·RSS·llms·JSON-LD 검증 완료. 공개 Pages URL과 JPEG 4개 직접 조회 시 웹 도구 Internal Error, 별도 HTTP 확인 DNS 해석 실패. 최종 공개 로딩 검증 보류. 재발행하지 말고 기존 URL 검증만 재시도."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "verificationNote": "2026-12-20 KST 공개 Pages 브라우저 검증: 본문 정상, 원본 사진 4장 모두 로딩(각 700px), 공연 후기 목록에 글 링크 확인. 재발행하지 않음."
     },
     {
       "id": "223716731706",
@@ -112,7 +112,8 @@
       "title": "이천 마장도서관 독서문화행사 — 어린이를 위한 도서관 매직쇼",
       "scheduled": "12/21 09:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 6장이 확인됨. 네이버 접속 실패는 과거 기록이며 Drive에서 원문과 사진을 먼저 가져와 검증할 것. 과거 AI 초안의 정확한 공연일, 시간, 공연 길이 및 순서는 원문 근거가 있을 때만 사용. 청미도서관 공지를 마장도서관 근거로 사용하지 말 것."
     },
     {
       "id": "224171637079",
@@ -120,7 +121,8 @@
       "title": "평택 억새축제 마술공연 — 가을 야외 문화행사 공연 사례",
       "scheduled": "12/21 13:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 1장이 확인됨. 사진 1장은 사용자 의도에 따른 것으로 추가 사진을 만들거나 외부 사진을 넣지 말 것. 원문·사진 대조 후 해당 행사의 연도를 확정하고 2026년으로 추정하지 말 것."
     },
     {
       "id": "223716269381",
@@ -128,7 +130,8 @@
       "title": "성모유치원 마술공연 — 유아 눈높이 문화예술 프로그램",
       "scheduled": "12/21 18:00",
       "status": "source_failed",
-      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음."
+      "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
+      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 7장이 확인됨. 사용자가 명시한 편집 방향: 투스칸 대신 다롱이, 도깨비와 함께 소리 지르는 놀이 및 공기대포 포함, 단체 기념사진 제외. 원문과 사진을 대조하고, 7장 모두를 자동으로 넣거나 정확한 순서·공연일·대사를 지어내지 말 것."
     },
     {
       "id": "224171722232",

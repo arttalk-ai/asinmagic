@@ -140,7 +140,8 @@
       "scheduled": "12/21 13:00",
       "status": "source_failed",
       "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
-      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 1장이 확인됨. 사진 1장은 사용자 의도에 따른 것으로 추가 사진을 만들거나 외부 사진을 넣지 말 것. 원문·사진 대조 후 해당 행사의 연도를 확정하고 2026년으로 추정하지 말 것."
+      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 1장이 확인됨. 사진 1장은 사용자 의도에 따른 것으로 추가 사진을 만들거나 외부 사진을 넣지 말 것. 원문·사진 대조 후 해당 행사의 연도를 확정하고 2026년으로 추정하지 말 것.",
+      "sourceInventoryNote": "2026-12-21 KST Drive 백업 원문 HTML 실제 본문 읽기 및 JPEG 1장 다운로드·직접 열람 확인. 사진은 무대의 신석근과 관객 뒤쪽, 날짜 노출 없음. 백업의 원래 게시글 공개 설정은 확인되지 않아 source_ready 및 공개 게시 보류. 현 회차는 콘텐츠 비율 및 공개 적합성 기준에 따라 별도 전문 안내로 배정. 원본 보존."
     },
     {
       "id": "223716269381",
@@ -421,6 +422,35 @@
       "verificationNote": "2026-12-21 KST 공개 브라우저에서 본문, 공연 후기 목록 링크, 독서교육 및 문의 링크 도착 위치 확인. 표는 가로 스크롤 컨테이너에 있음. 모바일 실기기 검증 없음. 사진 0장인 전문 안내. 재발행 없음.",
       "photoVerification": "전문 안내 텍스트형 글: 공개 적합성 검증되지 않은 사진은 사용하지 않음.",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50698843202"
+    },
+    {
+      "id": "guide-school-violence-ventriloquism-v1",
+      "title": "초등학교 학교폭력 예방 복화술 공연 — 존중과 도움 요청을 배우는 교육",
+      "scheduled": "12/21 13:00",
+      "status": "published_pending_verification",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224171637079",
+      "editorialNote": "이전 집중발행 10편은 공연 사례 9편, 전문 안내 1편. 학교 우선 및 콘텐츠 유형 균형, 원본 공개 설정 미확인으로 별도 전문 안내 배정. 날짜 없는 텍스트형 안내, 원본 항목 보존. 실제 공연 대본 또는 효과로 단정하지 않음.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/school.html#violence",
+        "https://www.law.go.kr/lsInfoP.do?lsId=009620",
+        "https://www.stopbullying.re.kr/board?menuId=MENU00345&siteId=SITE00002",
+        "https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html"
+      ],
+      "relatedSourceIds": [],
+      "relatedContentIds": [
+        "guide-school-booking-checklist-v1"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-violence-prevention-ventriloquism-guide.html",
+      "photoCount": 0,
+      "mainCommit": "771e1be4d62b20cf9593eeac996d3f5d6b1aea52",
+      "publishedTitle": "초등학교 학교폭력 예방 복화술 공연 — 존중과 도움 요청을 배우는 교육",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-violence-prevention-ventriloquism-guide.html",
+      "publicationDate": "2026-12-21T12:57:22+09:00",
+      "deploymentStatus": "in_progress",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50724938091",
+      "verificationNote": "main 반영 후 신규 파일 및 홈/목록/사이트맵/RSS/llms 6개 파일 직접 재조회 확인. JSON-LD 파싱 검사 완료. 공개 Pages 웹 조회 Internal Error 및 직접 DNS 조회 실패; 실제 화면/모바일 검증 대기. 최종 성공 집계 제외, 재발행 금지, 동일 URL 재검증만 수행.",
+      "photoVerification": "전문 안내 텍스트형 글로 사진 0장, 허위 이미지 없음."
     }
   ]
 }

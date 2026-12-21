@@ -130,7 +130,8 @@
       "scheduled": "12/21 09:00",
       "status": "source_failed",
       "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
-      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 6장이 확인됨. 네이버 접속 실패는 과거 기록이며 Drive에서 원문과 사진을 먼저 가져와 검증할 것. 과거 AI 초안의 정확한 공연일, 시간, 공연 길이 및 순서는 원문 근거가 있을 때만 사용. 청미도서관 공지를 마장도서관 근거로 사용하지 말 것. ‘지난 주말’, 90분, 정확한 공연 순서, 가족 참여 일화, 도서 배부는 과거 AI 초안에서 생성된 내용. 백업에 같은 문장이 있어도 별도 입증이 아니므로 현장 사진 등 독립 근거 없이는 제외. 같은 도서관의 2023년 ‘책 읽는 마법사’ 공지는 출연자·동일 행사 확인 전 사용 금지."
+      "editorialNote": "비공개 Drive 백업에 해당 ID의 원문과 사진 6장이 확인됨. 네이버 접속 실패는 과거 기록이며 Drive에서 원문과 사진을 먼저 가져와 검증할 것. 과거 AI 초안의 정확한 공연일, 시간, 공연 길이 및 순서는 원문 근거가 있을 때만 사용. 청미도서관 공지를 마장도서관 근거로 사용하지 말 것. ‘지난 주말’, 90분, 정확한 공연 순서, 가족 참여 일화, 도서 배부는 과거 AI 초안에서 생성된 내용. 백업에 같은 문장이 있어도 별도 입증이 아니므로 현장 사진 등 독립 근거 없이는 제외. 같은 도서관의 2023년 ‘책 읽는 마법사’ 공지는 출연자·동일 행사 확인 전 사용 금지.",
+      "sourceInventoryNote": "2026-12-21 Drive 백업에서 index.html 실제 읽기 및 media 폴더 JPEG 6개 목록 확인. 사진 내용·공개 적합성 검증은 미완료; 원본 항목 보존, 현 회차는 전문 안내로 대체 배정."
     },
     {
       "id": "224171637079",
@@ -391,6 +392,26 @@
       "title": "야외 우천 행사 마술공연 사례 — 공연 진행과 안전을 고려한 축제 기획",
       "scheduled": "2027/1/1 18:00",
       "status": "pending"
+    },
+    {
+      "id": "guide-school-booking-checklist-v1",
+      "title": "초등학교 마술공연 섭외 체크리스트 — 교육 목적부터 체육관 무대 준비까지",
+      "scheduled": "12/21 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223716363082",
+      "editorialNote": "집중발행 기존 9편 모두 공연 사례. 학교 시장 우선 및 콘텐츠 유형 균형을 위해 전문 안내 배정. 원본 사례는 삭제하지 않고 별도 미발행 상태 유지. 사진 없는 전문 안내 허용 규정 적용.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/school.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-hoehwa-elementary-school-magic-show.html",
+        "https://schooljob.site/t/t4348c516010769ab"
+      ],
+      "relatedSourceIds": [
+        "224329955042"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html",
+      "photoCount": 0
     }
   ]
 }

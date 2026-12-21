@@ -397,7 +397,7 @@
       "id": "guide-school-booking-checklist-v1",
       "title": "초등학교 마술공연 섭외 체크리스트 — 교육 목적부터 체육관 무대 준비까지",
       "scheduled": "12/21 09:00",
-      "status": "published_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "223716363082",
       "editorialNote": "집중발행 기존 9편 모두 공연 사례. 학교 시장 우선 및 콘텐츠 유형 균형을 위해 전문 안내 배정. 원본 사례는 삭제하지 않고 별도 미발행 상태 유지. 사진 없는 전문 안내 허용 규정 적용.",
@@ -416,10 +416,11 @@
       "publishedTitle": "초등학교 마술공연 섭외 체크리스트 — 교육 목적부터 체육관 무대 준비까지",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html",
       "publicationDate": "2026-12-21T09:04:04+09:00",
-      "deploymentStatus": "not_yet_confirmed",
-      "deploymentConclusion": null,
-      "verificationNote": "main의 신규 HTML, content-id, BlogPosting JSON-LD, 홈·목록·RSS·사이트맵·llms 반영 및 신규 공개 문구 공연연도/상대시점 배제 확인. 공개 Pages web 조회 Internal Error, 직접 curl DNS 해석 실패. 최종 공개 검증 전까지 완료로 집계하지 않고, 이 슬롯은 재발행 금지; 다음 회차에서 공개 검증만 재시도.",
-      "photoVerification": "전문 안내 텍스트형 글: 공개 적합성 검증되지 않은 사진은 사용하지 않음."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "verificationNote": "2026-12-21 KST 공개 브라우저에서 본문, 공연 후기 목록 링크, 독서교육 및 문의 링크 도착 위치 확인. 표는 가로 스크롤 컨테이너에 있음. 모바일 실기기 검증 없음. 사진 0장인 전문 안내. 재발행 없음.",
+      "photoVerification": "전문 안내 텍스트형 글: 공개 적합성 검증되지 않은 사진은 사용하지 않음.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50698843202"
     }
   ]
 }

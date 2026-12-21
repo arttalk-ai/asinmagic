@@ -447,10 +447,11 @@
       "publishedTitle": "초등학교 학교폭력 예방 복화술 공연 — 존중과 도움 요청을 배우는 교육",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-violence-prevention-ventriloquism-guide.html",
       "publicationDate": "2026-12-21T12:57:22+09:00",
-      "deploymentStatus": "in_progress",
+      "deploymentStatus": "completed",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50724938091",
-      "verificationNote": "main 반영 후 신규 파일 및 홈/목록/사이트맵/RSS/llms 6개 파일 직접 재조회 확인. JSON-LD 파싱 검사 완료. 공개 Pages 웹 조회 Internal Error 및 직접 DNS 조회 실패; 실제 화면/모바일 검증 대기. 최종 성공 집계 제외, 재발행 금지, 동일 URL 재검증만 수행.",
-      "photoVerification": "전문 안내 텍스트형 글로 사진 0장, 허위 이미지 없음."
+      "verificationNote": "main 반영 후 신규 파일 및 홈/목록/사이트맵/RSS/llms 6개 파일 직접 재조회 확인. JSON-LD 파싱 검사 완료. 공개 Pages 웹 조회 Internal Error 및 직접 DNS 조회 실패; 실제 화면/모바일 검증 대기. 최종 성공 집계 제외, 재발행 금지, 동일 URL 재검증만 수행. GitHub Pages 배포 성공 확인(실제 공개 화면 검증은 별도 보류).",
+      "photoVerification": "전문 안내 텍스트형 글로 사진 0장, 허위 이미지 없음.",
+      "deploymentConclusion": "success"
     }
   ]
 }

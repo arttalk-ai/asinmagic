@@ -181,7 +181,7 @@
       "status": "source_failed",
       "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
       "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 6장을 확인. 원문과 사진 내용을 직접 대조하고 백업 폴더 날짜를 공연일로 단정하지 말 것. 2024년 2월 별도 인터뷰에서는 당시 매년 찾아간 곳이며 졸업식 공기대포 코너에 졸업생만 초대했다고 설명함. 이번 원문·사진이 같은 졸업 공연임을 확인할 때만 그 세부를 사용하고, 이후 매년 재섭외되었다고 쓰지 말 것.",
-      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
+      "sourceInventoryNote": "2026-12-22 18시 Drive 원문 HTML 및 JPEG 6개 목록 확인. 첫 JPEG 직접 열람(실내 달콤한 무한상상 무대, 날짜 없음). 원문 마당 표현과 사진 불일치, 원래 공개 여부 확인 불가. 원본 보존, 별도 프로그램 소개로 대체."
     },
     {
       "id": "224142425040",
@@ -537,6 +537,46 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
       "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류."
+    },
+    {
+      "id": "program-school-reading-book-character-v1",
+      "title": "초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계",
+      "scheduled": "12/22 18:00",
+      "status": "draft_ready",
+      "contentType": "program_intro",
+      "replacesSlotOf": "223716244832",
+      "editorialNote": "프로그램 소개 비중 보강, 학교 독서 권장 프로그램과 교실 연계 질문 중심. 기존 공개 도서관 사례 사진을 관련 공연으로 명시.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/school-reading.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-gwangyang-yonggang-library-magic-show.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html"
+      ],
+      "relatedSourceIds": [
+        "223716385788"
+      ],
+      "relatedContentIds": [
+        "2026-12-16-gwangyang-yonggang-library-magic-show",
+        "guide-school-booking-checklist-v1"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html",
+      "publicationDate": "2026-12-22T18:02:20+09:00",
+      "photoCount": 3,
+      "photoVerification": "장성중앙도서관 기존 공개 JPEG 3,2,4번 직접 열람 및 날짜 없음 확인. 원본 경로 참조, 최대 폭 700px.",
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-3.jpg",
+          "sha": "7e203ff85646e8b020ac379a7d2cae4315863046"
+        },
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-2.jpg",
+          "sha": "05c46a489030ba9491ec8c3a5b53a538be0f1549"
+        },
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-4.jpg",
+          "sha": "ab0313f2c7cc6938b6d7a45bff82e8406025607f"
+        }
+      ]
     }
   ]
 }

@@ -161,7 +161,7 @@
       "status": "source_failed",
       "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
       "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 4장을 확인. 공연자가 2017년 첫 공연과 훗날 다시 찾아간 공연을 구분해 설명했으므로 두 방문을 합치지 말 것. 2024-08-22는 공식 공지 게시일이며 출연자와 재방문 날짜를 입증하지 않음. 아카이브 사진·현수막 근거 없이 재방문 공연일을 단정하지 말 것.",
-      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
+      "sourceInventoryNote": "2026-12-22 Drive 원문 실제 읽기, JPEG 4개 확인 및 첫 사진 직접 열람. 첫 사진은 도서관 외관으로 행사 연도와 차량 번호 노출되어 제외. 원문 공개 여부 확인 불가, 기존 도서관 안내에 진위도서관 공연 사례 기재됨. 별도 전문 안내로 대체하고 원본 보존."
     },
     {
       "id": "224171614645",
@@ -481,6 +481,28 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50765722867",
       "verificationNote": "공개 Pages에서 새 글과 공연 후기 목록을 확인. 과학관 사진 3장 실제 로딩(각 원본 966px) 및 과학 탐험 링크의 홈페이지 대상 확인."
+    },
+    {
+      "id": "guide-library-performance-space-v1",
+      "title": "도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전",
+      "scheduled": "12/22 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224171722232",
+      "editorialNote": "기존 12편(사례 9, 안내 2, 프로그램 1)의 유형 균형 및 도서관 원문 공개 적합성 미확인에 따른 대체. 기존 프로그램 구성 안내와 달리 객석·음향·안전·장비 반입 중심.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/programs.html#library",
+        "https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-guide.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-daegu-bonri-library.html"
+      ],
+      "relatedSourceIds": [
+        "223716385788",
+        "223716371914"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-venue-preparation.html",
+      "photoCount": 0,
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 사용하지 않음."
     }
   ]
 }

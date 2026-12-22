@@ -508,7 +508,7 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인."
+      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건."
     },
     {
       "id": "guide-school-smoking-prevention-v1",
@@ -536,13 +536,13 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류."
+      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건."
     },
     {
       "id": "program-school-reading-book-character-v1",
       "title": "초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계",
       "scheduled": "12/22 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "program_intro",
       "replacesSlotOf": "223716244832",
       "editorialNote": "프로그램 소개 비중 보강, 학교 독서 권장 프로그램과 교실 연계 질문 중심. 기존 공개 도서관 사례 사진을 관련 공연으로 명시.",
@@ -576,7 +576,13 @@
           "path": "assets/posts/2026-12-19-jangseong-central-library-4.jpg",
           "sha": "ab0313f2c7cc6938b6d7a45bff82e8406025607f"
         }
-      ]
+      ],
+      "mainCommit": "290996e623e567eae1e747d842fcf3054bdb5a09",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html",
+      "deploymentStatus": "unconfirmed",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": null,
+      "verificationNote": "2026-12-22 18시 main 6개 파일 및 신규 canonical, 고유 ID, BlogPosting, JPEG 3개 SHA 일치 재확인. 실제 Pages 게시글·목록·JPEG 3개 직접 조회 Internal Error. 공개 화면 검증 보류, 완료 미집계. 모바일 실기기 미검증."
     }
   ]
 }

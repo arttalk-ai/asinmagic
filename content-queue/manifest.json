@@ -486,7 +486,7 @@
       "id": "guide-library-performance-space-v1",
       "title": "도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전",
       "scheduled": "12/22 09:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224171722232",
       "editorialNote": "기존 12편(사례 9, 안내 2, 프로그램 1)의 유형 균형 및 도서관 원문 공개 적합성 미확인에 따른 대체. 기존 프로그램 구성 안내와 달리 객석·음향·안전·장비 반입 중심.",
@@ -502,7 +502,13 @@
       ],
       "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-venue-preparation.html",
       "photoCount": 0,
-      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 사용하지 않음."
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 사용하지 않음.",
+      "mainCommit": "966db627919b7f2835f9eee01d8820f5ce2a3630",
+      "publicationDate": "2026-12-22T09:01:29+09:00",
+      "deploymentStatus": "unconfirmed",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": null,
+      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지."
     }
   ]
 }

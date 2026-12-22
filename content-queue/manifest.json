@@ -508,13 +508,13 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지."
+      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인."
     },
     {
       "id": "guide-school-smoking-prevention-v1",
       "title": "초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육",
       "scheduled": "12/22 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224171614645",
       "editorialNote": "기존 저장소 반영 13편 중 사례 9편, 안내 3편, 프로그램 1편. 학교 보건교육 담당자 대상 독립 안내, 실제 공연 대본이나 교육 효과를 단정하지 않음. 원본 공개 적합성 미확인에 따라 대체.",
@@ -530,7 +530,13 @@
       "relatedSourceIds": [],
       "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-smoking-prevention-ventriloquism-guide.html",
       "photoCount": 0,
-      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용."
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용.",
+      "mainCommit": "2885310883ec39f10940722d4a7b79ea52cc104d",
+      "publicationDate": "2026-12-22T13:00:58+09:00",
+      "deploymentStatus": "unconfirmed",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": null,
+      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류."
     }
   ]
 }

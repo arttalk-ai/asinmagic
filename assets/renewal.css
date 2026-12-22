@@ -1,0 +1,71 @@
+/* December 2026: school program details and the festival archive */
+.home-a .school-series-card .home-link{margin-top:15px;display:inline-block;text-decoration:none}
+.home-a .school-series-card:has(a:hover){border-color:var(--gold)}
+.home-a .school-series-card .home-link:hover{text-decoration:underline}
+.home-a .home-program .stage-content-photo{background:#171411;aspect-ratio:1.45}
+.home-a .home-program .stage-content-photo img{object-fit:contain;object-position:center;display:block}
+.home-a .home-festa{background:#1a1815;border-block:1px solid var(--line);margin-bottom:60px;padding:60px 0}
+.festa-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.festa-card{background:var(--bg-2);border:1px solid var(--line);overflow:hidden;min-width:0;scroll-margin-top:100px}
+.festa-poster{display:block;aspect-ratio:0.712;overflow:hidden;background:#100e0c}
+.festa-poster img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .2s}
+.festa-poster:hover img{transform:scale(1.025)}
+.festa-card-body{padding:17px}
+.festa-card h3{font-size:19px;line-height:1.35;letter-spacing:-.035em;margin:8px 0 10px}
+.festa-date{color:var(--muted);font-size:12px;line-height:1.5;margin:0}
+.festa-sold{display:inline-block;color:#ecd09b;background:#472623;border:1px solid #a45d49;padding:5px 8px;font-weight:750;font-size:12px;line-height:1.35}
+.festa-desc{font-size:15px;line-height:1.7;color:var(--ink-soft);margin:12px 0}
+.festa-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px}
+.festa-footer p{color:var(--muted);margin:0;font-size:15px}
+.detail-page{--bg:#141311;--bg-2:#1d1b18;--bg-3:#211f1b;--ink:#f7f2e9;--ink-soft:#d6cebf;--muted:#bdb5a7;--gold:#e1bd7c;--gold-light:#ecd09b;--line:#39342c;--wrap:1180px;line-height:1.65}
+.detail-page .site-header{background:#141311}
+.detail-page .brand{display:block;line-height:1.15;font-size:24px;font-weight:850;letter-spacing:-.04em}
+.detail-page .brand span{display:block;font-family:Georgia,serif;font-size:10px;letter-spacing:2.6px;margin-top:5px}
+.detail-page .site-nav{gap:20px}
+.detail-page .site-nav a{font-size:14px;white-space:nowrap}
+.detail-wrap{padding-top:26px;padding-bottom:60px}
+.detail-wrap .breadcrumb{font-size:13px;color:var(--muted);margin-bottom:32px}
+.detail-hero{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:center;gap:48px}
+.detail-poster{display:block;background:var(--bg-2);border:1px solid var(--line);width:100%}
+.detail-poster img{width:100%;aspect-ratio:1;object-fit:contain}
+.detail-copy h1{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.065em;line-height:1.18;margin:10px 0 22px}
+.detail-copy .kicker,.detail-booking .kicker,.festival-hero .kicker{color:var(--gold);font-weight:800;font-size:13px;margin:0}
+.detail-intro{font-size:18px;line-height:1.8;color:var(--ink-soft);margin:0 0 24px}
+.detail-facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin:0 0 25px}
+.detail-facts div{padding:13px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.detail-facts dt{font-size:12px;color:var(--muted)}
+.detail-facts dd{font-size:16px;font-weight:750;margin:4px 0 0}
+.detail-actions{display:flex;gap:10px;flex-wrap:wrap}
+.detail-page .btn{padding:12px 21px;font-size:14px;font-weight:750;border-radius:3px;text-align:center}
+.detail-block{margin-top:56px}
+.detail-block h2,.detail-booking h2{font-size:clamp(25px,3vw,32px);line-height:1.25;margin:0 0 14px;letter-spacing:-.045em}
+.detail-muted{color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 18px}
+.detail-features{padding:0;margin:18px 0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.detail-features li{padding:18px;border:1px solid var(--line);background:var(--bg-2);color:var(--gold-light);font-weight:750}
+.detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.detail-gallery figure{margin:0}
+.detail-gallery a{display:flex;align-items:center;justify-content:center;background:#0c0b09;border:1px solid var(--line);aspect-ratio:4/3;overflow:hidden}
+.detail-gallery img{width:100%;height:100%;object-fit:contain}
+.detail-booking{margin-top:56px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--bg-2);border:1px solid var(--line);scroll-margin-top:100px}
+.detail-booking p:not(.kicker){color:var(--muted);margin:0;font-size:15px}
+.detail-booking h2{margin-top:8px}
+.detail-booking .detail-actions{flex-shrink:0;justify-content:flex-end}
+.detail-related div{display:flex;gap:12px;flex-wrap:wrap}
+.detail-related a{padding:10px 18px;border:1px solid var(--line);text-decoration:none;color:var(--gold-light);font-weight:650}
+.festival-hero{padding:38px 0 8px;text-align:center}
+.festival-hero h1{font-family:Georgia,serif;font-weight:700;letter-spacing:-.035em;font-size:clamp(42px,7vw,82px);line-height:1.1;margin:16px 0 10px;color:var(--gold-light)}
+.festival-hero h2{font-size:clamp(22px,3vw,34px);letter-spacing:-.05em;margin:0 0 16px}
+.festival-hero>p:not(.kicker){color:var(--ink-soft);font-size:17px;max-width:760px;margin:0 auto 28px}
+.festa-stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin:20px 0 0;padding:18px 0;gap:10px}
+.festa-stats div{color:var(--muted);font-size:13px;border-right:1px solid var(--line)}
+.festa-stats div:last-child{border:none}
+.festa-stats strong{display:block;font-size:32px;line-height:1.4;color:var(--gold);font-family:Georgia,serif}
+.genre-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:20px 0 24px}
+.genre-card{border:1px solid var(--line);background:var(--bg-2);overflow:hidden;scroll-margin-top:100px}
+.genre-card img{width:100%;aspect-ratio:1.45;object-fit:contain;background:#0d0c0a}
+.genre-card>div{padding:18px}
+.genre-card h4{font-size:22px;margin:0 0 8px;color:var(--gold-light)}
+.genre-card p{margin:0;color:var(--ink-soft);font-size:15px}
+@media(max-width:1020px){.festa-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-booking{flex-direction:column;align-items:flex-start}.detail-booking .detail-actions{justify-content:flex-start}.detail-hero{gap:26px}}
+@media(max-width:720px){.home-a .home-festa{margin-bottom:34px;padding:40px 0}.home-a .header-inner,.detail-page .header-inner{flex-wrap:wrap;justify-content:flex-start;gap:8px;padding-top:12px;padding-bottom:12px}.home-a .site-nav,.detail-page .site-nav{gap:10px;flex-wrap:wrap;width:100%}.home-a .site-nav a,.detail-page .site-nav a{font-size:12px}.detail-page .site-nav a.nav-cta{margin:0;padding:7px 10px}.detail-wrap{padding:18px 18px 36px}.detail-hero{grid-template-columns:1fr;gap:24px}.detail-poster{max-width:470px;margin:auto}.detail-intro{font-size:16px}.detail-facts div{padding:10px 12px}.detail-block{margin-top:36px}.detail-features{grid-template-columns:1fr;gap:8px}.detail-features li{padding:12px 16px}.detail-gallery{grid-template-columns:1fr;gap:12px}.detail-booking{padding:20px;margin-top:36px}.festa-grid{gap:10px}.festa-card-body{padding:12px}.festa-card h3{font-size:16px}.festa-date{font-size:11px}.festa-sold{font-size:11px;padding:4px 5px}.festa-footer{align-items:flex-start;flex-direction:column}.festa-stats strong{font-size:25px}.festa-stats div{font-size:11px}.genre-grid{grid-template-columns:1fr}.festival-hero{padding:24px 0 0}}
+@media (prefers-reduced-motion:reduce){.festa-poster img{transition:none}}

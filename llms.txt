@@ -26,6 +26,8 @@
 
 ## 주요 페이지
 
+- [도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전](https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-venue-preparation.html): 도서관 독서권장 마술·복화술 공연을 준비하는 사서를 위한 실무 안내. 공간별 좌석 배치, 대사 전달, 조명, 장비 반입 및 어린이 관객의 안전한 참여를 정리했습니다.
+
 - [초등학교 과학 탐험 복화술 공연 — 외계인 토비와 함께하는 과학 이야기](https://arttalk-ai.github.io/asinmagic/posts/school-science-ventriloquism-toby.html): 아신매직 신석근의 학교로 찾아가는 과학 탐험 복화술 공연. 외계인 토비와 함께 빛·중력·표면장력·공기·착시를 살펴보는 프로그램과 학교 행사 준비 방법을 안내합니다.
 
 

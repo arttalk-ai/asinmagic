@@ -171,7 +171,7 @@
       "status": "source_failed",
       "failureReason": "2026-12-19 04:02 KST 재확인: 공개 원본 PC URL 직접 조회 실패(Internal Error), 도메인 검색 robots.txt 접근 제한(재시도 불가로 표시). 원문 및 원본 사진 미확보; 접근 제한 우회하지 않음.",
       "editorialNote": "Drive 백업에서 해당 ID의 원문 index.html과 JPG 4장을 확인. 공연자가 광명교육청 주관 광명극장 공연에서 성악 앙상블과 협업했고 어린 관객들이 공연 후 무대 뒤로 쪽지를 가져왔다고 확인. 짧은 네 문단에 맞춰 쓰고 쪽지의 내용·그림·이름, 세부 순서, 협업자 이름은 확인 없이는 쓰지 말 것.",
-      "sourceInventoryNote": "이전 네이버 접근 실패 기록과 별개로 Drive 백업 원문 및 JPEG 목록 확인. 원문과 사진을 실제 열어 검증 후 source_ready 처리."
+      "sourceInventoryNote": "2026-12-22 13시 Drive 원문 HTML 실제 열람, JPEG 4개 목록 확인 및 첫 사진 다운로드·직접 열람(무대 실크 마술 장면, 날짜 노출 없음). 원래 네이버 공개 여부는 백업 HTML에서 확인되지 않아 공연 사례 발행 보류. 별도 전문 안내로 대체, 원본 보존."
     },
     {
       "id": "223716244832",
@@ -509,6 +509,28 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
       "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지."
+    },
+    {
+      "id": "guide-school-smoking-prevention-v1",
+      "title": "초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육",
+      "scheduled": "12/22 13:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224171614645",
+      "editorialNote": "기존 저장소 반영 13편 중 사례 9편, 안내 3편, 프로그램 1편. 학교 보건교육 담당자 대상 독립 안내, 실제 공연 대본이나 교육 효과를 단정하지 않음. 원본 공개 적합성 미확인에 따라 대체.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/school.html#smoking",
+        "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6764",
+        "https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/04/2e12ec82-bdb2-494c-b160-bd1c1899bad6.pdf#page=68",
+        "https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html"
+      ],
+      "relatedContentIds": [
+        "guide-school-booking-checklist-v1"
+      ],
+      "relatedSourceIds": [],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-smoking-prevention-ventriloquism-guide.html",
+      "photoCount": 0,
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용."
     }
   ]
 }

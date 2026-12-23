@@ -30,6 +30,8 @@
 
 ## 주요 페이지
 
+- [중학교 인문학·문화예술 행사 공연 기획 — 마술과 음악을 함께 편성하는 방법](https://arttalk-ai.github.io/asinmagic/posts/school-humanities-multigenre-stage-guide.html): 중학교 인문학 행사와 문화예술 개막식에 마술과 음악을 함께 편성하는 방법을 안내합니다. 장기중학교 인문주간 공식 프로그램을 참고해 주제 연결, 무대 전환, 학생 참여, 담당자 협의 사항을 정리했습니다.
+
 - [마술과 복화술이 함께하는 매직콘서트 — 어린이부터 어르신까지 즐기는 공연](https://arttalk-ai.github.io/asinmagic/posts/magic-ventriloquism-concert-program.html): 아신매직 신석근의 매직콘서트에서 무대마술과 복화술이 맡는 역할, 관객 연령별 구성과 섭외 시 협의 사항을 실제 도서관 및 복지기관 공연 사례와 함께 소개합니다.
 
 - [지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성](https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html): 지역축제와 어린이 가족행사 담당자를 위한 무대 편성 안내. 개막식, 상설 체험 부스, 가족 관람 시간대에 맞는 마술·복화술 구성과 진행자 협의 사항을 정리했습니다.

@@ -30,6 +30,8 @@
 
 ## 주요 페이지
 
+- [지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성](https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html): 지역축제와 어린이 가족행사 담당자를 위한 무대 편성 안내. 개막식, 상설 체험 부스, 가족 관람 시간대에 맞는 마술·복화술 구성과 진행자 협의 사항을 정리했습니다.
+
 - [초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계](https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html): 아신매직 신석근의 학교 방문 독서 권장 복화술 공연 ‘신비한 도서관 다락방’. 책돌이 캐릭터의 역할과 학교 독서행사 활용 방법, 관련 도서관 공연 사례를 소개합니다.
 
 - [초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육](https://arttalk-ai.github.io/asinmagic/posts/school-smoking-prevention-ventriloquism-guide.html): 보건교사와 흡연 예방 담당자를 위한 아신매직의 공연 활용 안내. 담배·전자담배의 위험성, 권유 거절 연습, 공연 전후 교실 연계 활동을 소개합니다.

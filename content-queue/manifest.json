@@ -188,7 +188,9 @@
       "source": "https://blog.naver.com/soopsoc/224142425040",
       "title": "인천 관교어린이도서관 독서권장 매직쇼 — 어린이 도서관 공연",
       "scheduled": "12/23 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-23 09시 content-queue source.json 404, ready 원본 없음. Drive 원문과 JPEG 4개 목록 및 첫 JPEG 직접 확인했으나 원래 공개 설정 확인 불가. 사진 미사용, 원본 보존.",
+      "sourceInventoryNote": "Drive 원문에 인천 공연 준비와 관객 반응 기록. 첫 JPEG는 독서 테마 무대 및 어린이 관객 뒤쪽, 공연 날짜 노출 없음. 공개 권한 확인 전 재게시하지 않음."
     },
     {
       "id": "224171607323",
@@ -583,6 +585,29 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
       "verificationNote": "2026-12-22 18시 main 6개 파일 및 신규 canonical, 고유 ID, BlogPosting, JPEG 3개 SHA 일치 재확인. 실제 Pages 게시글·목록·JPEG 3개 직접 조회 Internal Error. 공개 화면 검증 보류, 완료 미집계. 모바일 실기기 미검증."
+    },
+    {
+      "id": "guide-festival-family-program-planning-v1",
+      "title": "지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성",
+      "scheduled": "12/23 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224142425040",
+      "editorialNote": "공연 사례 공개 적합성 미확인으로 독립적 전문 안내 배정. 기존 축제 후기와 달리 프로그램 편성과 행사 진행 연결 중심. 기존 15편 분포 사례 9, 안내 4, 프로그램 2. 사진 없는 전문 안내 허용 규정 적용.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/programs.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-asan-childrens-day.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-pyeongtaek-mato-festival-magic-show.html"
+      ],
+      "relatedSourceIds": [
+        "224330004880"
+      ],
+      "relatedContentIds": [
+        "2026-12-16-pyeongtaek-mato-festival-magic-show"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html",
+      "photoCount": 0,
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용."
     }
   ]
 }

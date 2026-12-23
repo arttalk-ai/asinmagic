@@ -513,10 +513,10 @@
       "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 사용하지 않음.",
       "mainCommit": "966db627919b7f2835f9eee01d8820f5ce2a3630",
       "publicationDate": "2026-12-22T09:01:29+09:00",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50931519259",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "guide-school-smoking-prevention-v1",
@@ -541,10 +541,10 @@
       "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용.",
       "mainCommit": "2885310883ec39f10940722d4a7b79ea52cc104d",
       "publicationDate": "2026-12-22T13:00:58+09:00",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50968706185",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "program-school-reading-book-character-v1",
@@ -587,10 +587,10 @@
       ],
       "mainCommit": "290996e623e567eae1e747d842fcf3054bdb5a09",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "2026-12-22 18시 main 6개 파일 및 신규 canonical, 고유 ID, BlogPosting, JPEG 3개 SHA 일치 재확인. 실제 Pages 게시글·목록·JPEG 3개 직접 조회 Internal Error. 공개 화면 검증 보류, 완료 미집계. 모바일 실기기 미검증. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51018008033",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "guide-festival-family-program-planning-v1",
@@ -617,10 +617,10 @@
       "mainCommit": "dd971525bc38316c285076d203799ce5756f3fbe",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html",
       "publicationDate": "2026-12-23T09:01:59+09:00",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "2026-12-23 09시 main 신규 글 및 5개 동기화 파일 재조회 확인. canonical, content-id, BlogPosting JSON 파싱 검증. 실제 Pages 신규 글·홈·목록 직접 조회 Internal Error. 사진 없는 전문 안내. 공개 확인 전 완료 미집계. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51204180925",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "program-magic-ventriloquism-concert-v1",
@@ -659,10 +659,10 @@
       "mainCommit": "54e2133de6a33d148bc41937e7e7e047bcdac7e1",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/magic-ventriloquism-concert-program.html",
       "publicationDate": "2026-12-23T13:00:00+09:00",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "2026-12-23 13시 main 6개 파일, canonical, BlogPosting JSON 및 기존 원본 JPEG 3개 SHA 일치 확인. 신규 Pages 글, 목록과 JPEG 3개 직접 조회 Internal Error. push workflow 조회 0건. 공개 화면 검증 전 완료 미집계. 모바일 실기기 미검증. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51243357617",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "guide-school-humanities-multigenre-stage-v1",
@@ -686,17 +686,17 @@
       "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용.",
       "mainCommit": "29eaa7c346c4257ec7ff10a3e99a7f25720dcba5",
       "publicationDate": "2026-12-23T18:04:57+09:00",
-      "deploymentStatus": "unconfirmed",
-      "deploymentConclusion": null,
-      "deploymentRunUrl": null,
-      "verificationNote": "2026-12-23 18시 main 신규 HTML 및 관련 5개 파일 재조회 링크 확인, 고유 ID·BlogPosting 확인. 신규 글 및 목록 공개 URL Internal Error, curl DNS 해석 실패. push workflow 조회 0건. 사진 없는 전문 안내(0장). 공개 검증 보류, 완료 미집계."
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51294096259",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     },
     {
       "id": "program-light-magic-performance-v1",
       "title": "빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성",
       "scheduled": "12/24 09:00",
-      "status": "draft_ready",
-      "contentType": "program",
+      "status": "deployed_pending_verification",
+      "contentType": "program_intro",
       "replacesSlotOf": "224142421730",
       "editorialNote": "기존 18편(실제 사례 9, 전문 안내 6, 프로그램 3)에서 프로그램 소개 보강. 공식 프로그램과 이미 공개 검증된 실제 도서관 공연의 빛의 마술 사진 2장으로 독립 콘텐츠 작성. 여주 점봉초 사진에는 공연 연도가 보여 제외. 송정작은도서관 원본 보존.",
       "references": [
@@ -721,7 +721,15 @@
           "sha": "d6831fbbf29d547f91fea083a49288fbaa072233"
         }
       ],
-      "photoVerification": "main 기존 공개 사례 JPEG 2장 직접 열람, 날짜 노출 없음, 동일 파일 재사용. 신규 생성 또는 사진 변형 없음."
+      "photoVerification": "main 기존 공개 사례 JPEG 2장 직접 열람, 날짜 노출 없음, 동일 파일 재사용. 신규 생성 또는 사진 변형 없음.",
+      "mainCommit": "d2e62a36c415ef2c5361fb9bf05ee9197e0922e6",
+      "publicationDate": "2026-12-24",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/light-magic-led-performance-program.html",
+      "publishedTitle": "빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성",
+      "deploymentStatus": "in_progress",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51468599992",
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. 신규 글·홈·목록·사이트맵·RSS·llms main 반영 6파일 직접 재조회, 사진 2장 원본 파일 직접 확인. curl DNS 호스트 해석 실패. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
     }
   ]
 }

@@ -217,7 +217,9 @@
       "source": "https://blog.naver.com/soopsoc/224142421730",
       "title": "송정작은도서관 마술공연 — 작은 도서관 문화행사 사례",
       "scheduled": "12/24 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-24 오전 content-queue source.json 404, 미발행 ready 원본 없음. Drive index.html 및 실제 JPEG 3개 목록, 첫 JPEG 직접 열람. 원문 공개 설정 확인 불가로 사례 재게시 보류.",
+      "sourceInventoryNote": "원문: 송정작은도서관에서 6주간 진행한 마술수업의 참여자들과 공연에서 다시 만난 기록. 첫 JPEG는 검은 천을 활용하는 공연과 객석 뒤쪽; 날짜 없음. 백업 공개 권한 불명으로 미사용. 원본 보존."
     },
     {
       "id": "224142409648",
@@ -688,6 +690,38 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
       "verificationNote": "2026-12-23 18시 main 신규 HTML 및 관련 5개 파일 재조회 링크 확인, 고유 ID·BlogPosting 확인. 신규 글 및 목록 공개 URL Internal Error, curl DNS 해석 실패. push workflow 조회 0건. 사진 없는 전문 안내(0장). 공개 검증 보류, 완료 미집계."
+    },
+    {
+      "id": "program-light-magic-performance-v1",
+      "title": "빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성",
+      "scheduled": "12/24 09:00",
+      "status": "draft_ready",
+      "contentType": "program",
+      "replacesSlotOf": "224142421730",
+      "editorialNote": "기존 18편(실제 사례 9, 전문 안내 6, 프로그램 3)에서 프로그램 소개 보강. 공식 프로그램과 이미 공개 검증된 실제 도서관 공연의 빛의 마술 사진 2장으로 독립 콘텐츠 작성. 여주 점봉초 사진에는 공연 연도가 보여 제외. 송정작은도서관 원본 보존.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/programs.html#light-magic",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-gwangju-ilgok-library-magic-show.html",
+        "https://www.kossis.or.kr/web/sub/contents/10203.do"
+      ],
+      "relatedSourceIds": [
+        "223716385788",
+        "223716731706"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/light-magic-led-performance-program.html",
+      "photoCount": 2,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-4.jpg",
+          "sha": "ab0313f2c7cc6938b6d7a45bff82e8406025607f"
+        },
+        {
+          "path": "assets/posts/2026-12-20-gwangju-ilgok-library-magic-show-4.jpg",
+          "sha": "d6831fbbf29d547f91fea083a49288fbaa072233"
+        }
+      ],
+      "photoVerification": "main 기존 공개 사례 JPEG 2장 직접 열람, 날짜 노출 없음, 동일 파일 재사용. 신규 생성 또는 사진 변형 없음."
     }
   ]
 }

@@ -30,6 +30,8 @@
 
 ## 주요 페이지
 
+- [마술과 복화술이 함께하는 매직콘서트 — 어린이부터 어르신까지 즐기는 공연](https://arttalk-ai.github.io/asinmagic/posts/magic-ventriloquism-concert-program.html): 아신매직 신석근의 매직콘서트에서 무대마술과 복화술이 맡는 역할, 관객 연령별 구성과 섭외 시 협의 사항을 실제 도서관 및 복지기관 공연 사례와 함께 소개합니다.
+
 - [지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성](https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html): 지역축제와 어린이 가족행사 담당자를 위한 무대 편성 안내. 개막식, 상설 체험 부스, 가족 관람 시간대에 맞는 마술·복화술 구성과 진행자 협의 사항을 정리했습니다.
 
 - [초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계](https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html): 아신매직 신석근의 학교 방문 독서 권장 복화술 공연 ‘신비한 도서관 다락방’. 책돌이 캐릭터의 역할과 학교 독서행사 활용 방법, 관련 도서관 공연 사례를 소개합니다.

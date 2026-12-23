@@ -514,7 +514,7 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "verificationNote": "main 신규 HTML 및 canonical·고유 ID·BlogPosting, 홈/목록/sitemap/RSS/llms 링크 확인. 공개 Pages 신규 글과 목록 URL 직접 조회는 Internal Error, 최종 검증 보류. 사진 없는 전문 안내. 기존 글 재발행 금지. 12/22 오후 재조회에서도 공개 URL Internal Error. 배포 push 실행 미확인. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
     },
     {
       "id": "guide-school-smoking-prevention-v1",
@@ -542,7 +542,7 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "verificationNote": "main 파일 6개 재조회 일치; 공개 Pages 신규 글, 오전 글 및 목록 URL 직접 조회 Internal Error. 신규 글 사진 0장; 최종 공개 검증 보류. 12/22 18시 재조회도 공개 URL Internal Error, push workflow 조회 결과 0건. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
     },
     {
       "id": "program-school-reading-book-character-v1",
@@ -588,7 +588,7 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "2026-12-22 18시 main 6개 파일 및 신규 canonical, 고유 ID, BlogPosting, JPEG 3개 SHA 일치 재확인. 실제 Pages 게시글·목록·JPEG 3개 직접 조회 Internal Error. 공개 화면 검증 보류, 완료 미집계. 모바일 실기기 미검증. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "verificationNote": "2026-12-22 18시 main 6개 파일 및 신규 canonical, 고유 ID, BlogPosting, JPEG 3개 SHA 일치 재확인. 실제 Pages 게시글·목록·JPEG 3개 직접 조회 Internal Error. 공개 화면 검증 보류, 완료 미집계. 모바일 실기기 미검증. 12/23 09시 공개 글 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
     },
     {
       "id": "guide-festival-family-program-planning-v1",
@@ -618,7 +618,7 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "2026-12-23 09시 main 신규 글 및 5개 동기화 파일 재조회 확인. canonical, content-id, BlogPosting JSON 파싱 검증. 실제 Pages 신규 글·홈·목록 직접 조회 Internal Error. 사진 없는 전문 안내. 공개 확인 전 완료 미집계. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
+      "verificationNote": "2026-12-23 09시 main 신규 글 및 5개 동기화 파일 재조회 확인. canonical, content-id, BlogPosting JSON 파싱 검증. 실제 Pages 신규 글·홈·목록 직접 조회 Internal Error. 사진 없는 전문 안내. 공개 확인 전 완료 미집계. 12/23 13시 공개 URL 재조회 Internal Error, 완료 미집계 유지. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
     },
     {
       "id": "program-magic-ventriloquism-concert-v1",
@@ -660,13 +660,13 @@
       "deploymentStatus": "unconfirmed",
       "deploymentConclusion": null,
       "deploymentRunUrl": null,
-      "verificationNote": "2026-12-23 13시 main 6개 파일, canonical, BlogPosting JSON 및 기존 원본 JPEG 3개 SHA 일치 확인. 신규 Pages 글, 목록과 JPEG 3개 직접 조회 Internal Error. push workflow 조회 0건. 공개 화면 검증 전 완료 미집계. 모바일 실기기 미검증."
+      "verificationNote": "2026-12-23 13시 main 6개 파일, canonical, BlogPosting JSON 및 기존 원본 JPEG 3개 SHA 일치 확인. 신규 Pages 글, 목록과 JPEG 3개 직접 조회 Internal Error. push workflow 조회 0건. 공개 화면 검증 전 완료 미집계. 모바일 실기기 미검증. 12/23 18시 공개 URL 재조회 Internal Error, 완료 미집계 유지."
     },
     {
       "id": "guide-school-humanities-multigenre-stage-v1",
       "title": "중학교 인문학·문화예술 행사 공연 기획 — 마술과 음악을 함께 편성하는 방법",
       "scheduled": "12/23 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224118784160",
       "editorialNote": "기존 반영 17편(사례 9, 안내 5, 프로그램 3). 원본 공개 설정 미확인으로 독립 전문 안내. 초등학교 섭외 체크리스트와 달리 중학교 다장르 개막식의 무대 전환 및 주제 연결 중심. 공식 프로그램 편성 자료만 공개 사례로 인용, 원본 사진 미사용.",
@@ -681,7 +681,13 @@
       ],
       "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-humanities-multigenre-stage-guide.html",
       "photoCount": 0,
-      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용."
+      "photoVerification": "사진 없는 전문 안내. 비공개 백업 사진 미사용.",
+      "mainCommit": "29eaa7c346c4257ec7ff10a3e99a7f25720dcba5",
+      "publicationDate": "2026-12-23T18:04:57+09:00",
+      "deploymentStatus": "unconfirmed",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": null,
+      "verificationNote": "2026-12-23 18시 main 신규 HTML 및 관련 5개 파일 재조회 링크 확인, 고유 ID·BlogPosting 확인. 신규 글 및 목록 공개 URL Internal Error, curl DNS 해석 실패. push workflow 조회 0건. 사진 없는 전문 안내(0장). 공개 검증 보류, 완료 미집계."
     }
   ]
 }

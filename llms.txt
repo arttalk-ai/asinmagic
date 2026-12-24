@@ -18,81 +18,81 @@
 
 ## 학교로 찾아가는 복화술 공연 시리즈
 
-- [학교 복화술 교육공연 4종](https://arttalk-ai.github.io/asinmagic/#school-series): 신석근 복화술사, 전국 초등학교 전 학년 대상, 각 45분.
-- [학교폭력 예방 — 다롱아, 우리 친구하자!](https://arttalk-ai.github.io/asinmagic/school-violence.html): 다롱이와의 유쾌한 대화를 통해 친구 존중, 언어폭력과 따돌림 예방, 공감과 도움 요청을 배웁니다.
-- [흡연 예방 — 담배? 절대 안 돼!](https://arttalk-ai.github.io/asinmagic/school-smoking.html): 담배와 전자담배의 위험성, 흡연 권유 거절하기를 복화술과 마술로 재미있게 전달합니다.
-- [과학 탐험 — 외계인 토비의 과학 탐험](https://arttalk-ai.github.io/asinmagic/school-science.html): 외계인 토비와 함께 빛, 중력, 표면장력, 공기와 착시의 비밀을 탐구합니다.
-- [독서 권장 — 신비한 도서관 다락방](https://arttalk-ai.github.io/asinmagic/school-reading.html): 살아 움직이는 책과 신나는 이야기로 독서에 대한 흥미, 상상력과 창의력을 키웁니다.
+- [학교 복화술 교육공연 4종](https://asinmagic.co.kr/#school-series): 신석근 복화술사, 전국 초등학교 전 학년 대상, 각 45분.
+- [학교폭력 예방 — 다롱아, 우리 친구하자!](https://asinmagic.co.kr/school-violence.html): 다롱이와의 유쾌한 대화를 통해 친구 존중, 언어폭력과 따돌림 예방, 공감과 도움 요청을 배웁니다.
+- [흡연 예방 — 담배? 절대 안 돼!](https://asinmagic.co.kr/school-smoking.html): 담배와 전자담배의 위험성, 흡연 권유 거절하기를 복화술과 마술로 재미있게 전달합니다.
+- [과학 탐험 — 외계인 토비의 과학 탐험](https://asinmagic.co.kr/school-science.html): 외계인 토비와 함께 빛, 중력, 표면장력, 공기와 착시의 비밀을 탐구합니다.
+- [독서 권장 — 신비한 도서관 다락방](https://asinmagic.co.kr/school-reading.html): 살아 움직이는 책과 신나는 이야기로 독서에 대한 흥미, 상상력과 창의력을 키웁니다.
 
 ## 매직 페스타
 
-- [K-MAGIC FESTA 아신매직 매직 페스타](https://arttalk-ai.github.io/asinmagic/festival.html): 고창 매직페스티벌 2회(2022·2023), 인천 K-매직 페스타(2024), 부안 매직페스타(2025). 제2회 고창 5분 만에 전석 매진, 부안 하루 만에 전석 매진.
+- [K-MAGIC FESTA 아신매직 매직 페스타](https://asinmagic.co.kr/festival.html): 고창 매직페스티벌 2회(2022·2023), 인천 K-매직 페스타(2024), 부안 매직페스타(2025). 제2회 고창 5분 만에 전석 매진, 부안 하루 만에 전석 매진.
 
 ## 주요 페이지
 
-- [어린이집·유치원 복화술 공연 섭외 — 유아의 눈높이와 자발적 참여를 고려하는 방법](https://arttalk-ai.github.io/asinmagic/posts/preschool-ventriloquism-participation-guide.html): 어린이집과 유치원에서 복화술·마술 공연을 준비할 때 유아의 이해 수준, 자발적 참여, 감각 부담, 교사와의 협의 및 안전한 관람 방법을 안내합니다.
+- [어린이집·유치원 복화술 공연 섭외 — 유아의 눈높이와 자발적 참여를 고려하는 방법](https://asinmagic.co.kr/posts/preschool-ventriloquism-participation-guide.html): 어린이집과 유치원에서 복화술·마술 공연을 준비할 때 유아의 이해 수준, 자발적 참여, 감각 부담, 교사와의 협의 및 안전한 관람 방법을 안내합니다.
 
-- [기업 가족행사 마술공연 섭외 — 브랜드 이야기와 가족 참여를 연결하는 방법](https://arttalk-ai.github.io/asinmagic/posts/corporate-family-day-storytelling-magic-guide.html): 기업 창립기념식과 임직원 가족행사를 준비하는 담당자를 위해 행사 메시지의 스토리텔링, 관객 참여 설계, 공연 원고 검토 및 협의 항목을 정리했습니다.
+- [기업 가족행사 마술공연 섭외 — 브랜드 이야기와 가족 참여를 연결하는 방법](https://asinmagic.co.kr/posts/corporate-family-day-storytelling-magic-guide.html): 기업 창립기념식과 임직원 가족행사를 준비하는 담당자를 위해 행사 메시지의 스토리텔링, 관객 참여 설계, 공연 원고 검토 및 협의 항목을 정리했습니다.
 
-- [빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성](https://arttalk-ai.github.io/asinmagic/posts/light-magic-led-performance-program.html): 아신매직 신석근의 빛의 마술을 소개합니다. 그래픽 포이와 콘택트 저글링의 시각적 특징, 학교·도서관·행사 무대에서의 조명과 안전 협의 사항을 실제 공연 사례와 함께 안내합니다.
+- [빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성](https://asinmagic.co.kr/posts/light-magic-led-performance-program.html): 아신매직 신석근의 빛의 마술을 소개합니다. 그래픽 포이와 콘택트 저글링의 시각적 특징, 학교·도서관·행사 무대에서의 조명과 안전 협의 사항을 실제 공연 사례와 함께 안내합니다.
 
-- [중학교 인문학·문화예술 행사 공연 기획 — 마술과 음악을 함께 편성하는 방법](https://arttalk-ai.github.io/asinmagic/posts/school-humanities-multigenre-stage-guide.html): 중학교 인문학 행사와 문화예술 개막식에 마술과 음악을 함께 편성하는 방법을 안내합니다. 장기중학교 인문주간 공식 프로그램을 참고해 주제 연결, 무대 전환, 학생 참여, 담당자 협의 사항을 정리했습니다.
+- [중학교 인문학·문화예술 행사 공연 기획 — 마술과 음악을 함께 편성하는 방법](https://asinmagic.co.kr/posts/school-humanities-multigenre-stage-guide.html): 중학교 인문학 행사와 문화예술 개막식에 마술과 음악을 함께 편성하는 방법을 안내합니다. 장기중학교 인문주간 공식 프로그램을 참고해 주제 연결, 무대 전환, 학생 참여, 담당자 협의 사항을 정리했습니다.
 
-- [마술과 복화술이 함께하는 매직콘서트 — 어린이부터 어르신까지 즐기는 공연](https://arttalk-ai.github.io/asinmagic/posts/magic-ventriloquism-concert-program.html): 아신매직 신석근의 매직콘서트에서 무대마술과 복화술이 맡는 역할, 관객 연령별 구성과 섭외 시 협의 사항을 실제 도서관 및 복지기관 공연 사례와 함께 소개합니다.
+- [마술과 복화술이 함께하는 매직콘서트 — 어린이부터 어르신까지 즐기는 공연](https://asinmagic.co.kr/posts/magic-ventriloquism-concert-program.html): 아신매직 신석근의 매직콘서트에서 무대마술과 복화술이 맡는 역할, 관객 연령별 구성과 섭외 시 협의 사항을 실제 도서관 및 복지기관 공연 사례와 함께 소개합니다.
 
-- [지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성](https://arttalk-ai.github.io/asinmagic/posts/festival-family-magic-show-program-planning.html): 지역축제와 어린이 가족행사 담당자를 위한 무대 편성 안내. 개막식, 상설 체험 부스, 가족 관람 시간대에 맞는 마술·복화술 구성과 진행자 협의 사항을 정리했습니다.
+- [지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성](https://asinmagic.co.kr/posts/festival-family-magic-show-program-planning.html): 지역축제와 어린이 가족행사 담당자를 위한 무대 편성 안내. 개막식, 상설 체험 부스, 가족 관람 시간대에 맞는 마술·복화술 구성과 진행자 협의 사항을 정리했습니다.
 
-- [초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계](https://arttalk-ai.github.io/asinmagic/posts/school-reading-ventriloquism-book-character.html): 아신매직 신석근의 학교 방문 독서 권장 복화술 공연 ‘신비한 도서관 다락방’. 책돌이 캐릭터의 역할과 학교 독서행사 활용 방법, 관련 도서관 공연 사례를 소개합니다.
+- [초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계](https://asinmagic.co.kr/posts/school-reading-ventriloquism-book-character.html): 아신매직 신석근의 학교 방문 독서 권장 복화술 공연 ‘신비한 도서관 다락방’. 책돌이 캐릭터의 역할과 학교 독서행사 활용 방법, 관련 도서관 공연 사례를 소개합니다.
 
-- [초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육](https://arttalk-ai.github.io/asinmagic/posts/school-smoking-prevention-ventriloquism-guide.html): 보건교사와 흡연 예방 담당자를 위한 아신매직의 공연 활용 안내. 담배·전자담배의 위험성, 권유 거절 연습, 공연 전후 교실 연계 활동을 소개합니다.
-
-
-- [도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전](https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-venue-preparation.html): 도서관 독서권장 마술·복화술 공연을 준비하는 사서를 위한 실무 안내. 공간별 좌석 배치, 대사 전달, 조명, 장비 반입 및 어린이 관객의 안전한 참여를 정리했습니다.
-
-- [초등학교 과학 탐험 복화술 공연 — 외계인 토비와 함께하는 과학 이야기](https://arttalk-ai.github.io/asinmagic/posts/school-science-ventriloquism-toby.html): 아신매직 신석근의 학교로 찾아가는 과학 탐험 복화술 공연. 외계인 토비와 함께 빛·중력·표면장력·공기·착시를 살펴보는 프로그램과 학교 행사 준비 방법을 안내합니다.
+- [초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육](https://asinmagic.co.kr/posts/school-smoking-prevention-ventriloquism-guide.html): 보건교사와 흡연 예방 담당자를 위한 아신매직의 공연 활용 안내. 담배·전자담배의 위험성, 권유 거절 연습, 공연 전후 교실 연계 활동을 소개합니다.
 
 
-- [초등학교 학교폭력 예방 복화술 공연 — 존중과 도움 요청을 배우는 교육](https://arttalk-ai.github.io/asinmagic/posts/school-violence-prevention-ventriloquism-guide.html): 학교폭력 예방 공연을 준비하는 교사를 위한 안내. 아신매직의 다롱이 복화술 프로그램과 연결해 언어폭력·따돌림 예방, 공감, 안전한 도움 요청, 교실 후속 활동을 살펴봅니다.
+- [도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전](https://asinmagic.co.kr/posts/library-magic-show-venue-preparation.html): 도서관 독서권장 마술·복화술 공연을 준비하는 사서를 위한 실무 안내. 공간별 좌석 배치, 대사 전달, 조명, 장비 반입 및 어린이 관객의 안전한 참여를 정리했습니다.
 
-- [초등학교 마술공연 섭외 체크리스트 — 교육 목적부터 체육관 무대 준비까지](https://arttalk-ai.github.io/asinmagic/posts/school-magic-show-booking-checklist.html): 초등학교 마술·복화술 공연을 준비하는 교사를 위한 아신매직의 실무 안내. 교육 주제, 학년별 관객 구성, 체육관·강당 환경, 안전한 참여, 일정과 견적 협의 항목을 정리했습니다.
+- [초등학교 과학 탐험 복화술 공연 — 외계인 토비와 함께하는 과학 이야기](https://asinmagic.co.kr/posts/school-science-ventriloquism-toby.html): 아신매직 신석근의 학교로 찾아가는 과학 탐험 복화술 공연. 외계인 토비와 함께 빛·중력·표면장력·공기·착시를 살펴보는 프로그램과 학교 행사 준비 방법을 안내합니다.
 
-- [청주 직지문화축제 마술공연 — 고인쇄박물관 야외 무대의 복화술과 꽃마술](https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-cheongju-jikji-festival-magic-show.html): 청주 직지문화축제에서 아신매직 신석근 마술사가 고인쇄박물관 앞 야외 무대에 선보인 복화술과 꽃마술. 지역 문화축제 공연 섭외에 참고할 현장 사례입니다.
 
-- [광주 일곡도서관 독서권장 마술공연 — 달콤한 무한상상과 책돌이](https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-gwangju-ilgok-library-magic-show.html): 광주 북구 일곡도서관의 2023년 독서의 달 기념 공연. 아신매직 신석근 마술사의 비둘기·링마술, 책돌이 복화술, 빛의 마술과 가족 관객 참여 사례입니다.
+- [초등학교 학교폭력 예방 복화술 공연 — 존중과 도움 요청을 배우는 교육](https://asinmagic.co.kr/posts/school-violence-prevention-ventriloquism-guide.html): 학교폭력 예방 공연을 준비하는 교사를 위한 안내. 아신매직의 다롱이 복화술 프로그램과 연결해 언어폭력·따돌림 예방, 공감, 안전한 도움 요청, 교실 후속 활동을 살펴봅니다.
 
-- [여주 점봉초등학교 마술공연 — 링마술·복화술·LED로 함께한 찾아가는 인구교육](https://arttalk-ai.github.io/asinmagic/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html): 2026년 여주 점봉초등학교에서 아신매직 신석근 마술사가 링마술, 인형 복화술, LED 퍼포먼스를 선보인 찾아가는 인구교육 공연 사례. 학생 참여형 학교 문화예술행사 준비에 참고할 수 있습니다.
+- [초등학교 마술공연 섭외 체크리스트 — 교육 목적부터 체육관 무대 준비까지](https://asinmagic.co.kr/posts/school-magic-show-booking-checklist.html): 초등학교 마술·복화술 공연을 준비하는 교사를 위한 아신매직의 실무 안내. 교육 주제, 학년별 관객 구성, 체육관·강당 환경, 안전한 참여, 일정과 견적 협의 항목을 정리했습니다.
 
-- [경기 광주 요양원 어르신 마술공연 — 함께 웃고 소통한 한 시간](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html): 경기도 광주시의 한 요양원에서 아신매직 신석근 마술사가 어르신들과 함께한 한 시간의 마술공연. 복지시설 문화행사와 찾아가는 공연을 준비할 때 참고할 실제 사례입니다.
+- [청주 직지문화축제 마술공연 — 고인쇄박물관 야외 무대의 복화술과 꽃마술](https://asinmagic.co.kr/posts/2026-12-20-cheongju-jikji-festival-magic-show.html): 청주 직지문화축제에서 아신매직 신석근 마술사가 고인쇄박물관 앞 야외 무대에 선보인 복화술과 꽃마술. 지역 문화축제 공연 섭외에 참고할 현장 사례입니다.
 
-- [장성중앙도서관 어린이 독서권장 마술공연 — 책돌이와 다롱이가 전하는 책 이야기](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-jangseong-central-library.html): 장성중앙도서관에서 장성군 유치원 원생들과 함께한 아신매직 신석근의 ‘달콤한 무한상상’. 책돌이·다롱이 복화술, 링마술, 빛의 마술이 어우러진 독서문화행사 사례입니다.
+- [광주 일곡도서관 독서권장 마술공연 — 달콤한 무한상상과 책돌이](https://asinmagic.co.kr/posts/2026-12-20-gwangju-ilgok-library-magic-show.html): 광주 북구 일곡도서관의 2023년 독서의 달 기념 공연. 아신매직 신석근 마술사의 비둘기·링마술, 책돌이 복화술, 빛의 마술과 가족 관객 참여 사례입니다.
 
-- [2026 평택 내리문화공원 수국전시회 — 가족축제 마술·복화술·버블 공연](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-pyeongtaek-naeri-hydrangea-festival.html): 2026년 6월 평택 내리문화공원 수국전시회에서 아신매직 신석근 마술사와 최강보 버블아티스트가 선보인 야외 가족 공연. 마술·복화술·버블과 통기타·보컬이 어우러진 축제 사례입니다.
+- [여주 점봉초등학교 마술공연 — 링마술·복화술·LED로 함께한 찾아가는 인구교육](https://asinmagic.co.kr/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html): 2026년 여주 점봉초등학교에서 아신매직 신석근 마술사가 링마술, 인형 복화술, LED 퍼포먼스를 선보인 찾아가는 인구교육 공연 사례. 학생 참여형 학교 문화예술행사 준비에 참고할 수 있습니다.
 
-- [길리어드코리아 창립 15주년 Family Day — 책의 메시지를 담은 기업 마술공연](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gilead-korea-family-day.html): 길리어드코리아 창립 15주년 임직원 가족행사에서 아신매직 신석근 마술사가 『모험의 유리병』을 주제로 제작한 맞춤형 스토리텔링 마술공연 사례입니다.
-- [대구 본리도서관 독서문화행사 — 책돌이 복화술과 어린이 매직쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-daegu-bonri-library.html): 대구 본리도서관에서 펼쳐진 신석근 마술사의 독서권장 매직쇼. 비둘기 마술, 콘택트 저글링, 책돌이 복화술, 빛과 꽃의 마술을 함께한 가족 공연 사례입니다.
-- [아산 어린이날 축제 마술공연 — 가족이 함께 즐기는 야외 매직쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-asan-childrens-day.html): 2026년 5월 5일 아산 드림하이 페스티벌에서 신석근 마술사가 선보인 링마술·실크마술·코미디 매직. 어린이와 가족을 위한 야외 행사 공연 사례입니다.
+- [경기 광주 요양원 어르신 마술공연 — 함께 웃고 소통한 한 시간](https://asinmagic.co.kr/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html): 경기도 광주시의 한 요양원에서 아신매직 신석근 마술사가 어르신들과 함께한 한 시간의 마술공연. 복지시설 문화행사와 찾아가는 공연을 준비할 때 참고할 실제 사례입니다.
 
-- [복화술사와의 만남 — 평택 모락모락에서 열린 2시간 복화술 워크숍](https://arttalk-ai.github.io/asinmagic/posts/2026-12-17-morakmorak-ventriloquism-workshop.html): 2025년 11월 30일 13:00~15:00, 경기도 평택시 배미2길 49 생활문화거점 공간 모락모락(운영 모두의 아트 MOA, 후원 평택시·평택시문화재단)에서 열린 〈작가와의 만남 — 복화술사와의 만남〉 기록. 일반 시민·가족 대상, 신석근 1인 진행, 2시간 워크숍, 입을 움직이지 않고 말하기·인형과 대화하는 연기 배우기·복화술을 재미있게 하는 방법
-- [여주 매류초등학교 인구교육 — 마술·복화술·샌드아트로 채운 90분](https://arttalk-ai.github.io/asinmagic/posts/2026-12-17-yeoju-population-education-magic-show.html): 여주시가 관내 학교로 찾아가는 인구교육의 2026년 첫 무대. 경기도 여주시 세종대왕면 매류초등학교(양화로 592) 체육관에서 초등학생을 대상으로 진행한 공연형 교육 90분. 마술·복화술·빛의마술(신석근)과 인구교육 특강, 샌드아트를 팀으로 구성(1인 단독 진행 아님)
-- [2026 소사벌 단오제 마술공연 — 비 내리는 평택문화원 무대의 링마술과 버블쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-17-sosabeol-danoje-magic-show.html): 2026년 6월 20일 평택시농업생태원(경기도 평택시 오성면 청오로 33-34)에서 열린 2026 소사벌 단오제(평택문화원 주최·주관)의 마술·버블 공연 후기. 가족 관객, 신석근 마술사와 버블아티스트 최강보의 팀 공연(버블 협연, 1인 단독 아님), 링마술·비둘기 마술·버블쇼
+- [장성중앙도서관 어린이 독서권장 마술공연 — 책돌이와 다롱이가 전하는 책 이야기](https://asinmagic.co.kr/posts/2026-12-19-jangseong-central-library.html): 장성중앙도서관에서 장성군 유치원 원생들과 함께한 아신매직 신석근의 ‘달콤한 무한상상’. 책돌이·다롱이 복화술, 링마술, 빛의 마술이 어우러진 독서문화행사 사례입니다.
 
-- [평택시 장애인회관 마술공연 — 장애인합창단과 함께한 신석근의 매직쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-pyeongtaek-disability-center-magic-show.html): 평택시 장애인회관에서 장애인합창단과 함께한 아신매직 신석근 마술사의 공연 후기. 무대마술과 복화술로 관객과 웃음을 나눈 지역 문화예술행사를 소개합니다.
+- [2026 평택 내리문화공원 수국전시회 — 가족축제 마술·복화술·버블 공연](https://asinmagic.co.kr/posts/2026-12-19-pyeongtaek-naeri-hydrangea-festival.html): 2026년 6월 평택 내리문화공원 수국전시회에서 아신매직 신석근 마술사와 최강보 버블아티스트가 선보인 야외 가족 공연. 마술·복화술·버블과 통기타·보컬이 어우러진 축제 사례입니다.
 
-- [아신매직 소개](https://arttalk-ai.github.io/asinmagic/): 아신매직·신석근 소개, 프로그램 개요, 최근 공연 기록, 공연 소식, 자주 묻는 질문(FAQ), 섭외 문의
-- [프로그램](https://arttalk-ai.github.io/asinmagic/programs.html): 도서관 독서권장 매직쇼, 축제·행사·송년회 1인 단독 공연, 저자특강·인공지능 강의, 공연 레퍼토리, 주요 공연 기록, 섭외 진행 안내
-- [공연 소식](https://arttalk-ai.github.io/asinmagic/posts/): 공연 후기와 프로그램 안내 블로그
-- [국립강원전문과학관 〈외계인 토비의 과학탐험〉 — 마술로 배우는 과학, 4회 공연](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-wonju-science-magic-show.html): 2026년 어린이날 연휴(5.2~5.3) 원주 국립강원전문과학관(강원특별자치도 원주시 북원로 2790) 1층 강당에서 총 4회 공연한 과학문화 공연 후기. 가족 관객, 60분, 신석근 1인 진행, 마술·복화술·스토리텔링 구성
-- [대학교 문화콘텐츠 입문 특강 — 마술을 콘텐츠로 읽는 90분](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-university-culture-content-lecture.html): 2019년 12월 서울 소재 대학교 문화콘텐츠 입문 과목 특강 기록. 학부생 80여 명, 90분, ‘딴짓’을 키워드로 한 마술·콘텐츠 이야기, 마술·복화술·콘택트저글링 시연 포함
-- [광주 빛고을국민안전체험관 마술공연 — 유치원생 200명과 나눈 소방관 이야기](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-gwangju-bitgoeul-safety-magic-show.html): 2025년 12월 광주 북구 빛고을국민안전체험관(능안로30번길 3)에서 유치원생 200명을 대상으로 진행한 기관 초청 마술·복화술 공연 후기. 인형 다롱이, 소방관 이야기, 원별 기념사진 촬영
-- [평택 마토축제 야외 마술공연 — 뮤지컬을 소재로 한 무대](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-pyeongtaek-mato-festival-magic-show.html): 2024년 9월 28일 평택 안정리예술인광장(팽석읍 안정쇼핑로 11)에서 열린 2024 마토 축제(9월 마토예술제) 야외 마술공연 후기. 뮤지컬을 소재로 한 구성, 관객 참여형 마술 체험, 신석근 1인 단독 공연
-- [회화초등학교 마술공연 — 아침 9시 1교시, 체육관에서 시작한 초등학교 매직쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-hoehwa-elementary-school-magic-show.html): 2025년 12월 15일 경남 고성군 회화면 회화초등학교에서 1교시 수업으로 진행한 초등학교 마술공연 〈달콤한 무한상상〉 공연 후기. 초등학생 대상, 신석근 1인 진행, 체육관 무대, 마술·복화술·관객 참여형 구성
-- [시립청북어린이집 어린이집 마술공연 — 45분, 아이들 눈높이에 맞춘 유아 마술·복화술](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-cheongbuk-daycare-magic-show.html): 2025년 1월 평택시 청북읍 시립청북어린이집에서 진행한 어린이집 마술공연 〈달콤한 무한상상〉 공연 후기. 어린이집 원아 대상, 신석근 1인 진행, 약 45분, 마술·복화술·빛의 마술·공기대포 구성
-- [광양 용강도서관 〈신비한 도서관 다락방〉 — 방석에 앉은 아이들과 만든 한 시간](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-gwangyang-yonggang-library-magic-show.html): 2026년 3월 광양 용강도서관(광양시 광양읍)에서 진행한 도서관 독서권장 매직쇼 〈신비한 도서관 다락방〉 공연 후기. 어린이·가족 대상, 신석근 1인 진행, 마술·복화술·관객 참여형 구성
-- [도서관 독서권장 매직쇼는 어떻게 진행되나요?](https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-guide.html): '신비한 도서관 다락방'·'달콤한 무한상상'·'신비한 작은도서관 다락방' 구성과 도서관 공연 사례
-- [평택고등학교 '은행나무' 송년회에서의 마술 공연](https://arttalk-ai.github.io/asinmagic/posts/2026-12-15-pyeongtaek-high-school-magic-show.html): 2026년 12월 12일 티웨딩홀, 평택고등학교 은행나무회 이·취임식 및 송년의 밤 마술 공연 기록
-- [활동 프로필 PDF](https://arttalk-ai.github.io/asinmagic/assets/sin-seokgeun-profile-2026.pdf): 신석근 문화예술 활동 프로필 (A4 1장)
+- [길리어드코리아 창립 15주년 Family Day — 책의 메시지를 담은 기업 마술공연](https://asinmagic.co.kr/posts/2026-12-19-gilead-korea-family-day.html): 길리어드코리아 창립 15주년 임직원 가족행사에서 아신매직 신석근 마술사가 『모험의 유리병』을 주제로 제작한 맞춤형 스토리텔링 마술공연 사례입니다.
+- [대구 본리도서관 독서문화행사 — 책돌이 복화술과 어린이 매직쇼](https://asinmagic.co.kr/posts/2026-12-19-daegu-bonri-library.html): 대구 본리도서관에서 펼쳐진 신석근 마술사의 독서권장 매직쇼. 비둘기 마술, 콘택트 저글링, 책돌이 복화술, 빛과 꽃의 마술을 함께한 가족 공연 사례입니다.
+- [아산 어린이날 축제 마술공연 — 가족이 함께 즐기는 야외 매직쇼](https://asinmagic.co.kr/posts/2026-12-19-asan-childrens-day.html): 2026년 5월 5일 아산 드림하이 페스티벌에서 신석근 마술사가 선보인 링마술·실크마술·코미디 매직. 어린이와 가족을 위한 야외 행사 공연 사례입니다.
 
-- [주봉초등학교 마술공연 — 아이들의 상상력을 키우는 신석근 마술사의 찾아가는 매직쇼](https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-jubong-elementary-school-magic-show.html): 주봉초등학교에서 진행한 아신매직 신석근 마술사의 〈달콤한 무한상상〉. 초등학생을 위한 마술·복화술·관객 참여형 학교 문화예술공연 사례와 섭외 안내.
+- [복화술사와의 만남 — 평택 모락모락에서 열린 2시간 복화술 워크숍](https://asinmagic.co.kr/posts/2026-12-17-morakmorak-ventriloquism-workshop.html): 2025년 11월 30일 13:00~15:00, 경기도 평택시 배미2길 49 생활문화거점 공간 모락모락(운영 모두의 아트 MOA, 후원 평택시·평택시문화재단)에서 열린 〈작가와의 만남 — 복화술사와의 만남〉 기록. 일반 시민·가족 대상, 신석근 1인 진행, 2시간 워크숍, 입을 움직이지 않고 말하기·인형과 대화하는 연기 배우기·복화술을 재미있게 하는 방법
+- [여주 매류초등학교 인구교육 — 마술·복화술·샌드아트로 채운 90분](https://asinmagic.co.kr/posts/2026-12-17-yeoju-population-education-magic-show.html): 여주시가 관내 학교로 찾아가는 인구교육의 2026년 첫 무대. 경기도 여주시 세종대왕면 매류초등학교(양화로 592) 체육관에서 초등학생을 대상으로 진행한 공연형 교육 90분. 마술·복화술·빛의마술(신석근)과 인구교육 특강, 샌드아트를 팀으로 구성(1인 단독 진행 아님)
+- [2026 소사벌 단오제 마술공연 — 비 내리는 평택문화원 무대의 링마술과 버블쇼](https://asinmagic.co.kr/posts/2026-12-17-sosabeol-danoje-magic-show.html): 2026년 6월 20일 평택시농업생태원(경기도 평택시 오성면 청오로 33-34)에서 열린 2026 소사벌 단오제(평택문화원 주최·주관)의 마술·버블 공연 후기. 가족 관객, 신석근 마술사와 버블아티스트 최강보의 팀 공연(버블 협연, 1인 단독 아님), 링마술·비둘기 마술·버블쇼
+
+- [평택시 장애인회관 마술공연 — 장애인합창단과 함께한 신석근의 매직쇼](https://asinmagic.co.kr/posts/2026-12-16-pyeongtaek-disability-center-magic-show.html): 평택시 장애인회관에서 장애인합창단과 함께한 아신매직 신석근 마술사의 공연 후기. 무대마술과 복화술로 관객과 웃음을 나눈 지역 문화예술행사를 소개합니다.
+
+- [아신매직 소개](https://asinmagic.co.kr/): 아신매직·신석근 소개, 프로그램 개요, 최근 공연 기록, 공연 소식, 자주 묻는 질문(FAQ), 섭외 문의
+- [프로그램](https://asinmagic.co.kr/programs.html): 도서관 독서권장 매직쇼, 축제·행사·송년회 1인 단독 공연, 저자특강·인공지능 강의, 공연 레퍼토리, 주요 공연 기록, 섭외 진행 안내
+- [공연 소식](https://asinmagic.co.kr/posts/): 공연 후기와 프로그램 안내 블로그
+- [국립강원전문과학관 〈외계인 토비의 과학탐험〉 — 마술로 배우는 과학, 4회 공연](https://asinmagic.co.kr/posts/2026-12-16-wonju-science-magic-show.html): 2026년 어린이날 연휴(5.2~5.3) 원주 국립강원전문과학관(강원특별자치도 원주시 북원로 2790) 1층 강당에서 총 4회 공연한 과학문화 공연 후기. 가족 관객, 60분, 신석근 1인 진행, 마술·복화술·스토리텔링 구성
+- [대학교 문화콘텐츠 입문 특강 — 마술을 콘텐츠로 읽는 90분](https://asinmagic.co.kr/posts/2026-12-16-university-culture-content-lecture.html): 2019년 12월 서울 소재 대학교 문화콘텐츠 입문 과목 특강 기록. 학부생 80여 명, 90분, ‘딴짓’을 키워드로 한 마술·콘텐츠 이야기, 마술·복화술·콘택트저글링 시연 포함
+- [광주 빛고을국민안전체험관 마술공연 — 유치원생 200명과 나눈 소방관 이야기](https://asinmagic.co.kr/posts/2026-12-16-gwangju-bitgoeul-safety-magic-show.html): 2025년 12월 광주 북구 빛고을국민안전체험관(능안로30번길 3)에서 유치원생 200명을 대상으로 진행한 기관 초청 마술·복화술 공연 후기. 인형 다롱이, 소방관 이야기, 원별 기념사진 촬영
+- [평택 마토축제 야외 마술공연 — 뮤지컬을 소재로 한 무대](https://asinmagic.co.kr/posts/2026-12-16-pyeongtaek-mato-festival-magic-show.html): 2024년 9월 28일 평택 안정리예술인광장(팽석읍 안정쇼핑로 11)에서 열린 2024 마토 축제(9월 마토예술제) 야외 마술공연 후기. 뮤지컬을 소재로 한 구성, 관객 참여형 마술 체험, 신석근 1인 단독 공연
+- [회화초등학교 마술공연 — 아침 9시 1교시, 체육관에서 시작한 초등학교 매직쇼](https://asinmagic.co.kr/posts/2026-12-16-hoehwa-elementary-school-magic-show.html): 2025년 12월 15일 경남 고성군 회화면 회화초등학교에서 1교시 수업으로 진행한 초등학교 마술공연 〈달콤한 무한상상〉 공연 후기. 초등학생 대상, 신석근 1인 진행, 체육관 무대, 마술·복화술·관객 참여형 구성
+- [시립청북어린이집 어린이집 마술공연 — 45분, 아이들 눈높이에 맞춘 유아 마술·복화술](https://asinmagic.co.kr/posts/2026-12-16-cheongbuk-daycare-magic-show.html): 2025년 1월 평택시 청북읍 시립청북어린이집에서 진행한 어린이집 마술공연 〈달콤한 무한상상〉 공연 후기. 어린이집 원아 대상, 신석근 1인 진행, 약 45분, 마술·복화술·빛의 마술·공기대포 구성
+- [광양 용강도서관 〈신비한 도서관 다락방〉 — 방석에 앉은 아이들과 만든 한 시간](https://asinmagic.co.kr/posts/2026-12-16-gwangyang-yonggang-library-magic-show.html): 2026년 3월 광양 용강도서관(광양시 광양읍)에서 진행한 도서관 독서권장 매직쇼 〈신비한 도서관 다락방〉 공연 후기. 어린이·가족 대상, 신석근 1인 진행, 마술·복화술·관객 참여형 구성
+- [도서관 독서권장 매직쇼는 어떻게 진행되나요?](https://asinmagic.co.kr/posts/library-magic-show-guide.html): '신비한 도서관 다락방'·'달콤한 무한상상'·'신비한 작은도서관 다락방' 구성과 도서관 공연 사례
+- [평택고등학교 '은행나무' 송년회에서의 마술 공연](https://asinmagic.co.kr/posts/2026-12-15-pyeongtaek-high-school-magic-show.html): 2026년 12월 12일 티웨딩홀, 평택고등학교 은행나무회 이·취임식 및 송년의 밤 마술 공연 기록
+- [활동 프로필 PDF](https://asinmagic.co.kr/assets/sin-seokgeun-profile-2026.pdf): 신석근 문화예술 활동 프로필 (A4 1장)
+
+- [주봉초등학교 마술공연 — 아이들의 상상력을 키우는 신석근 마술사의 찾아가는 매직쇼](https://asinmagic.co.kr/posts/2026-12-16-jubong-elementary-school-magic-show.html): 주봉초등학교에서 진행한 아신매직 신석근 마술사의 〈달콤한 무한상상〉. 초등학생을 위한 마술·복화술·관객 참여형 학교 문화예술공연 사례와 섭외 안내.
 
 ## 프로그램
 
@@ -160,6 +160,6 @@
 
 ## 기타
 
-- [사이트맵](https://arttalk-ai.github.io/asinmagic/sitemap.xml)
-- [RSS 피드](https://arttalk-ai.github.io/asinmagic/feed.xml)
-- [robots.txt](https://arttalk-ai.github.io/asinmagic/robots.txt) — Googlebot, GPTBot, OAI-SearchBot, ChatGPT-User, Google-Extended, ClaudeBot, PerplexityBot, Yeti 등 모든 크롤러 허용
+- [사이트맵](https://asinmagic.co.kr/sitemap.xml)
+- [RSS 피드](https://asinmagic.co.kr/feed.xml)
+- [robots.txt](https://asinmagic.co.kr/robots.txt) — Googlebot, GPTBot, OAI-SearchBot, ChatGPT-User, Google-Extended, ClaudeBot, PerplexityBot, Yeti 등 모든 크롤러 허용

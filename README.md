@@ -3,7 +3,7 @@
 마술사 신석근의 공연 브랜드 **아신매직(AsinMagic)** 공개 소개·블로그 사이트입니다.
 GitHub Pages(정적 HTML)로 배포하며, 검색엔진(Google·네이버 등)과 AI 검색(ChatGPT·Gemini·Claude·Perplexity 등)이 내용을 그대로 읽고 인용할 수 있도록 순수 HTML로 작성했습니다.
 
-- 배포 주소: https://arttalk-ai.github.io/asinmagic/
+- 배포 주소: https://asinmagic.co.kr/
 - 저장소: https://github.com/arttalk-ai/asinmagic
 
 ## 사이트 구성
@@ -39,14 +39,9 @@ GitHub Pages(정적 HTML)로 배포하며, 검색엔진(Google·네이버 등)�
 5. `llms.txt`의 주요 페이지 목록에 새 글을 추가합니다.
 6. commit 후 `main` 브랜치에 push하면 1~2분 안에 GitHub Pages에 반영됩니다.
 
-## 도메인 연결 시
+## 공식 도메인
 
-현재 모든 canonical·sitemap·llms.txt URL은 `https://arttalk-ai.github.io/asinmagic/` 기준입니다.
-나중에 `www.asinmagic.co.kr` 같은 자체 도메인을 연결하면 저장소 루트에 `CNAME` 파일을 두고, 위 URL 접두사를 일괄 치환해야 합니다.
-
-```bash
-grep -rl "arttalk-ai.github.io/asinmagic" . --include="*.html" --include="*.xml" --include="*.txt" | xargs sed -i 's#https://arttalk-ai.github.io/asinmagic#https://www.asinmagic.co.kr#g'
-```
+모든 canonical·OG·JSON-LD·sitemap·RSS·llms.txt URL은 `https://asinmagic.co.kr/` 기준입니다. 저장소 루트의 `CNAME` 파일은 `asinmagic.co.kr`로 유지합니다. 새 글과 사이트 목록·피드·메타데이터에도 이 주소를 사용합니다.
 
 ## 사실 근거
 

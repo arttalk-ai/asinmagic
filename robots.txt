@@ -1,4 +1,4 @@
-# 아신매직 (AsinMagic) — https://arttalk-ai.github.io/asinmagic/
+# 아신매직 (AsinMagic) — https://asinmagic.co.kr/
 # 검색엔진과 AI 검색·학습 봇 모두에게 공개된 페이지를 허용합니다.
 
 User-agent: Googlebot
@@ -37,4 +37,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://arttalk-ai.github.io/asinmagic/sitemap.xml
+Sitemap: https://asinmagic.co.kr/sitemap.xml

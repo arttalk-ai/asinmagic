@@ -740,7 +740,7 @@
       "id": "guide-corporate-family-day-storytelling-v1",
       "title": "기업 가족행사 마술공연 섭외 — 브랜드 이야기와 가족 참여를 연결하는 방법",
       "scheduled": "12/24 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "전문 안내",
       "replacesSlotOf": "224142409648",
       "editorialNote": "나주 공연 원본 공개 및 촬영자 재사용 권한 미확인으로 별도 전문 안내. 기업의 행사 메시지, 원고 검토와 관객 참여 설계 중심으로 기존 기업 사례 및 지역축제 편성 안내와 차별화. 사진 없이 작성.",
@@ -753,7 +753,11 @@
       ],
       "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/corporate-family-day-storytelling-magic-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 예외: 이미지 없음"
+      "photoVerification": "전문 안내 예외: 이미지 없음",
+      "mainCommit": "b324837f11d58b2170134b77ab7a94c2c294fe15",
+      "publicationDate": "2026-12-24T12:56:38+09:00",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/corporate-family-day-storytelling-magic-guide.html",
+      "verificationNote": "2026-12-24 13시 회차 main의 신규 HTML 및 동기화 파일 총 6개 읽기 검증. 웹 조회 Internal Error 및 직접 GET DNS 해석 실패로 공개 URL 및 목록 미검증. 재발행하지 않고 공개 확인만 재시도."
     }
   ]
 }

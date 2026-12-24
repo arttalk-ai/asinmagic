@@ -226,7 +226,9 @@
       "source": "https://blog.naver.com/soopsoc/224142409648",
       "title": "나주 영산강축제 — 마술·버블·벌룬 융복합 공연",
       "scheduled": "12/24 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-24 13시 회차: source.json 404, 미발행 ready 원본 없음. Drive 원문과 JPEG 4장 목록 및 첫 JPEG 직접 열람. 원문 공개 설정 및 촬영자 사진 재게시 권한 미확인으로 공연 사례 발행 보류.",
+      "sourceInventoryNote": "원문은 나주 영산강축제 잔디광장 마술·버블·벌룬 공연 기록. 첫 JPEG는 야외 잔디에서 복화술 인형과 신석근, 날짜 노출 없음. 사진은 원문에 별도 촬영자가 언급되어 재게시 권한 확인 전 미사용. 원본 보존."
     },
     {
       "id": "223716257712",
@@ -494,7 +496,7 @@
       "id": "guide-library-performance-space-v1",
       "title": "도서관 마술공연 준비 방법 — 시청각실과 작은도서관의 좌석·음향·안전",
       "scheduled": "12/22 09:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "224171722232",
       "editorialNote": "기존 12편(사례 9, 안내 2, 프로그램 1)의 유형 균형 및 도서관 원문 공개 적합성 미확인에 따른 대체. 기존 프로그램 구성 안내와 달리 객석·음향·안전·장비 반입 중심.",
@@ -516,13 +518,14 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50931519259",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/23 오전 실제 Pages 본문·목록 및 해당 JPEG 0장 공개 확인. 재발행 없음.",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/library-magic-show-venue-preparation.html"
     },
     {
       "id": "guide-school-smoking-prevention-v1",
       "title": "초등학교 흡연 예방 복화술 공연 — 전자담배 오해와 흡연 권유 거절 교육",
       "scheduled": "12/22 13:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "224171614645",
       "editorialNote": "기존 저장소 반영 13편 중 사례 9편, 안내 3편, 프로그램 1편. 학교 보건교육 담당자 대상 독립 안내, 실제 공연 대본이나 교육 효과를 단정하지 않음. 원본 공개 적합성 미확인에 따라 대체.",
@@ -544,13 +547,14 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/50968706185",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/23 오전 실제 Pages 본문·목록 및 해당 JPEG 0장 공개 확인. 재발행 없음.",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-smoking-prevention-ventriloquism-guide.html"
     },
     {
       "id": "program-school-reading-book-character-v1",
       "title": "초등학교 독서 권장 복화술 공연 — 책돌이와 함께 여는 이야기의 세계",
       "scheduled": "12/22 18:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "program_intro",
       "replacesSlotOf": "223716244832",
       "editorialNote": "프로그램 소개 비중 보강, 학교 독서 권장 프로그램과 교실 연계 질문 중심. 기존 공개 도서관 사례 사진을 관련 공연으로 명시.",
@@ -590,13 +594,13 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51018008033",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/23 오전 실제 Pages 본문·목록 및 해당 JPEG 3장 공개 확인. 재발행 없음."
     },
     {
       "id": "guide-festival-family-program-planning-v1",
       "title": "지역축제 가족 마술공연 기획 — 개막식·체험 부스와 어울리는 무대 편성",
       "scheduled": "12/23 09:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "224142425040",
       "editorialNote": "공연 사례 공개 적합성 미확인으로 독립적 전문 안내 배정. 기존 축제 후기와 달리 프로그램 편성과 행사 진행 연결 중심. 기존 15편 분포 사례 9, 안내 4, 프로그램 2. 사진 없는 전문 안내 허용 규정 적용.",
@@ -620,13 +624,13 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51204180925",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/23 오전 실제 Pages 본문·목록 및 해당 JPEG 0장 공개 확인. 재발행 없음."
     },
     {
       "id": "program-magic-ventriloquism-concert-v1",
       "title": "마술과 복화술이 함께하는 매직콘서트 — 어린이부터 어르신까지 즐기는 공연",
       "scheduled": "12/23 13:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "program_intro",
       "replacesSlotOf": "224171607323",
       "editorialNote": "기존 16편 중 사례 9·안내 5·프로그램 2. 공식 공연 콘텐츠와 도서관·어르신 공연 사례를 바탕으로 복화술과 무대마술의 역할 및 관객별 구성 협의 소개. 단일 사건 후기 아님.",
@@ -662,13 +666,13 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51243357617",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/24 오전 실제 Pages 본문·목록 및 해당 JPEG 3장 공개 확인. 재발행 없음."
     },
     {
       "id": "guide-school-humanities-multigenre-stage-v1",
       "title": "중학교 인문학·문화예술 행사 공연 기획 — 마술과 음악을 함께 편성하는 방법",
       "scheduled": "12/23 18:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "224118784160",
       "editorialNote": "기존 반영 17편(사례 9, 안내 5, 프로그램 3). 원본 공개 설정 미확인으로 독립 전문 안내. 초등학교 섭외 체크리스트와 달리 중학교 다장르 개막식의 무대 전환 및 주제 연결 중심. 공식 프로그램 편성 자료만 공개 사례로 인용, 원본 사진 미사용.",
@@ -689,13 +693,14 @@
       "deploymentStatus": "completed",
       "deploymentConclusion": "success",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51294096259",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/24 오전 실제 Pages 본문·목록 및 해당 JPEG 0장 공개 확인. 재발행 없음.",
+      "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/school-humanities-multigenre-stage-guide.html"
     },
     {
       "id": "program-light-magic-performance-v1",
       "title": "빛의 마술 공연 — 그래픽 포이와 LED 퍼포먼스의 무대 구성",
       "scheduled": "12/24 09:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "program_intro",
       "replacesSlotOf": "224142421730",
       "editorialNote": "기존 18편(실제 사례 9, 전문 안내 6, 프로그램 3)에서 프로그램 소개 보강. 공식 프로그램과 이미 공개 검증된 실제 도서관 공연의 빛의 마술 사진 2장으로 독립 콘텐츠 작성. 여주 점봉초 사진에는 공연 연도가 보여 제외. 송정작은도서관 원본 보존.",
@@ -729,7 +734,7 @@
       "deploymentStatus": "in_progress",
       "deploymentConclusion": null,
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51468599992",
-      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. 신규 글·홈·목록·사이트맵·RSS·llms main 반영 6파일 직접 재조회, 사진 2장 원본 파일 직접 확인. curl DNS 호스트 해석 실패. Pages 작업 기록과 공개 화면 검증은 별도로 집계."
+      "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. 신규 글·홈·목록·사이트맵·RSS·llms main 반영 6파일 직접 재조회, 사진 2장 원본 파일 직접 확인. curl DNS 호스트 해석 실패. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/24 오전 실제 Pages 본문·목록 및 해당 JPEG 2장 공개 확인. 재발행 없음."
     }
   ]
 }

@@ -735,6 +735,25 @@
       "deploymentConclusion": null,
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51468599992",
       "verificationNote": "2026-12-24 오전 공개 Pages URL 재조회 Internal Error, 실제 화면 및 사진 로딩 확인 불가. 신규 글·홈·목록·사이트맵·RSS·llms main 반영 6파일 직접 재조회, 사진 2장 원본 파일 직접 확인. curl DNS 호스트 해석 실패. Pages 작업 기록과 공개 화면 검증은 별도로 집계.\n2026-12-24 별도 공개 검증 보완 기록 반영: 12/24 오전 실제 Pages 본문·목록 및 해당 JPEG 2장 공개 확인. 재발행 없음."
+    },
+    {
+      "id": "guide-corporate-family-day-storytelling-v1",
+      "title": "기업 가족행사 마술공연 섭외 — 브랜드 이야기와 가족 참여를 연결하는 방법",
+      "scheduled": "12/24 13:00",
+      "status": "draft_ready",
+      "contentType": "전문 안내",
+      "replacesSlotOf": "224142409648",
+      "editorialNote": "나주 공연 원본 공개 및 촬영자 재사용 권한 미확인으로 별도 전문 안내. 기업의 행사 메시지, 원고 검토와 관객 참여 설계 중심으로 기존 기업 사례 및 지역축제 편성 안내와 차별화. 사진 없이 작성.",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/programs.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-19-gilead-korea-family-day.html"
+      ],
+      "relatedSourceIds": [
+        "224329989513"
+      ],
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/corporate-family-day-storytelling-magic-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 예외: 이미지 없음"
     }
   ]
 }

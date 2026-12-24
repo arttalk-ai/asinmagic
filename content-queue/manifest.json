@@ -794,7 +794,7 @@
       "id": "guide-library-show-to-reading-v1",
       "title": "도서관 독서권장 공연 기획 — 마술 관람을 책 선택과 가족 독서로 이어가는 방법",
       "scheduled": "12/25 09:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223641535574",
       "editorialNote": "마산 공식 편성 자료와 기존 공개 도서관 사례를 근거로 공연 전후 독서 활동 설계에 초점. 공연 후기 아님, 비공개 원본 사진 미사용. 기존 장소 준비 안내 및 프로그램 소개와 구별.",
@@ -811,7 +811,11 @@
       ],
       "targetUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용",
+      "mainCommit": "cee19477e12fe4764f5240579e541ae628e3cf1d",
+      "publishedUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
+      "publicationDate": "2026-12-25T08:56:07+09:00",
+      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요."
     }
   ]
 }

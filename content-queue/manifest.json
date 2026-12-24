@@ -235,7 +235,8 @@
       "source": "https://blog.naver.com/soopsoc/223716257712",
       "title": "청북유치원 마술공연 — 어린이 문화예술체험",
       "scheduled": "12/24 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-24 18시 회차: 준비된 source.json 없음. Drive 원문과 JPEG 6개 목록 및 첫 JPEG 직접 확인. 원문은 유치원 마당이라고 서술하지만 첫 사진은 실내이며 기존 시립청북어린이집 사례와 공연 구성이 유사. 공개 여부·사진 재사용 권한 및 동일 사건 여부 미확인으로 보존, 발행 제외."
     },
     {
       "id": "223641535574",
@@ -758,6 +759,24 @@
       "publicationDate": "2026-12-24T12:56:38+09:00",
       "publishedUrl": "https://arttalk-ai.github.io/asinmagic/posts/corporate-family-day-storytelling-magic-guide.html",
       "verificationNote": "2026-12-24 13시 회차 main의 신규 HTML 및 동기화 파일 총 6개 읽기 검증. 웹 조회 Internal Error 및 직접 GET DNS 해석 실패로 공개 URL 및 목록 미검증. 재발행하지 않고 공개 확인만 재시도."
+    },
+    {
+      "id": "guide-preschool-ventriloquism-participation-v1",
+      "title": "어린이집·유치원 복화술 공연 섭외 — 유아의 눈높이와 자발적 참여를 고려하는 방법",
+      "scheduled": "12/24 18:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223716257712",
+      "references": [
+        "https://arttalk-ai.github.io/asinmagic/programs.html#ventriloquism",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-cheongbuk-daycare-magic-show.html",
+        "https://arttalk-ai.github.io/asinmagic/posts/2026-12-16-gwangju-bitgoeul-safety-magic-show.html"
+      ],
+      "relatedSourceIds": [],
+      "editorialNote": "기존 공개 사례와 공식 프로그램에 근거한 독립 전문 안내. 기존 초등학교 섭외 체크리스트와 달리 유아의 자발적 참여, 감각 부담 및 교사 협력 중심. 청북유치원 비공개 백업 사진 사용하지 않음.",
+      "targetUrl": "https://arttalk-ai.github.io/asinmagic/posts/preschool-ventriloquism-participation-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 예외: 이미지 없음"
     }
   ]
 }

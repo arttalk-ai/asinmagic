@@ -252,7 +252,8 @@
       "source": "https://blog.naver.com/soopsoc/224118779107",
       "title": "함평 국향대전 매직쇼 — 지역축제 가족 공연 사례",
       "scheduled": "12/25 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "verificationNote": "2026-12-25 13시 회차: Drive 백업 원문 HTML 및 JPEG 5개 목록 확인, 첫 JPEG 직접 열람. 원문 공개 여부 및 사진 재사용 권한 미확인, 사적 이동 내용 포함. 원본 보존, 발행 보류. 별도 프로그램 안내로 대체."
     },
     {
       "id": "223641292839",
@@ -816,6 +817,43 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
       "publicationDate": "2026-12-25T08:56:07+09:00",
       "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요."
+    },
+    {
+      "id": "program-solo-magic-stage-v1",
+      "title": "축제·기업행사 1인 단독 마술공연 — 진행과 공연을 한 무대로 구성하는 방법",
+      "scheduled": "12/25 13:00",
+      "status": "draft_ready",
+      "contentType": "program_intro",
+      "replacesSlotOf": "224118779107",
+      "editorialNote": "공식 프로그램의 1인 단독 진행·공연 소개를 바탕으로 진행자 역할과 현장 담당자 역할, 큐시트 및 장르 전환을 중심으로 작성. 기존 가족축제 편성 및 복합 콘서트 안내와 구별. 기존 공개 검증 사례의 실제 사진 3장, 날짜 노출 없음.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-20-cheongju-jikji-festival-magic-show.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-jangseong-central-library.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html"
+      ],
+      "relatedSourceIds": [
+        "224171699330",
+        "223716385788",
+        "224329977047"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/solo-magic-stage-program.html",
+      "photoCount": 3,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-20-cheongju-jikji-festival-magic-show-3.jpg",
+          "sha": "11cf040c760426661d1594a3b1f7de78d4dd91b0"
+        },
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-6.jpg",
+          "sha": "7cd45ef94ab1d8efb0df36f0cfc9017d42dec837"
+        },
+        {
+          "path": "assets/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show-1.jpg",
+          "sha": "09db26962f44f0aa78d5538481add0cf12d178ee"
+        }
+      ],
+      "photoVerification": "main 기존 공개 검증 JPEG 3장 직접 열람, 날짜 없음, 원본 변경 없이 기존 경로 사용."
     }
   ]
 }

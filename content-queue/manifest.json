@@ -816,13 +816,13 @@
       "mainCommit": "cee19477e12fe4764f5240579e541ae628e3cf1d",
       "publishedUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
       "publicationDate": "2026-12-25T08:56:07+09:00",
-      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요."
+      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요.\n2026-12-25 13시 재조회: 공개 공식 도메인 및 GitHub Pages URL/목록 웹 오류와 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 보류 유지."
     },
     {
       "id": "program-solo-magic-stage-v1",
       "title": "축제·기업행사 1인 단독 마술공연 — 진행과 공연을 한 무대로 구성하는 방법",
       "scheduled": "12/25 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "program_intro",
       "replacesSlotOf": "224118779107",
       "editorialNote": "공식 프로그램의 1인 단독 진행·공연 소개를 바탕으로 진행자 역할과 현장 담당자 역할, 큐시트 및 장르 전환을 중심으로 작성. 기존 가족축제 편성 및 복합 콘서트 안내와 구별. 기존 공개 검증 사례의 실제 사진 3장, 날짜 노출 없음.",
@@ -853,7 +853,11 @@
           "sha": "09db26962f44f0aa78d5538481add0cf12d178ee"
         }
       ],
-      "photoVerification": "main 기존 공개 검증 JPEG 3장 직접 열람, 날짜 없음, 원본 변경 없이 기존 경로 사용."
+      "photoVerification": "main 기존 공개 검증 JPEG 3장 직접 열람, 날짜 없음, 원본 변경 없이 기존 경로 사용.",
+      "mainCommit": "3b01f0227e435d689bd18bfc31e38f1927cc06b7",
+      "publishedUrl": "https://asinmagic.co.kr/posts/solo-magic-stage-program.html",
+      "publicationDate": "2026-12-25T12:56:02+09:00",
+      "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지."
     }
   ]
 }

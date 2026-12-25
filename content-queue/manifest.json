@@ -260,7 +260,9 @@
       "source": "https://blog.naver.com/soopsoc/223641292839",
       "title": "진도 뽕할머니 이야기 복화술 — 지역 설화를 공연으로",
       "scheduled": "12/25 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-25 18시: content-queue source.json 404, 미발행 ready 없음. Drive 원문 및 JPEG 3개 목록 확인, 첫 JPEG 직접 열람. 원래 게시글 공개 여부와 사진 재사용 권한 확인 불가. 공연 사례 발행 보류, 원본 보존.",
+      "sourceInventoryNote": "Drive 원문은 진도 K-민속문화 글로컬도시축제에서 다롱이와 뽕할머니 설화를 전한 기록. 첫 사진은 축제 무대에서 신석근과 참가자가 복화술 소품을 활용하는 장면. 날짜 노출 없음. 진도군 공식 설화 자료는 공연 실적이나 사진 공개 권한을 입증하지 않으므로 원본 사진 미사용."
     },
     {
       "id": "223450975564",
@@ -858,6 +860,26 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/solo-magic-stage-program.html",
       "publicationDate": "2026-12-25T12:56:02+09:00",
       "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지."
+    },
+    {
+      "id": "guide-local-folklore-ventriloquism-v1",
+      "title": "지역 설화 복화술 공연 기획 — 축제와 문화교육에서 지역 이야기를 전하는 방법",
+      "scheduled": "12/25 18:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223641292839",
+      "editorialNote": "원본 공개 적합성 미확인으로 사진 없는 독립 전문 안내. 진도군 공식 설화를 기획 예시로 사용하되 특정 행사 출연 실적으로 주장하지 않음. 기존 가족축제 편성 안내와 달리 지역 설화 조사, 각색, 지역 검토 및 관객 이해 중심.",
+      "references": [
+        "https://www.jindo.go.kr/tour/sub.cs?m=100",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/festival-family-magic-show-program-planning.html"
+      ],
+      "relatedSourceIds": [
+        "223641292839"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/local-folklore-ventriloquism-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 예외: 사진 미사용"
     }
   ]
 }

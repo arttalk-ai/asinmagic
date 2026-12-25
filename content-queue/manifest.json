@@ -818,7 +818,7 @@
       "mainCommit": "cee19477e12fe4764f5240579e541ae628e3cf1d",
       "publishedUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
       "publicationDate": "2026-12-25T08:56:07+09:00",
-      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요.\n2026-12-25 13시 재조회: 공개 공식 도메인 및 GitHub Pages URL/목록 웹 오류와 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 보류 유지."
+      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요.\n2026-12-25 13시 재조회: 공개 공식 도메인 및 GitHub Pages URL/목록 웹 오류와 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 보류 유지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지."
     },
     {
       "id": "program-solo-magic-stage-v1",
@@ -859,13 +859,13 @@
       "mainCommit": "3b01f0227e435d689bd18bfc31e38f1927cc06b7",
       "publishedUrl": "https://asinmagic.co.kr/posts/solo-magic-stage-program.html",
       "publicationDate": "2026-12-25T12:56:02+09:00",
-      "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지."
+      "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지."
     },
     {
       "id": "guide-local-folklore-ventriloquism-v1",
       "title": "지역 설화 복화술 공연 기획 — 축제와 문화교육에서 지역 이야기를 전하는 방법",
       "scheduled": "12/25 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223641292839",
       "editorialNote": "원본 공개 적합성 미확인으로 사진 없는 독립 전문 안내. 진도군 공식 설화를 기획 예시로 사용하되 특정 행사 출연 실적으로 주장하지 않음. 기존 가족축제 편성 안내와 달리 지역 설화 조사, 각색, 지역 검토 및 관객 이해 중심.",
@@ -879,7 +879,11 @@
       ],
       "targetUrl": "https://asinmagic.co.kr/posts/local-folklore-ventriloquism-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 예외: 사진 미사용"
+      "photoVerification": "전문 안내 예외: 사진 미사용",
+      "mainCommit": "45b1615adaa2c36b74bbcd000139f946b93fa889",
+      "publishedUrl": "https://asinmagic.co.kr/posts/local-folklore-ventriloquism-guide.html",
+      "publicationDate": "2026-12-25",
+      "verificationNote": "2026-12-25 18시: main 신규 글·홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 완료. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 직접 웹 조회 Internal Error, curl DNS 해석 실패, Pages push workflow 조회 결과 없음. 실제 공개 화면 미검증, 재발행 금지."
     }
   ]
 }

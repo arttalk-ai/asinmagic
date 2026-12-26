@@ -278,7 +278,9 @@
       "source": "https://blog.naver.com/soopsoc/224114104395",
       "title": "익산 홀로그램 엑스포 — 신석근 마술사의 홀로그램 매직쇼",
       "scheduled": "12/26 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-26 13시: content-queue source.json 404, 미발행 ready 원본 없음. Drive 원문 HTML 및 media JPEG 1개·MP4 1개 확인. JPEG 14948바이트 직접 열람 결과 검은 이미지로 실제 공연 장면 식별 불가. 원래 공개 설정과 재사용 적합성도 미확인. 비공개 영상·사진 게시 금지, 원본 보존.",
+      "sourceInventoryNote": "익산 홀로그램 엑스포 관련 원문은 확인했으나 외부 공개 자료로는 행사 개최만 확인, 출연 여부를 독립 확인하지 못함. 전문 안내로 대체."
     },
     {
       "id": "223466911193",
@@ -907,6 +909,25 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/school-science-observation-questions-guide.html",
       "publicationDate": "2026-12-26",
       "verificationNote": "2026-12-26 09시: main 신규 글 및 홈·목록·sitemap·RSS·llms 6파일 재조회 일치, 신규/목록/홈 JSON-LD 파싱 확인. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 공개 웹 조회 오류, 직접 GET 환경 DNS 해석 실패(기존 URL 점검); Pages push workflow 조회 결과 없음. 공개 화면 미검증, 재발행 금지."
+    },
+    {
+      "id": "guide-expo-media-magic-stage-coordination-v1",
+      "title": "박람회 미디어 마술공연 기획 — 영상과 실제 무대의 큐를 맞추는 방법",
+      "scheduled": "12/26 13:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224114104395",
+      "editorialNote": "사진 없는 독립 전문 안내. 기존 빛의 마술 소개와 달리 박람회 미디어 연출 협업, 장비 구분, 리허설, 장애 시 대체 큐에 초점. 비공개 익산 공연 실적·사진 미사용. 익산시 체험관 공식 안내는 기술 전시 맥락만 참고.",
+      "references": [
+        "https://iksanholo.co.kr/index",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/light-magic-led-performance-program.html",
+        "https://asinmagic.co.kr/posts/solo-magic-stage-program.html"
+      ],
+      "relatedSourceIds": [],
+      "targetUrl": "https://asinmagic.co.kr/posts/expo-media-magic-stage-coordination-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 텍스트형 예외, 원본 사진 사용 안 함"
     }
   ]
 }

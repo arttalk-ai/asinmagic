@@ -939,7 +939,7 @@
       "id": "guide-library-cultural-diversity-storytelling-v1",
       "title": "도서관 다문화 인식개선 공연 기획 — 이야기와 마술로 서로의 다름을 존중하기",
       "scheduled": "12/26 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223466911193",
       "editorialNote": "독립 안내: 문화 다양성 소재 선택, 고정관념 방지, 관객 참여, 사서 검토와 독서 연계. 다른 행사에 관한 서울시 공식 자료는 기획 근거로만 사용. 비공개 백업 사례와 사진은 게시하지 않음.",
@@ -951,7 +951,14 @@
       "relatedSourceIds": [],
       "targetUrl": "https://asinmagic.co.kr/posts/library-cultural-diversity-storytelling-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용",
+      "mainCommit": "8810049ed0b25a39e2ac0aa4c8c285e2609edbbc",
+      "publicationDate": "2026-12-26",
+      "publishedUrl": "https://asinmagic.co.kr/posts/library-cultural-diversity-storytelling-guide.html",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51925065093",
+      "deploymentStatus": "queued",
+      "deploymentConclusion": null,
+      "verificationNote": "12/26 18시 회차: main 6개 파일 재조회, 링크 및 HTML JSON-LD 확인. 실제 공개 URL 및 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 본문 사진 0장. 앞선 25~26편 공개 조회도 실패해 보류 유지. 커밋/배포 기록만으로 성공 집계하지 않음. 재발행 금지."
     }
   ]
 }

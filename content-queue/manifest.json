@@ -914,7 +914,7 @@
       "id": "guide-expo-media-magic-stage-coordination-v1",
       "title": "박람회 미디어 마술공연 기획 — 영상과 실제 무대의 큐를 맞추는 방법",
       "scheduled": "12/26 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224114104395",
       "editorialNote": "사진 없는 독립 전문 안내. 기존 빛의 마술 소개와 달리 박람회 미디어 연출 협업, 장비 구분, 리허설, 장애 시 대체 큐에 초점. 비공개 익산 공연 실적·사진 미사용. 익산시 체험관 공식 안내는 기술 전시 맥락만 참고.",
@@ -927,7 +927,11 @@
       "relatedSourceIds": [],
       "targetUrl": "https://asinmagic.co.kr/posts/expo-media-magic-stage-coordination-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 텍스트형 예외, 원본 사진 사용 안 함"
+      "photoVerification": "전문 안내 텍스트형 예외, 원본 사진 사용 안 함",
+      "mainCommit": "a60666ccdcfe38d19cd454611e7abd09531e35e2",
+      "publicationDate": "2026-12-26",
+      "publishedUrl": "https://asinmagic.co.kr/posts/expo-media-magic-stage-coordination-guide.html",
+      "verificationNote": "2026-12-26 13시: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 신규/목록/홈 JSON-LD 파싱 확인. 본문 사진 0장. 공식 HTTPS 및 GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 공개 화면 미검증, 재발행 금지. 기존 오전 글도 같은 공개 조회 오류로 보류 유지. Pages push 실행 조회 결과 없음."
     }
   ]
 }

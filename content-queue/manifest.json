@@ -891,7 +891,7 @@
       "id": "guide-school-science-observation-questions-v1",
       "title": "초등학교 과학 마술공연 활용법 — 관찰·예측·질문을 수업으로 연결하기",
       "scheduled": "12/26 09:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223450975564",
       "editorialNote": "학교 과학 탐험 프로그램 공식 설명과 공개 과학관 사례를 근거로 공연 전후 교실 활동을 설계하는 독립 안내. 기존 과학 프로그램 소개·섭외 체크리스트와 차별화. 비공개 원본 미사용.",
@@ -902,7 +902,11 @@
       "relatedSourceIds": [],
       "targetUrl": "https://asinmagic.co.kr/posts/school-science-observation-questions-guide.html",
       "photoCount": 0,
-      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용",
+      "mainCommit": "feeba5a26f99e4c6d36412a1c72857588200a4ea",
+      "publishedUrl": "https://asinmagic.co.kr/posts/school-science-observation-questions-guide.html",
+      "publicationDate": "2026-12-26",
+      "verificationNote": "2026-12-26 09시: main 신규 글 및 홈·목록·sitemap·RSS·llms 6파일 재조회 일치, 신규/목록/홈 JSON-LD 파싱 확인. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 공개 웹 조회 오류, 직접 GET 환경 DNS 해석 실패(기존 URL 점검); Pages push workflow 조회 결과 없음. 공개 화면 미검증, 재발행 금지."
     }
   ]
 }

@@ -287,7 +287,9 @@
       "source": "https://blog.naver.com/soopsoc/223466911193",
       "title": "성수도서관 다문화 인식개선 공연 — 문화 다양성을 주제로 한 마술",
       "scheduled": "12/26 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "백업 원문 및 JPEG 7개 목록, 실제 JPEG 1개 직접 열람 확인. 원문 공개 설정과 사진 재사용 적합성 확인 불가. 별도 공개 기관 자료는 다른 공연으로 해당 원본 공개 근거가 아님.",
+      "sourceInventoryNote": "성수도서관 백업 ID 223466911193 보존; 사진 및 원문 비공개 자료는 main으로 복사하지 않음."
     },
     {
       "id": "223450447876",
@@ -932,6 +934,24 @@
       "publicationDate": "2026-12-26",
       "publishedUrl": "https://asinmagic.co.kr/posts/expo-media-magic-stage-coordination-guide.html",
       "verificationNote": "2026-12-26 13시: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 신규/목록/홈 JSON-LD 파싱 확인. 본문 사진 0장. 공식 HTTPS 및 GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 공개 화면 미검증, 재발행 금지. 기존 오전 글도 같은 공개 조회 오류로 보류 유지. Pages push 실행 조회 결과 없음."
+    },
+    {
+      "id": "guide-library-cultural-diversity-storytelling-v1",
+      "title": "도서관 다문화 인식개선 공연 기획 — 이야기와 마술로 서로의 다름을 존중하기",
+      "scheduled": "12/26 18:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223466911193",
+      "editorialNote": "독립 안내: 문화 다양성 소재 선택, 고정관념 방지, 관객 참여, 사서 검토와 독서 연계. 다른 행사에 관한 서울시 공식 자료는 기획 근거로만 사용. 비공개 백업 사례와 사진은 게시하지 않음.",
+      "references": [
+        "https://culture.seoul.go.kr/culture/bbs/B0000001/view.do?menuNo=200050&nttId=8249&pageIndex=418",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/school-reading-ventriloquism-book-character.html"
+      ],
+      "relatedSourceIds": [],
+      "targetUrl": "https://asinmagic.co.kr/posts/library-cultural-diversity-storytelling-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
     }
   ]
 }

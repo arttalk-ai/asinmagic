@@ -269,7 +269,9 @@
       "source": "https://blog.naver.com/soopsoc/223450975564",
       "title": "평택 지산초록도서관 독서권장 매직쇼 — 달콤한 무한상상",
       "scheduled": "12/26 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-26 09시 content-queue source.json 404, 미발행 ready 없음. Drive 원문 HTML과 JPEG 6개 목록, 첫 원본 886597바이트 직접 열람. 원래 게시글 공개 설정과 사진 재사용 적합성 확인 불가; 원본 보존.",
+      "sourceInventoryNote": "첫 JPEG 링 마술 무대와 객석 뒤쪽, 공연 연도 노출 없음. 원문은 평택 지산초록도서관 달콤한 무한상상 기록. 확인되지 않은 관객 반응·기관 향후 계획은 사용하지 않음."
     },
     {
       "id": "224114104395",
@@ -797,7 +799,7 @@
       "id": "guide-library-show-to-reading-v1",
       "title": "도서관 독서권장 공연 기획 — 마술 관람을 책 선택과 가족 독서로 이어가는 방법",
       "scheduled": "12/25 09:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "223641535574",
       "editorialNote": "마산 공식 편성 자료와 기존 공개 도서관 사례를 근거로 공연 전후 독서 활동 설계에 초점. 공연 후기 아님, 비공개 원본 사진 미사용. 기존 장소 준비 안내 및 프로그램 소개와 구별.",
@@ -818,13 +820,13 @@
       "mainCommit": "cee19477e12fe4764f5240579e541ae628e3cf1d",
       "publishedUrl": "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
       "publicationDate": "2026-12-25T08:56:07+09:00",
-      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요.\n2026-12-25 13시 재조회: 공개 공식 도메인 및 GitHub Pages URL/목록 웹 오류와 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 보류 유지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지."
+      "verificationNote": "2026-12-25 09시 회차: main HTML, 홈, 목록, sitemap, RSS, llms 6파일 재조회 및 JSON-LD 파싱 확인. 공개 공식 도메인·GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 실제 공개 화면 미검증. 재발행 금지, 공개 확인만 필요.\n2026-12-25 13시 재조회: 공개 공식 도메인 및 GitHub Pages URL/목록 웹 오류와 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 보류 유지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지.\n2026-12-26: 사용자 제공 12/25 21:35 KST 별도 공개 검증 기록(공식 HTTPS 목록·본문 HTTP 200, JPEG 0장 확인)과 현재 main ID·목록 일치. 공개 재조회 도구 오류는 별개. 재발행 없음."
     },
     {
       "id": "program-solo-magic-stage-v1",
       "title": "축제·기업행사 1인 단독 마술공연 — 진행과 공연을 한 무대로 구성하는 방법",
       "scheduled": "12/25 13:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "program_intro",
       "replacesSlotOf": "224118779107",
       "editorialNote": "공식 프로그램의 1인 단독 진행·공연 소개를 바탕으로 진행자 역할과 현장 담당자 역할, 큐시트 및 장르 전환을 중심으로 작성. 기존 가족축제 편성 및 복합 콘서트 안내와 구별. 기존 공개 검증 사례의 실제 사진 3장, 날짜 노출 없음.",
@@ -859,13 +861,13 @@
       "mainCommit": "3b01f0227e435d689bd18bfc31e38f1927cc06b7",
       "publishedUrl": "https://asinmagic.co.kr/posts/solo-magic-stage-program.html",
       "publicationDate": "2026-12-25T12:56:02+09:00",
-      "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지."
+      "verificationNote": "2026-12-25 13시 회차: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 및 사진 3장 기존 원본 직접 열람 완료. 공식 도메인 본문·목록·JPEG 3개 및 GitHub Pages URL 웹 조회 Internal Error, 직접 GET DNS 해석 실패. Pages 실행 조회 결과 없음. 실제 공개 화면 검증 보류, 재발행 금지.\n2026-12-25 18시 재검증: 공식 도메인 및 GitHub Pages 본문/목록, 해당 사진 URL 웹 조회 오류, curl DNS 해석 실패. Pages push 실행 조회 결과 없음. 보류 유지.\n2026-12-26: 사용자 제공 12/25 21:35 KST 별도 공개 검증 기록(공식 HTTPS 목록·본문 HTTP 200, JPEG 3장 확인)과 현재 main ID·목록 일치. 공개 재조회 도구 오류는 별개. 재발행 없음."
     },
     {
       "id": "guide-local-folklore-ventriloquism-v1",
       "title": "지역 설화 복화술 공연 기획 — 축제와 문화교육에서 지역 이야기를 전하는 방법",
       "scheduled": "12/25 18:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "223641292839",
       "editorialNote": "원본 공개 적합성 미확인으로 사진 없는 독립 전문 안내. 진도군 공식 설화를 기획 예시로 사용하되 특정 행사 출연 실적으로 주장하지 않음. 기존 가족축제 편성 안내와 달리 지역 설화 조사, 각색, 지역 검토 및 관객 이해 중심.",
@@ -883,7 +885,24 @@
       "mainCommit": "45b1615adaa2c36b74bbcd000139f946b93fa889",
       "publishedUrl": "https://asinmagic.co.kr/posts/local-folklore-ventriloquism-guide.html",
       "publicationDate": "2026-12-25",
-      "verificationNote": "2026-12-25 18시: main 신규 글·홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 완료. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 직접 웹 조회 Internal Error, curl DNS 해석 실패, Pages push workflow 조회 결과 없음. 실제 공개 화면 미검증, 재발행 금지."
+      "verificationNote": "2026-12-25 18시: main 신규 글·홈·목록·sitemap·RSS·llms 6파일 재조회, JSON-LD 파싱 완료. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 직접 웹 조회 Internal Error, curl DNS 해석 실패, Pages push workflow 조회 결과 없음. 실제 공개 화면 미검증, 재발행 금지.\n2026-12-26: 사용자 제공 12/25 21:35 KST 별도 공개 검증 기록(공식 HTTPS 목록·본문 HTTP 200, JPEG 0장 확인)과 현재 main ID·목록 일치. 공개 재조회 도구 오류는 별개. 재발행 없음."
+    },
+    {
+      "id": "guide-school-science-observation-questions-v1",
+      "title": "초등학교 과학 마술공연 활용법 — 관찰·예측·질문을 수업으로 연결하기",
+      "scheduled": "12/26 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223450975564",
+      "editorialNote": "학교 과학 탐험 프로그램 공식 설명과 공개 과학관 사례를 근거로 공연 전후 교실 활동을 설계하는 독립 안내. 기존 과학 프로그램 소개·섭외 체크리스트와 차별화. 비공개 원본 미사용.",
+      "references": [
+        "https://asinmagic.co.kr/school-science.html",
+        "https://asinmagic.co.kr/posts/2026-12-16-wonju-science-magic-show.html"
+      ],
+      "relatedSourceIds": [],
+      "targetUrl": "https://asinmagic.co.kr/posts/school-science-observation-questions-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
     }
   ]
 }

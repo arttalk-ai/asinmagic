@@ -296,7 +296,9 @@
       "source": "https://blog.naver.com/soopsoc/223450447876",
       "title": "경북 영양도서관 독서권장 마술공연 — 달콤한 무한상상",
       "scheduled": "12/27 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "12/27 09시: source.json 404, 미발행 ready 원본 없음. Drive 원문 및 JPEG 6개 목록 확인, 첫 사진 직접 열람. 원본 공개 여부/재사용 적합성 미확인 및 첫 사진에 행사 날짜 현수막 노출. 원본 보존.",
+      "sourceInventoryNote": "영양도서관 주관 독서권장 공연 기록, 실제 장소는 사진 현수막상 영양어린이집 소강당. 첫 JPEG 실제 확인. 원문 공개 설정 확인 불가. 비공개 원본 사진 미사용."
     },
     {
       "id": "223450435801",
@@ -959,6 +961,23 @@
       "deploymentStatus": "queued",
       "deploymentConclusion": null,
       "verificationNote": "12/26 18시 회차: main 6개 파일 재조회, 링크 및 HTML JSON-LD 확인. 실제 공개 URL 및 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 본문 사진 0장. 앞선 25~26편 공개 조회도 실패해 보류 유지. 커밋/배포 기록만으로 성공 집계하지 않음. 재발행 금지."
+    },
+    {
+      "id": "guide-library-author-talk-magic-v1",
+      "title": "도서관 저자특강과 마술공연 — 책을 쓴 사람과 무대 이야기를 만나는 행사 기획",
+      "scheduled": "12/27 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223450447876",
+      "editorialNote": "공식 프로그램 저자특강 및 독서권장 공연 안내를 근거로 두 프로그램의 목적, 질문 및 시간 배분을 설명하는 독립 안내. 영양도서관 사례의 비공개 사진 및 실적 주장 미사용. 기존 독서활동 안내와 달리 저자 대화 중심.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html"
+      ],
+      "relatedSourceIds": [],
+      "targetUrl": "https://asinmagic.co.kr/posts/library-author-talk-magic-guide.html",
+      "photoCount": 0,
+      "photoVerification": "전문 안내 텍스트형 예외, 사진 미사용"
     }
   ]
 }

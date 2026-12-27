@@ -305,7 +305,9 @@
       "source": "https://blog.naver.com/soopsoc/223450435801",
       "title": "고성도서관 어린이 독서문화행사 — 달콤한 무한상상 매직쇼",
       "scheduled": "12/27 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "12/27 13시: source.json 404, ready 원본 없음. Drive 원문 및 JPEG 6개 목록 확인, 첫 JPEG 직접 열람(현수막에 공연 날짜 노출). 경남교육청 공식 공지로 프로그램 편성 확인했으나 원래 게시글 공개 여부 및 사진 재사용 적합성 미확인. 원본 보존.",
+      "sourceInventoryNote": "공식 근거 https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsDocNo=1716217&q_bbsSn=1509 ; 백업은 비공개이며 공개 권한 확인 전 재게시하지 않음."
     },
     {
       "id": "223450151756",
@@ -982,6 +984,40 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/library-author-talk-magic-guide.html",
       "publicationDate": "2026-12-27",
       "verificationNote": "12/27 09시 회차 main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 링크와 HTML JSON-LD 파싱 확인, 본문 사진 0장. 공식 HTTPS와 GitHub Pages 공개 URL 및 목록 웹 조회 오류, 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 공개 화면 미검증. 재발행 금지."
+    },
+    {
+      "id": "program-small-library-magic-workshop-v1",
+      "title": "작은도서관 마술체험 프로그램 — 신비한 작은도서관 다락방",
+      "scheduled": "12/27 13:00",
+      "status": "draft_ready",
+      "contentType": "program_intro",
+      "replacesSlotOf": "223450435801",
+      "editorialNote": "공식 작은도서관 활성화 프로그램과 관객 참여형 마술체험에 초점. 일반 도서관 장소·음향 안내 및 독서 후속활동 안내와 구별. 사진은 기존 공개 사례의 별도 프로그램임을 명시. 고성 비공개 원본 미사용.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-16-gwangyang-yonggang-library-magic-show.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-jangseong-central-library.html"
+      ],
+      "relatedSourceIds": [
+        "223716385788"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/small-library-magic-workshop-program.html",
+      "photoCount": 3,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-16-gwangyang-yonggang-1.jpg",
+          "sha": "82312b687409208b5a00ce48f4c03170bd827001"
+        },
+        {
+          "path": "assets/posts/2026-12-16-gwangyang-yonggang-2.jpg",
+          "sha": "1346efe33b230b61fdede2ddb0b56da2f60c9b39"
+        },
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-6.jpg",
+          "sha": "7cd45ef94ab1d8efb0df36f0cfc9017d42dec837"
+        }
+      ],
+      "photoVerification": "기존 main 공개 사례의 실제 JPEG 3장 직접 열람, 날짜 없음, 변경 없이 기존 경로 재사용. 고성 사진은 사용하지 않음."
     }
   ]
 }

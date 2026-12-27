@@ -914,7 +914,7 @@
       "mainCommit": "feeba5a26f99e4c6d36412a1c72857588200a4ea",
       "publishedUrl": "https://asinmagic.co.kr/posts/school-science-observation-questions-guide.html",
       "publicationDate": "2026-12-26",
-      "verificationNote": "2026-12-26 09시: main 신규 글 및 홈·목록·sitemap·RSS·llms 6파일 재조회 일치, 신규/목록/홈 JSON-LD 파싱 확인. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 공개 웹 조회 오류, 직접 GET 환경 DNS 해석 실패(기존 URL 점검); Pages push workflow 조회 결과 없음. 공개 화면 미검증, 재발행 금지.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음."
+      "verificationNote": "2026-12-26 09시: main 신규 글 및 홈·목록·sitemap·RSS·llms 6파일 재조회 일치, 신규/목록/홈 JSON-LD 파싱 확인. 사진 없는 전문 안내. 공식 도메인 및 GitHub Pages 공개 웹 조회 오류, 직접 GET 환경 DNS 해석 실패(기존 URL 점검); Pages push workflow 조회 결과 없음. 공개 화면 미검증, 재발행 금지.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음.\n12/27 13시 공식 HTTPS URL 및 목록 공개 조회 재시도 실패; 재발행 없음."
     },
     {
       "id": "guide-expo-media-magic-stage-coordination-v1",
@@ -937,7 +937,7 @@
       "mainCommit": "a60666ccdcfe38d19cd454611e7abd09531e35e2",
       "publicationDate": "2026-12-26",
       "publishedUrl": "https://asinmagic.co.kr/posts/expo-media-magic-stage-coordination-guide.html",
-      "verificationNote": "2026-12-26 13시: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 신규/목록/홈 JSON-LD 파싱 확인. 본문 사진 0장. 공식 HTTPS 및 GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 공개 화면 미검증, 재발행 금지. 기존 오전 글도 같은 공개 조회 오류로 보류 유지. Pages push 실행 조회 결과 없음.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음."
+      "verificationNote": "2026-12-26 13시: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 신규/목록/홈 JSON-LD 파싱 확인. 본문 사진 0장. 공식 HTTPS 및 GitHub Pages 신규 글과 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 공개 화면 미검증, 재발행 금지. 기존 오전 글도 같은 공개 조회 오류로 보류 유지. Pages push 실행 조회 결과 없음.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음.\n12/27 13시 공식 HTTPS URL 및 목록 공개 조회 재시도 실패; 재발행 없음."
     },
     {
       "id": "guide-library-cultural-diversity-storytelling-v1",
@@ -962,7 +962,7 @@
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/51925065093",
       "deploymentStatus": "queued",
       "deploymentConclusion": null,
-      "verificationNote": "12/26 18시 회차: main 6개 파일 재조회, 링크 및 HTML JSON-LD 확인. 실제 공개 URL 및 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 본문 사진 0장. 앞선 25~26편 공개 조회도 실패해 보류 유지. 커밋/배포 기록만으로 성공 집계하지 않음. 재발행 금지.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음."
+      "verificationNote": "12/26 18시 회차: main 6개 파일 재조회, 링크 및 HTML JSON-LD 확인. 실제 공개 URL 및 목록 웹 조회 Internal Error, 직접 GET DNS 해석 실패. 본문 사진 0장. 앞선 25~26편 공개 조회도 실패해 보류 유지. 커밋/배포 기록만으로 성공 집계하지 않음. 재발행 금지.\n12/27 09시: 공식 HTTPS 본문 및 목록 공개 조회 재시도 실패, DNS 해석 실패. 공개 확인 보류 유지, 재발행 없음.\n12/27 13시 공식 HTTPS URL 및 목록 공개 조회 재시도 실패; 재발행 없음."
     },
     {
       "id": "guide-library-author-talk-magic-v1",
@@ -983,13 +983,13 @@
       "mainCommit": "642a99bef11a7afb213de33f6d6b473cfaf464b8",
       "publishedUrl": "https://asinmagic.co.kr/posts/library-author-talk-magic-guide.html",
       "publicationDate": "2026-12-27",
-      "verificationNote": "12/27 09시 회차 main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 링크와 HTML JSON-LD 파싱 확인, 본문 사진 0장. 공식 HTTPS와 GitHub Pages 공개 URL 및 목록 웹 조회 오류, 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 공개 화면 미검증. 재발행 금지."
+      "verificationNote": "12/27 09시 회차 main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 링크와 HTML JSON-LD 파싱 확인, 본문 사진 0장. 공식 HTTPS와 GitHub Pages 공개 URL 및 목록 웹 조회 오류, 직접 GET DNS 해석 실패, Pages push 실행 조회 결과 없음. 공개 화면 미검증. 재발행 금지.\n12/27 13시 공식 HTTPS URL 및 목록 공개 조회 재시도 실패; 재발행 없음."
     },
     {
       "id": "program-small-library-magic-workshop-v1",
       "title": "작은도서관 마술체험 프로그램 — 신비한 작은도서관 다락방",
       "scheduled": "12/27 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "program_intro",
       "replacesSlotOf": "223450435801",
       "editorialNote": "공식 작은도서관 활성화 프로그램과 관객 참여형 마술체험에 초점. 일반 도서관 장소·음향 안내 및 독서 후속활동 안내와 구별. 사진은 기존 공개 사례의 별도 프로그램임을 명시. 고성 비공개 원본 미사용.",
@@ -1017,7 +1017,14 @@
           "sha": "7cd45ef94ab1d8efb0df36f0cfc9017d42dec837"
         }
       ],
-      "photoVerification": "기존 main 공개 사례의 실제 JPEG 3장 직접 열람, 날짜 없음, 변경 없이 기존 경로 재사용. 고성 사진은 사용하지 않음."
+      "photoVerification": "기존 main 공개 사례의 실제 JPEG 3장 직접 열람, 날짜 없음, 변경 없이 기존 경로 재사용. 고성 사진은 사용하지 않음.",
+      "mainCommit": "2e1f9f3644bf63743c4cea529b37cdc8e4b60896",
+      "publishedUrl": "https://asinmagic.co.kr/posts/small-library-magic-workshop-program.html",
+      "publicationDate": "2026-12-27",
+      "verificationNote": "12/27 13시: main 신규 HTML 및 홈·목록·sitemap·RSS·llms 6파일 재조회, 링크·JSON-LD 파싱 확인. 실제 JPEG 3장 기존 main 원본 직접 열람. 공식 도메인 및 github.io 공개 URL·사진 조회 오류, 직접 GET DNS 해석 실패. 실제 공개 검증 보류, 재발행 금지.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52054265463",
+      "deploymentStatus": "queued",
+      "deploymentConclusion": null
     }
   ]
 }

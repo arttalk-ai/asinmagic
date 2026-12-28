@@ -339,7 +339,9 @@
       "source": "https://blog.naver.com/soopsoc/223450431562",
       "title": "푸른어린이집 어린이날 매직쇼 — 어린이집 문화행사",
       "scheduled": "12/28 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-28 18시 회차: content-queue source.json 404, 미발행 ready 원본 없음. Drive index.html과 JPEG 5개 목록, 첫 JPEG 직접 열람. 원래 네이버 공개 설정 및 재사용 적합성 확인 불가로 공연 후기 게시 보류.",
+      "sourceInventoryNote": "첫 JPEG는 실내 달콤한 무한상상 배경 앞 공연자와 어린이 객석. 날짜 노출 없음. 원본 미사용·보존. 별도 프로그램 글 대체 검토."
     },
     {
       "id": "223444641749",
@@ -1107,6 +1109,32 @@
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52221970473",
       "deploymentStatus": "queued",
       "deploymentConclusion": null
+    },
+    {
+      "id": "program-dove-magic-stage-v1",
+      "title": "학교·도서관 비둘기 마술 공연 — 무대 구성과 관람 환경",
+      "scheduled": "12/28 18:00",
+      "status": "draft_ready",
+      "contentType": "program",
+      "replacesSlotOf": "223450431562",
+      "editorialNote": "기존 공개 공연의 비둘기 마술 장면과 공식 레퍼토리 근거로 무대 환경·동물 복지·관람 안전을 독립 소개. 특정 어린이집 후기 재작성 아님. 원본 사진 한 장만 사용.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-20-gwangju-ilgok-library-magic-show.html",
+        "https://asinmagic.co.kr/posts/2026-12-16-cheongbuk-daycare-magic-show.html"
+      ],
+      "relatedSourceIds": [
+        "223716731706"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/dove-magic-stage-program.html",
+      "photoCount": 1,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-20-gwangju-ilgok-library-magic-show-1.jpg",
+          "sha": "b0baf1cbe25210b6cf314b47767c4d1604d760c8"
+        }
+      ],
+      "photoVerification": "기존 공개 일곡도서관 JPEG 직접 열람; 흰 비둘기 및 실크, 공연자 확인. 날짜 및 어린이 얼굴 없음. 기존 원본 경로 재사용."
     }
   ]
 }

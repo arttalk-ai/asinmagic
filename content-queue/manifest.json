@@ -314,14 +314,16 @@
       "source": "https://blog.naver.com/soopsoc/223450151756",
       "title": "고창문화의전당 행복 DREAM 매직쇼 — 공연장 가족 문화행사",
       "scheduled": "12/27 18:00",
-      "status": "pending"
+      "status": "pending",
+      "verificationNote": "12/27 18시 회차 발행 보류 기록(이전 보고 기준); 12/28 queue source.json 404 확인. 원본 사진 공개 적합성 검증 필요. 정규 회차 외 추가 발행 없음."
     },
     {
       "id": "223716354078",
       "source": "https://blog.naver.com/soopsoc/223716354078",
       "title": "청주 금빛도서관 마술공연 — 도서관 문화행사 사례",
       "scheduled": "12/28 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "verificationNote": "12/28 09시: queue 원본 404, Drive 백업 원문 및 JPEG 7개 목록 확인, 첫 사진 실제 열람(공연 장면, 날짜 없음). 원본 공개 설정/사진 재사용 적합성 확인 불가로 미사용. 뉴시스 보도는 프로그램 편성 근거로만 사용. 원본 보존, 독립 프로그램 소개 대체."
     },
     {
       "id": "224142419287",
@@ -1025,6 +1027,36 @@
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52054265463",
       "deploymentStatus": "queued",
       "deploymentConclusion": null
+    },
+    {
+      "id": "program-library-family-sweet-imagination-v1",
+      "title": "도서관 가족 독서권장 매직쇼 — 달콤한 무한상상 프로그램",
+      "scheduled": "12/28 09:00",
+      "status": "draft_ready",
+      "contentType": "program_intro",
+      "replacesSlotOf": "223716354078",
+      "editorialNote": "공식 프로그램의 자녀특강·독서권장 구성과 가족 관람 준비를 설명. 청주 비공개 원본 미사용. 광주 일곡도서관 기존 공개 사례의 실제 사진 2장만 재사용; 별도 현장임을 명시. 날짜 불확실 사진 제외.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-20-gwangju-ilgok-library-magic-show.html",
+        "https://mobile.newsis.com/view_amp.html?ar_id=NISX20230403_0002252066"
+      ],
+      "relatedSourceIds": [
+        "223716731706"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/library-family-sweet-imagination-program.html",
+      "photoCount": 2,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-20-gwangju-ilgok-library-magic-show-1.jpg",
+          "sha": "b0baf1cbe25210b6cf314b47767c4d1604d760c8"
+        },
+        {
+          "path": "assets/posts/2026-12-20-gwangju-ilgok-library-magic-show-3.jpg",
+          "sha": "4990d6776c28384c8ad6dcdef25b9548235413c5"
+        }
+      ],
+      "photoVerification": "기존 main 공개 후기 원본 JPEG 2장 직접 열람, 날짜 노출 없음, 기존 경로 재사용."
     }
   ]
 }

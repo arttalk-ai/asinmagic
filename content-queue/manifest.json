@@ -1106,10 +1106,10 @@
       "mainCommit": "9e6737b8ad6b28f84324f2dfededfc26c1c93240",
       "publishedUrl": "https://asinmagic.co.kr/posts/illusion-ring-stage-program.html",
       "publicationDate": "2026-12-28",
-      "verificationNote": "2026-12-28 13시 회차: main 신규 HTML 및 목록·홈·sitemap·RSS·llms 6개 파일 재조회 정상, 고유 content ID/JSON-LD/기존 공개 JPEG 3개 참조 확인. sitemap 54 URL/중복 0. 공식 HTTPS 및 GitHub Pages 신규 공개 URL과 JPEG 외부 조회 오류, 앞선 6개 대기 글도 공개 조회 불가. 실제 공개/색인 완료로 집계하지 않음.",
+      "verificationNote": "2026-12-28 13시 회차: main 신규 HTML 및 목록·홈·sitemap·RSS·llms 6개 파일 재조회 정상, 고유 content ID/JSON-LD/기존 공개 JPEG 3개 참조 확인. sitemap 54 URL/중복 0. 공식 HTTPS 및 GitHub Pages 신규 공개 URL과 JPEG 외부 조회 오류, 앞선 6개 대기 글도 공개 조회 불가. 실제 공개/색인 완료로 집계하지 않음. 12/28 18시 Actions 실행 52221970473 완료(success) 확인, 공개 URL·사진 검증은 계속 보류.",
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52221970473",
-      "deploymentStatus": "queued",
-      "deploymentConclusion": null
+      "deploymentStatus": "completed",
+      "deploymentConclusion": "success"
     },
     {
       "id": "program-dove-magic-stage-v1",
@@ -1139,9 +1139,10 @@
       "mainCommit": "c14b85881278f20bea9b5dc2162037948d3c7f93",
       "publishedUrl": "https://asinmagic.co.kr/posts/dove-magic-stage-program.html",
       "publicationDate": "2026-12-28",
-      "verificationNote": "12/28 18시 회차: main 6개 파일 재조회, JSON-LD 파싱 정상, 원본 JPEG 1장 직접 열람 및 SHA 일치, sitemap 55개/중복 0. 공식 HTTPS 및 GitHub Pages 신규 본문·목록·사진 공개 URL 조회 오류, 두 호스트 직접 curl DNS 해석 실패. 앞선 7개 대기 글 공개 조회 오류. 신규 커밋의 push 워크플로 조회 0건; 배포 및 공개 화면 미확인. 재발행하지 말고 실제 공개 여부 재검증.",
-      "deploymentStatus": "unverified",
-      "deploymentConclusion": null
+      "verificationNote": "12/28 18시 회차: main 6개 파일 재조회, JSON-LD 파싱 정상, 원본 JPEG 1장 직접 열람 및 SHA 일치, sitemap 55개/중복 0. 공식 HTTPS 및 GitHub Pages 신규 본문·목록·사진 공개 URL 조회 오류, 두 호스트 직접 curl DNS 해석 실패. 앞선 7개 대기 글 공개 조회 오류. 신규 커밋의 push 워크플로 조회 0건; 배포 및 공개 화면 미확인. 재발행하지 말고 실제 공개 여부 재검증. 전체 Actions 실행 목록에서 dynamic 이벤트 Pages 작업 1건 진행 중 확인(52262674954).",
+      "deploymentStatus": "in_progress",
+      "deploymentConclusion": null,
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52262674954"
     }
   ]
 }

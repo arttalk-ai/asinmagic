@@ -314,8 +314,9 @@
       "source": "https://blog.naver.com/soopsoc/223450151756",
       "title": "고창문화의전당 행복 DREAM 매직쇼 — 공연장 가족 문화행사",
       "scheduled": "12/27 18:00",
-      "status": "pending",
-      "verificationNote": "12/27 18시 회차 발행 보류 기록(이전 보고 기준); 12/28 queue source.json 404 확인. 원본 사진 공개 적합성 검증 필요. 정규 회차 외 추가 발행 없음."
+      "status": "source_failed",
+      "verificationNote": "12/27 18시 회차 발행 보류 기록(이전 보고 기준); 12/28 queue source.json 404 확인. 원본 사진 공개 적합성 검증 필요. 정규 회차 외 추가 발행 없음.",
+      "failureReason": "12/27 18시 회차 보고에 따라 원본 공개 설정과 사진 재사용 적합성 미확인; 신규 글 미발행. 이전 회차의 원문 및 JPEG 8장 목록 확인 보고를 보존."
     },
     {
       "id": "223716354078",
@@ -1114,7 +1115,7 @@
       "id": "program-dove-magic-stage-v1",
       "title": "학교·도서관 비둘기 마술 공연 — 무대 구성과 관람 환경",
       "scheduled": "12/28 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "program",
       "replacesSlotOf": "223450431562",
       "editorialNote": "기존 공개 공연의 비둘기 마술 장면과 공식 레퍼토리 근거로 무대 환경·동물 복지·관람 안전을 독립 소개. 특정 어린이집 후기 재작성 아님. 원본 사진 한 장만 사용.",
@@ -1134,7 +1135,13 @@
           "sha": "b0baf1cbe25210b6cf314b47767c4d1604d760c8"
         }
       ],
-      "photoVerification": "기존 공개 일곡도서관 JPEG 직접 열람; 흰 비둘기 및 실크, 공연자 확인. 날짜 및 어린이 얼굴 없음. 기존 원본 경로 재사용."
+      "photoVerification": "기존 공개 일곡도서관 JPEG 직접 열람; 흰 비둘기 및 실크, 공연자 확인. 날짜 및 어린이 얼굴 없음. 기존 원본 경로 재사용.",
+      "mainCommit": "c14b85881278f20bea9b5dc2162037948d3c7f93",
+      "publishedUrl": "https://asinmagic.co.kr/posts/dove-magic-stage-program.html",
+      "publicationDate": "2026-12-28",
+      "verificationNote": "12/28 18시 회차: main 6개 파일 재조회, JSON-LD 파싱 정상, 원본 JPEG 1장 직접 열람 및 SHA 일치, sitemap 55개/중복 0. 공식 HTTPS 및 GitHub Pages 신규 본문·목록·사진 공개 URL 조회 오류, 두 호스트 직접 curl DNS 해석 실패. 앞선 7개 대기 글 공개 조회 오류. 신규 커밋의 push 워크플로 조회 0건; 배포 및 공개 화면 미확인. 재발행하지 말고 실제 공개 여부 재검증.",
+      "deploymentStatus": "unverified",
+      "deploymentConclusion": null
     }
   ]
 }

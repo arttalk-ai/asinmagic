@@ -1068,7 +1068,7 @@
       "id": "program-illusion-ring-stage-v1",
       "title": "학교·도서관 링마술 공연 — 일루전 링의 시각적 연출과 관람 환경",
       "scheduled": "12/28 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "program",
       "replacesSlotOf": "224142419287",
       "editorialNote": "공개 적합성 미확인 평택예술제 사례 대신 이미 공개 검증된 학교·도서관 사례의 링마술 프로그램을 독립 소개. 기존 사건의 후기 재작성 아님.",
@@ -1099,7 +1099,14 @@
           "sha": "1159e43efa25bedfb2f6e17fbabb2cb3d7831f2a"
         }
       ],
-      "photoVerification": "main 기존 공개 사례 JPEG 3장 base64 직접 열람, 공연자·링·실내 공간 확인, 날짜 노출 없음. 기존 파일 경로 재사용."
+      "photoVerification": "main 기존 공개 사례 JPEG 3장 base64 직접 열람, 공연자·링·실내 공간 확인, 날짜 노출 없음. 기존 파일 경로 재사용.",
+      "mainCommit": "9e6737b8ad6b28f84324f2dfededfc26c1c93240",
+      "publishedUrl": "https://asinmagic.co.kr/posts/illusion-ring-stage-program.html",
+      "publicationDate": "2026-12-28",
+      "verificationNote": "2026-12-28 13시 회차: main 신규 HTML 및 목록·홈·sitemap·RSS·llms 6개 파일 재조회 정상, 고유 content ID/JSON-LD/기존 공개 JPEG 3개 참조 확인. sitemap 54 URL/중복 0. 공식 HTTPS 및 GitHub Pages 신규 공개 URL과 JPEG 외부 조회 오류, 앞선 6개 대기 글도 공개 조회 불가. 실제 공개/색인 완료로 집계하지 않음.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52221970473",
+      "deploymentStatus": "queued",
+      "deploymentConclusion": null
     }
   ]
 }

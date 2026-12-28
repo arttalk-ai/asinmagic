@@ -330,7 +330,9 @@
       "source": "https://blog.naver.com/soopsoc/224142419287",
       "title": "평택예술제 마술공연 — 지역 예술축제 무대",
       "scheduled": "12/28 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "Drive 백업 원문 및 JPEG 목록 확보, 실제 첫 JPEG에서 공연자와 노란 링 확인. 그러나 네이버 원문 공개 설정 및 사진 재사용 적합성 확인 불가로 미발행.",
+      "sourceInventoryNote": "2026-12-28 13:04 KST 확인: JPEG 4개, MP4 1개; 첫 JPEG 직접 확인, 공개 검색에서 해당 행사와 공연자 일치 자료 미확보. 원본 보존."
     },
     {
       "id": "223450431562",
@@ -1061,6 +1063,43 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/library-family-sweet-imagination-program.html",
       "publicationDate": "2026-12-28",
       "verificationNote": "12/28 09시: main 신규 HTML·홈·목록·sitemap·RSS·llms 6개 파일 재조회 및 JSON-LD 파싱 확인. 기존 공개 일곡도서관 JPEG 2개 원본 직접 열람, 날짜 없는 사진만 사용. 공식 HTTPS, github.io 본문 및 사진 외부 조회 오류, 직접 접속 DNS 해석 실패. Pages push workflow 조회 0건. 공개 화면 미검증, 재발행 금지."
+    },
+    {
+      "id": "program-illusion-ring-stage-v1",
+      "title": "학교·도서관 링마술 공연 — 일루전 링의 시각적 연출과 관람 환경",
+      "scheduled": "12/28 13:00",
+      "status": "draft_ready",
+      "contentType": "program",
+      "replacesSlotOf": "224142419287",
+      "editorialNote": "공개 적합성 미확인 평택예술제 사례 대신 이미 공개 검증된 학교·도서관 사례의 링마술 프로그램을 독립 소개. 기존 사건의 후기 재작성 아님.",
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-20-yeoju-jeombong-elementary-magic-show.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-jangseong-central-library.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-daegu-bonri-library.html"
+      ],
+      "relatedSourceIds": [
+        "224329955042",
+        "223716385788",
+        "223716371914"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/illusion-ring-stage-program.html",
+      "photoCount": 3,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-20-yeoju-jeombong-elementary-magic-show-1.jpg",
+          "sha": "725e85bd9bb982035d7a689da9a96c02388c4432"
+        },
+        {
+          "path": "assets/posts/2026-12-19-jangseong-central-library-2.jpg",
+          "sha": "05c46a489030ba9491ec8c3a5b53a538be0f1549"
+        },
+        {
+          "path": "assets/posts/2026-12-19-daegu-bonri-library-2.jpg",
+          "sha": "1159e43efa25bedfb2f6e17fbabb2cb3d7831f2a"
+        }
+      ],
+      "photoVerification": "main 기존 공개 사례 JPEG 3장 base64 직접 열람, 공연자·링·실내 공간 확인, 날짜 노출 없음. 기존 파일 경로 재사용."
     }
   ]
 }

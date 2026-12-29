@@ -1198,7 +1198,7 @@
       "id": "guide-school-inclusive-performance-accessibility-v1",
       "title": "학교 마술공연 섭외 — 장애학생과 함께 관람하는 무대 준비 방법",
       "scheduled": "12/29 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "targetUrl": "https://asinmagic.co.kr/posts/school-inclusive-performance-accessibility-guide.html",
       "photoCount": 0,
@@ -1209,7 +1209,14 @@
         "https://www.nise.go.kr/field/page/vol129/sub_2_06.html"
       ],
       "editorialNote": "신규 독립 전문 안내. 장애학생의 접근성과 의사소통, 감각 자극 사전 안내에 초점. 장애인회관 후기와 별개이며 해당 학교 공연 시행 실적 또는 지원 서비스 제공을 단정하지 않음. 사진 없는 전문 안내 허용 규정 적용.",
-      "searchPlanningNote": "12/29 Slack 검색기획 원글 및 답글 6개 확인. 교육 키워드 2→3월 상대지수 상승은 참고, 섭외 수요로 해석하지 않음. 학년별 학교폭력 예방 주제는 당일 이미 반영되어 제외. 연관검색어 미확인, 자동완성·유입은 팀 보고치로만 참고. 네이버 신규 다롱이 참여 소재와 차별화."
+      "searchPlanningNote": "12/29 Slack 검색기획 원글 및 답글 6개 확인. 교육 키워드 2→3월 상대지수 상승은 참고, 섭외 수요로 해석하지 않음. 학년별 학교폭력 예방 주제는 당일 이미 반영되어 제외. 연관검색어 미확인, 자동완성·유입은 팀 보고치로만 참고. 네이버 신규 다롱이 참여 소재와 차별화.",
+      "mainCommit": "34b5043d829b893cd40476235f2d1ab3d4782f97",
+      "publishedUrl": "https://asinmagic.co.kr/posts/school-inclusive-performance-accessibility-guide.html",
+      "publicationDate": "2026-12-29",
+      "verificationNote": "main 갱신 성공 및 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 일치, BlogPosting 및 canonical 확인, 사이트맵 고유 URL 58개. 공식 HTTPS와 GitHub Pages 직접 공개 조회 오류 및 DNS 해석 실패; 실제 공개·모바일 검증 미완료. 재발행 금지.",
+      "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52487859946",
+      "deploymentStatus": "in_progress",
+      "deploymentConclusion": null
     }
   ]
 }

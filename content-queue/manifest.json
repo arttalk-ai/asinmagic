@@ -375,8 +375,9 @@
       "source": "https://blog.naver.com/soopsoc/224118796947",
       "title": "웰컴투신관동 행사 마술공연 — 지역 문화행사 공연 사례",
       "scheduled": "12/29 13:00",
-      "status": "pending",
-      "sourceInventoryNote": "2026-12-29 오전 대체 후보 사전 조사: Drive 원문 HTML 읽기 및 JPEG 5개 목록, 첫 JPEG 직접 열람(행사 연도·날짜가 표시된 포스터로 제외). 원래 공개 설정 및 재사용 적합성 미확인. 오후 배정은 유지, 미발행."
+      "status": "source_failed",
+      "sourceInventoryNote": "2026-12-29 오전 대체 후보 사전 조사: Drive 원문 HTML 읽기 및 JPEG 5개 목록, 첫 JPEG 직접 열람(행사 연도·날짜가 표시된 포스터로 제외). 원래 공개 설정 및 재사용 적합성 미확인. 오후 배정은 유지, 미발행.",
+      "failureReason": "2026-12-29 오후: content-queue source.json 404. Drive 원문 HTML 본문과 JPEG 5개 목록 열람. 네이버 PC·모바일 공개 원문 조회 오류 및 검색 접근 제한, 원문 공개 확인 불가. 기관 자료는 축제 성격만 입증. 첫 사진은 이전 회차에서 날짜 표시 포스터로 확인되어 제외. 다른 사진 미사용, 원본 보존."
     },
     {
       "id": "223388748127",
@@ -1163,6 +1164,27 @@
       "deploymentStatus": "in_progress",
       "deploymentConclusion": null,
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52262674954"
+    },
+    {
+      "id": "guide-school-violence-grade-planning-v1",
+      "title": "학교폭력 예방교육 복화술 공연 — 초등학교 학년별 섭외 준비사항",
+      "scheduled": "12/29 13:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224118796947",
+      "targetUrl": "https://asinmagic.co.kr/posts/school-violence-prevention-grade-planning-guide.html",
+      "photoCount": 0,
+      "references": [
+        "https://asinmagic.co.kr/school-violence.html",
+        "https://asinmagic.co.kr/posts/school-violence-prevention-ventriloquism-guide.html",
+        "https://asinmagic.co.kr/posts/school-magic-show-booking-checklist.html",
+        "https://artpieent.com/artists/profile/asinmagic-ventriloquist"
+      ],
+      "relatedContentIds": [
+        "guide-school-violence-ventriloquism-v1",
+        "guide-school-booking-checklist-v1"
+      ],
+      "editorialNote": "공연 후기 원본 공개 검증 실패로 예외 규정에 따른 텍스트 전문 안내. 기존 일반 예방 메시지와 달리 학년별 교육 목표·통합/분리 편성·교사 전달사항 및 관람환경에 초점. Slack 검색기획 12/29 스레드: 2025.12~2026.11 상대지수 중 2→3월 학교폭력 예방교육 8→26, 복화술 24→33(팀 보고, 직접 재측정 아님); 연관검색어 미확인, 자동완성 복화술 인형 등, 12/28 조회 18·검색유입 7. 검색 관심을 계약수로 해석하지 않음. 네이버 수줍은 아이 참여 글과 차별화. 실제 공연 대사나 성과 주장 없음."
     }
   ]
 }

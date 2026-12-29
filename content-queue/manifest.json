@@ -384,7 +384,9 @@
       "source": "https://blog.naver.com/soopsoc/223388748127",
       "title": "오산 어린이집 마술공연 — 유아 대상 공연 사례",
       "scheduled": "12/29 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-29 18시: content-queue source.json 404, ready 원본 없음. 네이버 PC·모바일 직접 조회 오류 및 검색 robots 접근 제한. Drive 원문 HTML, JPEG 8개 목록과 첫 JPEG 실제 다운로드·열람 성공. 원본 제목의 기관 익명 표기 보존, 공개 게시물 여부 입증 불가로 원문 및 사진 재게시하지 않음.",
+      "sourceInventoryNote": "첫 JPEG는 달콤한 무한상상 배경 앞 공연자 단독 장면, 날짜 노출 없음. 구글 포토 권한 문제 아님. 원본 보존; 같은 회차에 독립 전문 안내 대체."
     },
     {
       "id": "223407119944",
@@ -1191,6 +1193,23 @@
       "publicationDate": "2026-12-29",
       "photoVerification": "텍스트 전문 안내 예외 적용. 실제 사진 및 AI 이미지 미사용.",
       "verificationNote": "main 6개 파일 재조회 일치, BlogPosting canonical 및 고유 ID 확인, 사이트맵 고유 URL 57개. 공식 HTTPS 및 github.io 본문과 목록 외부 웹 조회 오류, 공개 검증 미완료. 기존 검증 대기 8편도 재조회 오류. 동해 오전 회차 관리대장 published 기록 확인 및 main 목록 존재 확인; 재발행 금지."
+    },
+    {
+      "id": "guide-school-inclusive-performance-accessibility-v1",
+      "title": "학교 마술공연 섭외 — 장애학생과 함께 관람하는 무대 준비 방법",
+      "scheduled": "12/29 18:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "targetUrl": "https://asinmagic.co.kr/posts/school-inclusive-performance-accessibility-guide.html",
+      "photoCount": 0,
+      "sourceReferences": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-16-pyeongtaek-disability-center-magic-show.html",
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20251111&lsiSeq=279699",
+        "https://www.nise.go.kr/field/page/vol129/sub_2_06.html"
+      ],
+      "editorialNote": "신규 독립 전문 안내. 장애학생의 접근성과 의사소통, 감각 자극 사전 안내에 초점. 장애인회관 후기와 별개이며 해당 학교 공연 시행 실적 또는 지원 서비스 제공을 단정하지 않음. 사진 없는 전문 안내 허용 규정 적용.",
+      "searchPlanningNote": "12/29 Slack 검색기획 원글 및 답글 6개 확인. 교육 키워드 2→3월 상대지수 상승은 참고, 섭외 수요로 해석하지 않음. 학년별 학교폭력 예방 주제는 당일 이미 반영되어 제외. 연관검색어 미확인, 자동완성·유입은 팀 보고치로만 참고. 네이버 신규 다롱이 참여 소재와 차별화."
     }
   ]
 }

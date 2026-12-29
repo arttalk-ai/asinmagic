@@ -1169,7 +1169,7 @@
       "id": "guide-school-violence-grade-planning-v1",
       "title": "학교폭력 예방교육 복화술 공연 — 초등학교 학년별 섭외 준비사항",
       "scheduled": "12/29 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224118796947",
       "targetUrl": "https://asinmagic.co.kr/posts/school-violence-prevention-grade-planning-guide.html",
@@ -1184,7 +1184,13 @@
         "guide-school-violence-ventriloquism-v1",
         "guide-school-booking-checklist-v1"
       ],
-      "editorialNote": "공연 후기 원본 공개 검증 실패로 예외 규정에 따른 텍스트 전문 안내. 기존 일반 예방 메시지와 달리 학년별 교육 목표·통합/분리 편성·교사 전달사항 및 관람환경에 초점. Slack 검색기획 12/29 스레드: 2025.12~2026.11 상대지수 중 2→3월 학교폭력 예방교육 8→26, 복화술 24→33(팀 보고, 직접 재측정 아님); 연관검색어 미확인, 자동완성 복화술 인형 등, 12/28 조회 18·검색유입 7. 검색 관심을 계약수로 해석하지 않음. 네이버 수줍은 아이 참여 글과 차별화. 실제 공연 대사나 성과 주장 없음."
+      "editorialNote": "공연 후기 원본 공개 검증 실패로 예외 규정에 따른 텍스트 전문 안내. 기존 일반 예방 메시지와 달리 학년별 교육 목표·통합/분리 편성·교사 전달사항 및 관람환경에 초점. Slack 검색기획 12/29 스레드: 2025.12~2026.11 상대지수 중 2→3월 학교폭력 예방교육 8→26, 복화술 24→33(팀 보고, 직접 재측정 아님); 연관검색어 미확인, 자동완성 복화술 인형 등, 12/28 조회 18·검색유입 7. 검색 관심을 계약수로 해석하지 않음. 네이버 수줍은 아이 참여 글과 차별화. 실제 공연 대사나 성과 주장 없음.",
+      "mainCommit": "94d123ec70ba7d08292b62b7b29c331bee50b2db",
+      "publishedTitle": "학교폭력 예방교육 복화술 공연 — 초등학교 학년별 섭외 준비사항",
+      "publishedUrl": "https://asinmagic.co.kr/posts/school-violence-prevention-grade-planning-guide.html",
+      "publicationDate": "2026-12-29",
+      "photoVerification": "텍스트 전문 안내 예외 적용. 실제 사진 및 AI 이미지 미사용.",
+      "verificationNote": "main 6개 파일 재조회 일치, BlogPosting canonical 및 고유 ID 확인, 사이트맵 고유 URL 57개. 공식 HTTPS 및 github.io 본문과 목록 외부 웹 조회 오류, 공개 검증 미완료. 기존 검증 대기 8편도 재조회 오류. 동해 오전 회차 관리대장 published 기록 확인 및 main 목록 존재 확인; 재발행 금지."
     }
   ]
 }

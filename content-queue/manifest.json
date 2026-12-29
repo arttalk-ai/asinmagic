@@ -347,12 +347,28 @@
     {
       "id": "223444641749",
       "source": "https://blog.naver.com/soopsoc/223444641749",
-      "title": "동해 도서관 독서권장 매직쇼 — 신비한 도서관 다락방",
+      "title": "동해 바닷가 도서관 독서권장 매직쇼 — 신비한 도서관 다락방",
       "scheduled": "12/29 09:00",
-      "status": "source_failed",
-      "failureReason": "2026-12-29 오전: content-queue source.json HTTP 404, 미발행 ready 원본 없음. Drive 원문 및 JPEG 6개 목록, 첫 JPEG 실제 다운로드·열람 확인. 원래 네이버 공개 여부와 사진 재사용 적합성을 확인하지 못해 공연 사례 발행 보류. 대체 후보도 공개 적합성 미확인. 신규 main 발행 없음.",
-      "sourceInventoryNote": "동해 망상해뜰책뜰/바닷가작은도서관 독서권장 공연 원문에서 마술 체험 기록 확인. 첫 사진은 어린이와 보호자 객석으로 관객 식별 가능성 있어 공개 제외. 행사 공지(https://www.welfarehello.com/community/hometownNews/망상해뜰책뜰-신비한-마술-공연-보러-오세요--aad25255-e7be-42e6-ba81-ee13b51ae82f)는 아신매직 편성 근거이며 실제 사진 공개 허가 아님. 공지 시간과 원문 공연 시간 상이하여 공연 길이 단정 금지. 원본 보존.",
-      "verificationNote": "2026-12-29 오전 공식 도메인 게시물 목록 및 기존 검증 대기 8개 URL 직접 웹 조회 Internal Error, github.io 목록도 접근 불가, curl DNS 해석 실패. 공개 완료 추가 집계 없음."
+      "status": "deployed_pending_verification",
+      "sourceInventoryNote": "공개 네이버 목록의 원문 제목 및 게시글 ID 223444641749 확인 기록, 동일 ID Drive 백업 원문 및 사진 확인. 사용자 공개 원본 재사용 명시 승인. 공연 현장과 어린이·가족 객석 뒷모습 중심 사진 2장을 원본 그대로 사용. 행사 시간·객석 인원·정확한 공연일 단정 제외.",
+      "verificationNote": "12/29 오전 보류 회차 재실행. main 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 일치, JPEG 2개 SHA 일치, sitemap 고유 URL 56개. 공식 HTTPS 본문·목록·사진 공개 조회 오류로 실제 공개 화면 미확인. 재발행 금지, 추후 검증.",
+      "contentType": "case",
+      "targetUrl": "https://asinmagic.co.kr/posts/2026-12-29-donghae-library-magic-show.html",
+      "publishedUrl": "https://asinmagic.co.kr/posts/2026-12-29-donghae-library-magic-show.html",
+      "publicationDate": "2026-12-29",
+      "photoCount": 2,
+      "photoBlobs": [
+        {
+          "path": "assets/posts/2026-12-29-donghae-library-1.jpg",
+          "sha": "45403bad5e2145a8f7065109cbf52dfd92c65361"
+        },
+        {
+          "path": "assets/posts/2026-12-29-donghae-library-2.jpg",
+          "sha": "eb10829a858555335f1ba731592aba46be142665"
+        }
+      ],
+      "mainCommit": "6152b0a305e7a45374e04ef25d69cbb190494ce5",
+      "photoVerification": "동일 원문 백업 JPEG 2장 다운로드 및 직접 열람, 날짜 노출 없음. main 이미지 SHA 일치."
     },
     {
       "id": "224118796947",

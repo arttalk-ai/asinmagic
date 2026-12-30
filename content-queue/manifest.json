@@ -411,7 +411,9 @@
       "source": "https://blog.naver.com/soopsoc/223388726038",
       "title": "천안 유치원 마술공연 — 유아 문화예술체험",
       "scheduled": "12/30 18:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-30 18시 content-queue source.json 404, 미발행 ready 항목 없음. 네이버 공개 원본 조회 제한 및 별도 검색에서도 동일 게시물 공개 확인 불가.",
+      "sourceInventoryNote": "Drive 원문 실제 열람, JPEG 5개 목록 확인, 첫 JPEG 직접 열람(실내 매직쇼 무대, 객석 뒷모습 및 일부 얼굴 블러, 행사 연도 노출 없음). 원본의 공개 여부는 확인되지 않아 사진 및 기관명 미사용. 원본 보존."
     },
     {
       "id": "223408760073",
@@ -1283,6 +1285,25 @@
       "publicationDate": "2026-12-30",
       "photoVerification": "텍스트 전문 안내 예외 적용. 실제 사진 0장, AI 이미지 미사용.",
       "verificationNote": "main ref 반영 성공, 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 일치. BlogPosting 및 canonical, 고유 ID, sitemap 고유 URL 60개 확인. 공식 HTTPS와 github.io 새 글 및 목록 웹 조회 오류, curl 두 호스트 DNS 해석 실패. 기존 공개 대기 11개 공식 URL도 웹 조회 오류. 신규 push workflow 조회 0건. 실제 공개·모바일·색인 미확인, 재발행 금지."
+    },
+    {
+      "id": "guide-preschool-repeat-visit-program-v1",
+      "title": "유치원 마술공연 재초청 — 처음 보는 아이와 다시 보는 아이를 위한 구성",
+      "scheduled": "12/30 18:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223388726038",
+      "photoCount": 0,
+      "editorialNote": "공연 사례 우선 검토했으나 네이버 공개 원본 및 이미 검증된 미발행 자료 미확보. 재초청 시 공연 구성의 연속성과 변화에 초점을 맞추며 기존 유아 자발적 참여 안내와 차별화. 특정 기관 방문 기록으로 표기하지 않음. 검색팀 12/29·12/30 스레드 읽음; 신규 실측 미확인, 자동완성·실제유입은 전일 자료만 참고, 해당 주제에 검색량 수치 주장하지 않음.",
+      "references": [
+        "https://asinmagic.co.kr/posts/preschool-ventriloquism-participation-guide.html",
+        "https://asinmagic.co.kr/programs.html",
+        "https://artpieent.com/artists/profile/asinmagic-ventriloquist"
+      ],
+      "relatedContentIds": [
+        "guide-preschool-ventriloquism-participation-v1"
+      ],
+      "targetUrl": "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html"
     }
   ]
 }

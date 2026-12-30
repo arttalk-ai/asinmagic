@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://asinmagic.co.kr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://asinmagic.co.kr/posts/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -218,4 +218,8 @@
   <url><loc>https://asinmagic.co.kr/posts/2026-12-29-donghae-library-magic-show.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://asinmagic.co.kr/posts/school-violence-prevention-grade-planning-guide.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://asinmagic.co.kr/posts/school-inclusive-performance-accessibility-guide.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
 </urlset>

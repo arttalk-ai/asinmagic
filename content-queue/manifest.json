@@ -393,7 +393,9 @@
       "source": "https://blog.naver.com/soopsoc/223407119944",
       "title": "대전학생교육문화원 도서관 마술공연 — 어린이 독서문화 프로그램",
       "scheduled": "12/30 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-30 09시: content-queue source.json 404, 미발행 ready 원본 없음. 네이버 PC·모바일 직접 조회 오류, 제목·ID 검색에서 공개 원문 확인 불가. Drive 백업 원문과 JPEG 6개 목록 및 첫 JPEG 직접 열람 성공. 원문 공개 여부 및 사진의 공개 적합성 미확인, 미사용 보존.",
+      "sourceInventoryNote": "첫 JPEG는 신비한 도서관 다락방 무대와 공연자, 관객 뒤쪽. 사진에서 행사 날짜 없음. 백업 원문에 주최·장소 및 구체적 공연 에피소드가 있으나 독립 확인되지 않아 공개 실적으로 사용하지 않음."
     },
     {
       "id": "223481911337",
@@ -1217,6 +1219,33 @@
       "deploymentRunUrl": "https://github.com/arttalk-ai/asinmagic/actions/runs/52487859946",
       "deploymentStatus": "in_progress",
       "deploymentConclusion": null
+    },
+    {
+      "id": "guide-library-show-host-handover-v1",
+      "title": "도서관 마술공연 진행 실무 — 사서와 공연자의 시작·종료 신호 및 역할 분담",
+      "scheduled": "12/30 09:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223407119944",
+      "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
+      "photoCount": 0,
+      "references": [
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-jangseong-central-library.html",
+        "https://asinmagic.co.kr/posts/library-magic-show-venue-preparation.html",
+        "https://asinmagic.co.kr/posts/library-show-to-reading-guide.html",
+        "https://asinmagic.co.kr/posts/2026-12-29-donghae-library-magic-show.html"
+      ],
+      "relatedSourceIds": [
+        "223716385788",
+        "223444641749"
+      ],
+      "relatedContentIds": [
+        "guide-library-performance-space-v1",
+        "guide-library-show-to-reading-v1"
+      ],
+      "editorialNote": "실제 공연 원본 공개 확인 불가로 전문 안내 예외 적용. 기존 시설 체크리스트·독서 연계 및 네이버 관객 안내 문구와 달리 사서·공연자 간 운영권 인계, 시작·종료 신호와 역할표 중심. 실제 공연 대사·결과 주장 없음.",
+      "searchPlanningNote": "12/30 Slack 검색기획 최신 답글 확인. 최근 12개 완료월 데이터랩 금일 추출 미지원, 연관검색어·자동완성 별도 미확인, 크리에이터 어드바이저 트렌드·실제 유입 미확인. 학년별 가이드는 이미 발행, 도서관 운영 질문 채택하되 네이버 관객 안내 원고와 차별화. 검색량을 계약수로 해석하지 않음."
     }
   ]
 }

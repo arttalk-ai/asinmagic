@@ -1224,7 +1224,7 @@
       "id": "guide-library-show-host-handover-v1",
       "title": "도서관 마술공연 진행 실무 — 사서와 공연자의 시작·종료 신호 및 역할 분담",
       "scheduled": "12/30 09:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223407119944",
       "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
@@ -1245,7 +1245,13 @@
         "guide-library-show-to-reading-v1"
       ],
       "editorialNote": "실제 공연 원본 공개 확인 불가로 전문 안내 예외 적용. 기존 시설 체크리스트·독서 연계 및 네이버 관객 안내 문구와 달리 사서·공연자 간 운영권 인계, 시작·종료 신호와 역할표 중심. 실제 공연 대사·결과 주장 없음.",
-      "searchPlanningNote": "12/30 Slack 검색기획 최신 답글 확인. 최근 12개 완료월 데이터랩 금일 추출 미지원, 연관검색어·자동완성 별도 미확인, 크리에이터 어드바이저 트렌드·실제 유입 미확인. 학년별 가이드는 이미 발행, 도서관 운영 질문 채택하되 네이버 관객 안내 원고와 차별화. 검색량을 계약수로 해석하지 않음."
+      "searchPlanningNote": "12/30 Slack 검색기획 최신 답글 확인. 최근 12개 완료월 데이터랩 금일 추출 미지원, 연관검색어·자동완성 별도 미확인, 크리에이터 어드바이저 트렌드·실제 유입 미확인. 학년별 가이드는 이미 발행, 도서관 운영 질문 채택하되 네이버 관객 안내 원고와 차별화. 검색량을 계약수로 해석하지 않음.",
+      "mainCommit": "5fe500da833dac05c68483c59978d010f7a9c982",
+      "publishedTitle": "도서관 마술공연 진행 실무 — 사서와 공연자의 시작·종료 신호 및 역할 분담",
+      "publishedUrl": "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
+      "publicationDate": "2026-12-30",
+      "photoVerification": "텍스트 전문 안내 예외 적용, 사진 0장, AI 이미지 미사용.",
+      "verificationNote": "12/30 09시 main 커밋 및 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 정상. JSON-LD 및 canonical, 고유 ID, 사이트맵 59 URL(중복 0) 확인. 공식 HTTPS 및 github.io 새 글·목록 공개 조회 오류, 직접 curl DNS 해석 실패. 기존 10편 공개 URL 재조회도 오류. 신규 push workflow 조회 0건. 실제 공개 및 색인 미확인, 재발행 금지."
     }
   ]
 }

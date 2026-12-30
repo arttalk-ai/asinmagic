@@ -1259,7 +1259,7 @@
       "id": "guide-heritage-night-walking-performance-v1",
       "title": "문화유산 야행 공연 기획 — 이동형 역사 탐방과 마술 무대 연결하기",
       "scheduled": "12/30 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223481911337",
       "targetUrl": "https://asinmagic.co.kr/posts/heritage-night-walking-performance-guide.html",
@@ -1276,7 +1276,13 @@
         "223481911337"
       ],
       "editorialNote": "공개 보도와 공식 프로그램에 근거한 별도 전문 안내. 평택야행 실제 기획 사례와 새 행사의 제안 운영 방식을 구분. 기존 축제 개막식·부스 편성과 지역 설화 콘텐츠 안내와 달리 이동형 문화유산 탐방에서 공연 합류·관람 동선·장소 보존 중심. 사진 없는 전문 안내 예외 적용.",
-      "searchPlanningNote": "12/30 Slack 검색기획 스레드 최신 답글까지 확인. 금일 데이터랩 최근 12개월 수치, 연관검색어 및 자동완성 각각, 크리에이터 어드바이저 트렌드 및 soopsoc 유입 각각 미확인. 학교 학년별 가이드는 이미 발행; 도서관 안내 문구는 오늘 오전 글 및 네이버 초안과 겹쳐 제외. 예정 평택야행의 공공 보도 근거를 활용한 담당자 질문 채택. 검색량을 계약으로 해석하지 않음."
+      "searchPlanningNote": "12/30 Slack 검색기획 스레드 최신 답글까지 확인. 금일 데이터랩 최근 12개월 수치, 연관검색어 및 자동완성 각각, 크리에이터 어드바이저 트렌드 및 soopsoc 유입 각각 미확인. 학교 학년별 가이드는 이미 발행; 도서관 안내 문구는 오늘 오전 글 및 네이버 초안과 겹쳐 제외. 예정 평택야행의 공공 보도 근거를 활용한 담당자 질문 채택. 검색량을 계약으로 해석하지 않음.",
+      "mainCommit": "287c9c20cc6dc01adf9ece5769af621962ce8d82",
+      "publishedTitle": "문화유산 야행 공연 기획 — 이동형 역사 탐방과 마술 무대 연결하기",
+      "publishedUrl": "https://asinmagic.co.kr/posts/heritage-night-walking-performance-guide.html",
+      "publicationDate": "2026-12-30",
+      "photoVerification": "텍스트 전문 안내 예외 적용. 실제 사진 0장, AI 이미지 미사용.",
+      "verificationNote": "main ref 반영 성공, 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 일치. BlogPosting 및 canonical, 고유 ID, sitemap 고유 URL 60개 확인. 공식 HTTPS와 github.io 새 글 및 목록 웹 조회 오류, curl 두 호스트 DNS 해석 실패. 기존 공개 대기 11개 공식 URL도 웹 조회 오류. 신규 push workflow 조회 0건. 실제 공개·모바일·색인 미확인, 재발행 금지."
     }
   ]
 }

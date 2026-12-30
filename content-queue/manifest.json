@@ -1290,7 +1290,7 @@
       "id": "guide-preschool-repeat-visit-program-v1",
       "title": "유치원 마술공연 재초청 — 처음 보는 아이와 다시 보는 아이를 위한 구성",
       "scheduled": "12/30 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223388726038",
       "photoCount": 0,
@@ -1303,7 +1303,14 @@
       "relatedContentIds": [
         "guide-preschool-ventriloquism-participation-v1"
       ],
-      "targetUrl": "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html"
+      "targetUrl": "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html",
+      "mainCommit": "45a674885db70aa652651b66b4572e2b71474340",
+      "publishedTitle": "유치원 마술공연 재초청 — 처음 보는 아이와 다시 보는 아이를 위한 구성",
+      "publishedUrl": "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html",
+      "publicationDate": "2026-12-30T18:01:00+09:00",
+      "deploymentStatus": "unconfirmed",
+      "verificationNote": "main 6개 경로 재조회 일치, BlogPosting JSON 파싱 및 제목, 사이트맵 61/61 고유 URL 확인. GitHub push workflow run 조회 0건(배포 실행 여부 미확인). 공식 도메인 및 github.io 공개 페이지 웹 조회 실패, 직접 GET DNS 해석 오류. 실제 공개 검증 대기, 재발행 금지.",
+      "photoVerification": "전문 안내 0장. 미검증 원본 사진 미사용, AI 이미지 없음."
     }
   ]
 }

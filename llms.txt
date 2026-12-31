@@ -29,6 +29,8 @@
 - [K-MAGIC FESTA 아신매직 매직 페스타](https://asinmagic.co.kr/festival.html): 고창 매직페스티벌 2회(2022·2023), 인천 K-매직 페스타(2024), 부안 매직페스타(2025). 제2회 고창 5분 만에 전석 매진, 부안 하루 만에 전석 매진.
 
 ## 주요 페이지
+- [도서관주간 마술공연 신청 관리 — 가족 동반 정원과 대기자 운영 방법](https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html): 도서관주간 가족 마술공연을 준비하는 사서를 위해 실제 관람 인원 산정, 보호자 동반 신청, 대기자 연락, 현장 접수와 체험 소품 수량을 정리합니다.
+
 - [유치원 마술공연 재초청 — 처음 보는 아이와 다시 보는 아이를 위한 구성](https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html): 유치원과 어린이집에서 마술사를 다시 초청할 때 첫 관람과 재관람 어린이를 함께 고려해 익숙한 요소와 새로운 연출, 교사와의 사전 협의를 구성하는 방법을 안내합니다.
 
 - [문화유산 야행 공연 기획 — 이동형 역사 탐방과 마술 무대 연결하기](https://asinmagic.co.kr/posts/heritage-night-walking-performance-guide.html): 문화유산 야행을 준비하는 축제 담당자를 위해 역사 탐방 코스, 이동 관객과 현장 관객의 합류, 마술·복화술 무대의 배치와 문화유산 보호 협의 사항을 정리합니다.

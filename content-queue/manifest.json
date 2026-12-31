@@ -429,7 +429,9 @@
       "source": "https://blog.naver.com/soopsoc/224329975164",
       "title": "평택 모락모락 아나바다 장터 — 생활문화행사 공연 및 운영 기록",
       "scheduled": "12/31 13:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-31 13시: content-queue source.json 404, 미발행 ready 원본 없음. 네이버 PC·모바일 공개 원본 조회 실패, 공개 검색에서 해당 장터 원본 미발견. Drive 원문 본문 및 JPEG 4개 목록, 첫 JPEG 직접 열람 완료. 공개 게시 이력 확인 불가로 사진 재게시 보류.",
+      "sourceInventoryNote": "백업 원문은 '다시 피어나는 온기' 아나바다 소축제의 가족 마술공연 기록. 첫 JPEG는 야외 링마술과 객석 뒤쪽, 행사 배너 포함. 원문 및 사진은 main에 복사하지 않음."
     },
     {
       "id": "223388724780",
@@ -1334,6 +1336,23 @@
       "publicationDate": "2026-12-31",
       "mainCommit": "bb3c3d1ea5fdd52f6bc59c0620297c58fa823e31",
       "verificationNote": "main 6개 파일 재조회 및 신규 URL/제목/자기 canonical/고유 ID/BlogPosting 확인, 사이트맵 62 고유 URL. 공식 HTTPS 및 github.io 신규 본문, 목록 공개 조회 오류. push 워크플로 조회 0건으로 배포 완료 미확인. 실제 공개 검증 대기; 재발행 금지.\n2026-12-31 KST 공식 HTTPS 공개 본문 및 공개 목록 등재 확인. canonical, description, BlogPosting/BreadcrumbList 파싱 확인. 검색 색인 여부는 별도."
+    },
+    {
+      "id": "guide-community-market-drop-in-magic-v1",
+      "title": "아나바다 장터 마술공연 기획 — 관객이 오가는 소규모 야외 무대 운영",
+      "scheduled": "12/31 13:00",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "224329975164",
+      "photoCount": 0,
+      "targetUrl": "https://asinmagic.co.kr/posts/community-market-drop-in-magic-guide.html",
+      "sourceReferences": [
+        "https://ggc.ggcf.kr/p/5fd0794a9ef4e904ace684dc",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/festival-family-magic-show-program-planning.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-asan-childrens-day.html"
+      ],
+      "editorialNote": "검색팀 12/29~31 스레드 직접 확인. 데이터랩 12개월 신규 수치·연관검색어·자동완성·실제 유입 미확인, 12/29 수치는 과거 참고로만 유지. 학교 학년별 및 과학 관찰 주제 중복 제외. 장터 수시 유입 관객의 독립 장면 구성, 관람 구역과 부스 흐름, 회차 간 초기화에 집중하여 기존 축제 일반 편성·야행 이동형 안내와 차별화. 경기문화재단 공개 거리공연 기록을 별개 사례로 인용, 장터 공연 사실이나 반응을 주장하지 않음. 사진 없는 전문 안내 예외."
     }
   ]
 }

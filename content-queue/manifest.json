@@ -1366,7 +1366,7 @@
       "id": "guide-preschool-graduation-ceremony-magic-v1",
       "title": "어린이집 졸업식 마술공연 기획 — 수료식 순서와 축하 무대를 연결하는 방법",
       "scheduled": "12/31 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223388724780",
       "photoCount": 0,
@@ -1377,7 +1377,13 @@
         "https://asinmagic.co.kr/posts/preschool-ventriloquism-participation-guide.html",
         "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html"
       ],
-      "editorialNote": "공연 후기 원본 미검증으로 사진 없는 전문 안내 예외 적용. 졸업식의 공식 순서와 축하 공연의 인계, 보호자 관람, 졸업생 자발적 참여와 촬영 협의 중심. 특정 기관 방문·공연 사실 및 반응 주장 없음. Slack 12/29~31 검색기획 스레드 확인, 최신 데이터랩·연관검색어·자동완성·트렌드·실제 유입 각각 미확인. 기존 학년별·과학 관찰·네이버 공연 후 질문과 중복 제외; 졸업식 운영 질문 채택. 검색량과 계약수 구별."
+      "editorialNote": "공연 후기 원본 미검증으로 사진 없는 전문 안내 예외 적용. 졸업식의 공식 순서와 축하 공연의 인계, 보호자 관람, 졸업생 자발적 참여와 촬영 협의 중심. 특정 기관 방문·공연 사실 및 반응 주장 없음. Slack 12/29~31 검색기획 스레드 확인, 최신 데이터랩·연관검색어·자동완성·트렌드·실제 유입 각각 미확인. 기존 학년별·과학 관찰·네이버 공연 후 질문과 중복 제외; 졸업식 운영 질문 채택. 검색량과 계약수 구별.",
+      "mainCommit": "d774ae7c0eb73fe3495246e3884fe2a6b7fe589f",
+      "publishedTitle": "어린이집 졸업식 마술공연 기획 — 수료식 순서와 축하 무대를 연결하는 방법",
+      "publishedUrl": "https://asinmagic.co.kr/posts/preschool-graduation-ceremony-magic-guide.html",
+      "publicationDate": "2026-12-31",
+      "photoVerification": "전문 안내 예외 0장, 미확인 원본 및 AI 이미지 사용하지 않음.",
+      "verificationNote": "main 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회, BlogPosting/BreadcrumbList 파싱, 자기 canonical 및 고유 ID 확인, 사이트맵 64개 고유 URL. push workflow 조회 0건. 공식 HTTPS 및 github.io 새 글/목록 외부 웹 조회 오류; 직접 GET 사전 DNS 해석 실패. 공개 검증 미완료, 재발행 금지."
     }
   ]
 }

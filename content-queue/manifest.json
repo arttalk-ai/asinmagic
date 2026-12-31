@@ -420,7 +420,9 @@
       "source": "https://blog.naver.com/soopsoc/223408760073",
       "title": "삼천포도서관 도서관주간 특별행사 — 도서관 마술공연",
       "scheduled": "12/31 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2026-12-31 09시 source.json 404, 미발행 ready 원본 없음. 네이버 PC·모바일 공개 원문 열람 실패. 백업 원문·사진 목록·첫 JPEG 직접 확인했지만 공개 원본 일치 확인 불가.",
+      "sourceInventoryNote": "Drive 백업 원문에서 가족 관람 및 점핑완드 체험 기록 확인, JPEG 6개 목록 및 1번 JPEG 실제 열람(링 마술 무대, 관객 뒤쪽, 날짜 노출 없음). 사진 공개 재사용 적합성 미확인, 미사용 및 원본 보존. 대체 전문 안내 별도 ID."
     },
     {
       "id": "224329975164",
@@ -1311,6 +1313,23 @@
       "deploymentStatus": "unconfirmed",
       "verificationNote": "main 6개 경로 재조회 일치, BlogPosting JSON 파싱 및 제목, 사이트맵 61/61 고유 URL 확인. GitHub push workflow run 조회 0건(배포 실행 여부 미확인). 공식 도메인 및 github.io 공개 페이지 웹 조회 실패, 직접 GET DNS 해석 오류. 실제 공개 검증 대기, 재발행 금지.",
       "photoVerification": "전문 안내 0장. 미검증 원본 사진 미사용, AI 이미지 없음."
+    },
+    {
+      "id": "guide-library-event-registration-waitlist-v1",
+      "scheduled": "12/31 09:00",
+      "title": "도서관주간 마술공연 신청 관리 — 가족 동반 정원과 대기자 운영 방법",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "photoCount": 0,
+      "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html",
+      "sourceReferences": [
+        "https://scplib.gne.go.kr/menu.es?mid=a60604000000",
+        "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsDocNo=1769278&q_bbsSn=1509",
+        "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
+        "https://asinmagic.co.kr/posts/library-magic-show-venue-preparation.html",
+        "https://asinmagic.co.kr/posts/small-library-magic-workshop-program.html"
+      ],
+      "editorialNote": "12/31 검색팀 스레드 확인. 당일 데이터랩 수치·연관검색어·자동완성·실제 유입 미확인, 기존 과학 관찰 주제 중복 위험 제외. 도서관주간 가족 동반 정원·대기자 운영은 기존 공간·인계·체험 글과 차별화. 삼천포도서관 공식 시설 및 별도 독서의 달 행사 신청 근거만 활용, 해당 과거 공연이 이 운영법을 사용했다는 주장 금지. 사진 없는 전문 안내 예외."
     }
   ]
 }

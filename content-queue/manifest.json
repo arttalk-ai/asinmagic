@@ -1341,7 +1341,7 @@
       "id": "guide-community-market-drop-in-magic-v1",
       "title": "아나바다 장터 마술공연 기획 — 관객이 오가는 소규모 야외 무대 운영",
       "scheduled": "12/31 13:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224329975164",
       "photoCount": 0,
@@ -1352,7 +1352,14 @@
         "https://asinmagic.co.kr/posts/festival-family-magic-show-program-planning.html",
         "https://asinmagic.co.kr/posts/2026-12-19-asan-childrens-day.html"
       ],
-      "editorialNote": "검색팀 12/29~31 스레드 직접 확인. 데이터랩 12개월 신규 수치·연관검색어·자동완성·실제 유입 미확인, 12/29 수치는 과거 참고로만 유지. 학교 학년별 및 과학 관찰 주제 중복 제외. 장터 수시 유입 관객의 독립 장면 구성, 관람 구역과 부스 흐름, 회차 간 초기화에 집중하여 기존 축제 일반 편성·야행 이동형 안내와 차별화. 경기문화재단 공개 거리공연 기록을 별개 사례로 인용, 장터 공연 사실이나 반응을 주장하지 않음. 사진 없는 전문 안내 예외."
+      "editorialNote": "검색팀 12/29~31 스레드 직접 확인. 데이터랩 12개월 신규 수치·연관검색어·자동완성·실제 유입 미확인, 12/29 수치는 과거 참고로만 유지. 학교 학년별 및 과학 관찰 주제 중복 제외. 장터 수시 유입 관객의 독립 장면 구성, 관람 구역과 부스 흐름, 회차 간 초기화에 집중하여 기존 축제 일반 편성·야행 이동형 안내와 차별화. 경기문화재단 공개 거리공연 기록을 별개 사례로 인용, 장터 공연 사실이나 반응을 주장하지 않음. 사진 없는 전문 안내 예외.",
+      "mainCommit": "4ad00c0dd2dcb273b61f357a3105a015d31c2c1d",
+      "publishedTitle": "아나바다 장터 마술공연 기획 — 관객이 오가는 소규모 야외 무대 운영",
+      "publishedUrl": "https://asinmagic.co.kr/posts/community-market-drop-in-magic-guide.html",
+      "publicationDate": "2026-12-31",
+      "deploymentStatus": "unconfirmed",
+      "verificationNote": "main 6개 파일 실제 재조회, 자기 canonical 및 BlogPosting JSON, 고유 ID, 사이트맵 63개 고유 URL 검증. GitHub push workflow 0건 조회. 공식 HTTPS 및 github.io 공개 페이지 웹 조회 실패, 직접 GET도 실행 환경 DNS 해석 실패(HTTP 000). 실제 공개 검증 미완료, 재발행 금지.",
+      "photoVerification": "전문 안내 0장, 공개 적합성 미확인 사진 및 AI 생성 이미지 미사용."
     }
   ]
 }

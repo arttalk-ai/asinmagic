@@ -1230,7 +1230,7 @@
       "id": "guide-library-show-host-handover-v1",
       "title": "도서관 마술공연 진행 실무 — 사서와 공연자의 시작·종료 신호 및 역할 분담",
       "scheduled": "12/30 09:00",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "replacesSlotOf": "223407119944",
       "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
@@ -1257,7 +1257,7 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/library-magic-show-host-handover-guide.html",
       "publicationDate": "2026-12-30",
       "photoVerification": "텍스트 전문 안내 예외 적용, 사진 0장, AI 이미지 미사용.",
-      "verificationNote": "12/30 09시 main 커밋 및 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 정상. JSON-LD 및 canonical, 고유 ID, 사이트맵 59 URL(중복 0) 확인. 공식 HTTPS 및 github.io 새 글·목록 공개 조회 오류, 직접 curl DNS 해석 실패. 기존 10편 공개 URL 재조회도 오류. 신규 push workflow 조회 0건. 실제 공개 및 색인 미확인, 재발행 금지."
+      "verificationNote": "12/30 09시 main 커밋 및 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회 정상. JSON-LD 및 canonical, 고유 ID, 사이트맵 59 URL(중복 0) 확인. 공식 HTTPS 및 github.io 새 글·목록 공개 조회 오류, 직접 curl DNS 해석 실패. 기존 10편 공개 URL 재조회도 오류. 신규 push workflow 조회 0건. 실제 공개 및 색인 미확인, 재발행 금지.\n2026-12-31 KST 공식 HTTPS 공개 본문 및 공개 목록 등재 확인. canonical, description, BlogPosting/BreadcrumbList 파싱 확인. 검색 색인 여부는 별도."
     },
     {
       "id": "guide-heritage-night-walking-performance-v1",
@@ -1318,7 +1318,7 @@
       "id": "guide-library-event-registration-waitlist-v1",
       "scheduled": "12/31 09:00",
       "title": "도서관주간 마술공연 신청 관리 — 가족 동반 정원과 대기자 운영 방법",
-      "status": "deployed_pending_verification",
+      "status": "published",
       "contentType": "professional_guide",
       "photoCount": 0,
       "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html",
@@ -1333,7 +1333,7 @@
       "publishedUrl": "https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html",
       "publicationDate": "2026-12-31",
       "mainCommit": "bb3c3d1ea5fdd52f6bc59c0620297c58fa823e31",
-      "verificationNote": "main 6개 파일 재조회 및 신규 URL/제목/자기 canonical/고유 ID/BlogPosting 확인, 사이트맵 62 고유 URL. 공식 HTTPS 및 github.io 신규 본문, 목록 공개 조회 오류. push 워크플로 조회 0건으로 배포 완료 미확인. 실제 공개 검증 대기; 재발행 금지."
+      "verificationNote": "main 6개 파일 재조회 및 신규 URL/제목/자기 canonical/고유 ID/BlogPosting 확인, 사이트맵 62 고유 URL. 공식 HTTPS 및 github.io 신규 본문, 목록 공개 조회 오류. push 워크플로 조회 0건으로 배포 완료 미확인. 실제 공개 검증 대기; 재발행 금지.\n2026-12-31 KST 공식 HTTPS 공개 본문 및 공개 목록 등재 확인. canonical, description, BlogPosting/BreadcrumbList 파싱 확인. 검색 색인 여부는 별도."
     }
   ]
 }

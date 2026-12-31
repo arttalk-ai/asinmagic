@@ -1318,7 +1318,7 @@
       "id": "guide-library-event-registration-waitlist-v1",
       "scheduled": "12/31 09:00",
       "title": "도서관주간 마술공연 신청 관리 — 가족 동반 정원과 대기자 운영 방법",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "photoCount": 0,
       "targetUrl": "https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html",
@@ -1329,7 +1329,11 @@
         "https://asinmagic.co.kr/posts/library-magic-show-venue-preparation.html",
         "https://asinmagic.co.kr/posts/small-library-magic-workshop-program.html"
       ],
-      "editorialNote": "12/31 검색팀 스레드 확인. 당일 데이터랩 수치·연관검색어·자동완성·실제 유입 미확인, 기존 과학 관찰 주제 중복 위험 제외. 도서관주간 가족 동반 정원·대기자 운영은 기존 공간·인계·체험 글과 차별화. 삼천포도서관 공식 시설 및 별도 독서의 달 행사 신청 근거만 활용, 해당 과거 공연이 이 운영법을 사용했다는 주장 금지. 사진 없는 전문 안내 예외."
+      "editorialNote": "12/31 검색팀 스레드 확인. 당일 데이터랩 수치·연관검색어·자동완성·실제 유입 미확인, 기존 과학 관찰 주제 중복 위험 제외. 도서관주간 가족 동반 정원·대기자 운영은 기존 공간·인계·체험 글과 차별화. 삼천포도서관 공식 시설 및 별도 독서의 달 행사 신청 근거만 활용, 해당 과거 공연이 이 운영법을 사용했다는 주장 금지. 사진 없는 전문 안내 예외.",
+      "publishedUrl": "https://asinmagic.co.kr/posts/library-magic-show-registration-waitlist-guide.html",
+      "publicationDate": "2026-12-31",
+      "mainCommit": "bb3c3d1ea5fdd52f6bc59c0620297c58fa823e31",
+      "verificationNote": "main 6개 파일 재조회 및 신규 URL/제목/자기 canonical/고유 ID/BlogPosting 확인, 사이트맵 62 고유 URL. 공식 HTTPS 및 github.io 신규 본문, 목록 공개 조회 오류. push 워크플로 조회 0건으로 배포 완료 미확인. 실제 공개 검증 대기; 재발행 금지."
     }
   ]
 }

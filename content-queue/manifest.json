@@ -1391,7 +1391,7 @@
       "id": "guide-preschool-new-term-magic-v1",
       "scheduled": "2027/1/1 09:00",
       "title": "어린이집 신학기 마술공연 준비 — 적응 중인 유아의 관람과 일과 운영",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223381392889",
       "photoCount": 0,
@@ -1402,7 +1402,13 @@
         "https://asinmagic.co.kr/posts/preschool-ventriloquism-participation-guide.html",
         "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html"
       ],
-      "editorialNote": "1/1 검색팀 최신 스레드 및 12/29~31 답글 확인. 최신 12개월 데이터랩 상대지수, 연관검색어, 자동완성, 어드바이저 트렌드 및 실제 유입 미측정. 기존 학년별 학교폭력 가이드 재작성 금지. 신학기 보육 일과, 반별 이동, 적응 중 관람 선택권과 교사 역할로 기존 졸업·재초청·참여 안내와 구분. 공개 프로필 및 기존 공식 프로그램 자료에 근거한 일반 운영 제안. 미확인 어린이집 실적·반응 및 비공개 사진 미사용."
+      "editorialNote": "1/1 검색팀 최신 스레드 및 12/29~31 답글 확인. 최신 12개월 데이터랩 상대지수, 연관검색어, 자동완성, 어드바이저 트렌드 및 실제 유입 미측정. 기존 학년별 학교폭력 가이드 재작성 금지. 신학기 보육 일과, 반별 이동, 적응 중 관람 선택권과 교사 역할로 기존 졸업·재초청·참여 안내와 구분. 공개 프로필 및 기존 공식 프로그램 자료에 근거한 일반 운영 제안. 미확인 어린이집 실적·반응 및 비공개 사진 미사용.",
+      "mainCommit": "6ba31b88ad939c2a46dac74f067f23fc05ce5e0b",
+      "publishedUrl": "https://asinmagic.co.kr/posts/preschool-new-term-magic-show-guide.html",
+      "publishedTitle": "어린이집 신학기 마술공연 준비 — 적응 중인 유아의 관람과 일과 운영",
+      "publicationDate": "2027-01-01",
+      "photoVerification": "전문 안내 예외 0장. 비공개 여부 미확인 사진 및 AI 이미지 미사용.",
+      "verificationNote": "main 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 실제 재조회, 자기 canonical 및 content-id, BlogPosting/BreadcrumbList JSON 파싱 확인, 사이트맵 65개 고유 URL. 공식 HTTPS와 github.io 본문 및 목록 웹 조회 오류, 직접 GET 양 호스트 DNS 해석 실패 HTTP 000. 공개 배포 미확인, 재발행 금지."
     }
   ]
 }

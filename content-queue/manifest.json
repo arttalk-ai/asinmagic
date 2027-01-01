@@ -446,7 +446,9 @@
       "source": "https://blog.naver.com/soopsoc/223381392889",
       "title": "천안 시립어린이집 마술공연 — 어린이 문화예술 프로그램",
       "scheduled": "2027/1/1 09:00",
-      "status": "pending"
+      "status": "source_failed",
+      "failureReason": "2027-01-01 오전 source.json 404, sources 디렉터리의 6개는 모두 기존 발행 원본. 네이버 공개 원본 직접 접근 오류/robots 제한. Drive 원문 HTML 실제 열람 및 JPEG 6개 목록, 첫 JPEG 실제 다운로드·열람 확인. 공개 원본 일치 확인 불가; 사진 미사용, 원본 보존.",
+      "sourceInventoryNote": "첫 JPEG: 실내 링마술과 객석 뒤쪽, 일부 얼굴 식별 우려. 원문 신학기 관련 경험은 공개 사례로 단정하지 않음. 별도 전문 안내 배정."
     },
     {
       "id": "223388723634",
@@ -1384,6 +1386,23 @@
       "publicationDate": "2026-12-31",
       "photoVerification": "전문 안내 예외 0장, 미확인 원본 및 AI 이미지 사용하지 않음.",
       "verificationNote": "main 신규 본문·홈·목록·sitemap·RSS·llms 6개 파일 재조회, BlogPosting/BreadcrumbList 파싱, 자기 canonical 및 고유 ID 확인, 사이트맵 64개 고유 URL. push workflow 조회 0건. 공식 HTTPS 및 github.io 새 글/목록 외부 웹 조회 오류; 직접 GET 사전 DNS 해석 실패. 공개 검증 미완료, 재발행 금지."
+    },
+    {
+      "id": "guide-preschool-new-term-magic-v1",
+      "scheduled": "2027/1/1 09:00",
+      "title": "어린이집 신학기 마술공연 준비 — 적응 중인 유아의 관람과 일과 운영",
+      "status": "draft_ready",
+      "contentType": "professional_guide",
+      "replacesSlotOf": "223381392889",
+      "photoCount": 0,
+      "targetUrl": "https://asinmagic.co.kr/posts/preschool-new-term-magic-show-guide.html",
+      "sourceReferences": [
+        "https://artpieent.com/artists/profile/asinmagic-ventriloquist",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/preschool-ventriloquism-participation-guide.html",
+        "https://asinmagic.co.kr/posts/preschool-repeat-visit-magic-show-guide.html"
+      ],
+      "editorialNote": "1/1 검색팀 최신 스레드 및 12/29~31 답글 확인. 최신 12개월 데이터랩 상대지수, 연관검색어, 자동완성, 어드바이저 트렌드 및 실제 유입 미측정. 기존 학년별 학교폭력 가이드 재작성 금지. 신학기 보육 일과, 반별 이동, 적응 중 관람 선택권과 교사 역할로 기존 졸업·재초청·참여 안내와 구분. 공개 프로필 및 기존 공식 프로그램 자료에 근거한 일반 운영 제안. 미확인 어린이집 실적·반응 및 비공개 사진 미사용."
     }
   ]
 }

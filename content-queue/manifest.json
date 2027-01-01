@@ -1446,7 +1446,7 @@
       "id": "guide-outdoor-magic-rain-contingency-v1",
       "title": "야외 축제 마술공연 우천 대비 — 공연 중단과 실내 대체 무대 준비",
       "scheduled": "2027/1/1 18:00",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "224142413263",
       "photoCount": 0,
@@ -1459,7 +1459,13 @@
         "https://asinmagic.co.kr/posts/festival-family-magic-show-program-planning.html"
       ],
       "editorialNote": "1/1 검색팀 최신 및 12/29~31 스레드 확인. 최신 12개월 데이터랩, 연관검색어, 자동완성, 트렌드, 실제 유입 각각 미측정. 학교 학년별 및 혼합학년 질문 중복 제외. 우천 시 공연 여부 판단과 실내 전환 실무에 집중, 기존 축제 일반 편성·장터·야행과 구별. 공연안전지원센터 공개 페이지와 경기문화재단 공개 기록을 별개 근거로 사용. 원본 미확인 사진 및 영상 미사용; 특정 우천 공연 실적 주장 없음.",
-      "photoVerification": "전문 안내 예외 0장. 날짜 포스터 및 공개 미확인 공연 사진 제외. AI 이미지 없음."
+      "photoVerification": "전문 안내 예외 0장. 날짜 포스터 및 공개 미확인 공연 사진 제외. AI 이미지 없음.",
+      "mainCommit": "99861f6afc5d7581ec1837131374185704ed7552",
+      "publishedTitle": "야외 축제 마술공연 우천 대비 — 공연 중단과 실내 대체 무대 준비",
+      "publishedUrl": "https://asinmagic.co.kr/posts/outdoor-magic-rain-contingency-guide.html",
+      "publicationDate": "2027-01-01",
+      "deploymentStatus": "unconfirmed",
+      "verificationNote": "main head 및 신규 본문·홈·목록·사이트맵·RSS·llms 6개 파일 재조회, 자기 canonical·content-id·BlogPosting/BreadcrumbList 확인, 본문 사진 0장, 사이트맵 67/67 고유 URL. 공식 HTTPS 및 github.io 본문·목록 외부 웹 조회 실패, 직접 GET 양 호스트 DNS 해석 실패 HTTP 000. 공개 검증 보류, 재발행 금지."
     }
   ]
 }

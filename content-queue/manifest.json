@@ -1417,7 +1417,7 @@
       "id": "guide-school-gym-speech-soundcheck-v1",
       "scheduled": "2027/1/1 13:00",
       "title": "초등학교 체육관 복화술 공연 음향 점검 — 학생에게 대사가 또렷하게 들리는지 확인하는 방법",
-      "status": "draft_ready",
+      "status": "deployed_pending_verification",
       "contentType": "professional_guide",
       "replacesSlotOf": "223388723634",
       "photoCount": 0,
@@ -1433,7 +1433,13 @@
         "guide-school-booking-checklist-v1"
       ],
       "editorialNote": "검색팀 12/29~1/1 스레드 확인. 최신 12개월 데이터랩 상대지수·연관검색어·자동완성·트렌드·실제 유입 미측정. 기존 학년별 안내와 일반 섭외 체크리스트 중복 제외. 대사 전달을 위한 객석 위치별 사운드체크와 음악 균형, 무선 마이크 대체 절차에 집중. 특정 공연에서 이 방법을 실시했다는 주장 없음. 사진 없는 전문 안내 예외.",
-      "photoVerification": "미확인 원본 사진 미사용, AI 생성 없음."
+      "photoVerification": "미확인 원본 사진 미사용, AI 생성 없음.",
+      "mainCommit": "0aafc183939d51748777a78c8fdad7eefec972c5",
+      "publishedTitle": "초등학교 체육관 복화술 공연 음향 점검 — 학생에게 대사가 또렷하게 들리는지 확인하는 방법",
+      "publishedUrl": "https://asinmagic.co.kr/posts/school-gym-ventriloquism-soundcheck-guide.html",
+      "publicationDate": "2027-01-01",
+      "deploymentStatus": "unconfirmed",
+      "verificationNote": "main 6개 파일 재조회, 신규 고유 ID·canonical·BlogPosting/BreadcrumbList JSON 파싱, 사이트맵 66/66 URL 확인. 공식 HTTPS·github.io 본문 및 목록 웹 접근 오류; 직접 GET 모두 DNS 해석 실패 HTTP 000. 실제 공개 검증 보류, 재발행 금지."
     }
   ]
 }

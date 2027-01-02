@@ -1466,6 +1466,31 @@
       "publicationDate": "2027-01-01",
       "deploymentStatus": "unconfirmed",
       "verificationNote": "main head 및 신규 본문·홈·목록·사이트맵·RSS·llms 6개 파일 재조회, 자기 canonical·content-id·BlogPosting/BreadcrumbList 확인, 본문 사진 0장, 사이트맵 67/67 고유 URL. 공식 HTTPS 및 github.io 본문·목록 외부 웹 조회 실패, 직접 GET 양 호스트 DNS 해석 실패 HTTP 000. 공개 검증 보류, 재발행 금지."
+    },
+    {
+      "id": "guide-welfare-center-intergenerational-magic-v1",
+      "title": "복지관 가족 마술공연 섭외 — 어린이와 어르신이 함께 즐기는 문화행사 구성",
+      "scheduled": "2027/1/2 09:00",
+      "runScope": "daily_after_2027-01-02",
+      "contentType": "professional_guide",
+      "status": "deployed_pending_verification",
+      "photoCount": 0,
+      "publicationDate": "2027-01-02",
+      "publishedUrl": "https://asinmagic.co.kr/posts/welfare-center-intergenerational-magic-guide.html",
+      "mainCommit": "f07947bb5fee4277943064746b65c09fbee04580",
+      "sourceReferences": [
+        "https://www.acwc.or.kr/main/sub.html?Mode=view&bCate=&boardID=www21&key=&keyfield=&num=226&page=20",
+        "https://asinmagic.co.kr/programs.html",
+        "https://asinmagic.co.kr/posts/2026-12-19-gyeonggi-gwangju-senior-magic-show.html",
+        "https://asinmagic.co.kr/posts/magic-ventriloquism-concert-program.html"
+      ],
+      "relatedContentIds": [
+        "224329977047",
+        "program-magic-ventriloquism-concert-v1"
+      ],
+      "editorialNote": "1/2 검색기획 원글과 최신 10개 답글 확인. 2026.01~12 데이터랩 상대지수, 연관검색어, 자동완성, 어드바이저 트렌드 및 실제 유입 각각 미확인. 학교 학년별·관람지원 주제와 중복 제외, 복지관 세대 통합 공연의 담당자 질문으로 독립 기획. 안성종합사회복지관 공개 기록과 공식 프로그램 자료 근거. 이천 마장도서관 후보 223716363082 Drive 원문·JPEG 6개 목록, 실제 3번 JPEG 열람 확인하였으나 네이버 PC·모바일 공개 원본 접근 실패로 사용하지 않음. 준비된 queue 6개 원본은 기발행, ready 없음. 전문 안내 예외 0장, AI 생성 없음. 집중 발행 44편과 별도 집계.",
+      "verificationNote": "main 6개 파일 읽기 재검증, BlogPosting JSON 파싱, 고유 ID 및 canonical, sitemap 68/68 고유 URL 확인. push workflow 조회 0건. 공식 HTTPS·github.io 본문 및 목록 웹 접근 오류, 사전 직접 GET DNS 해석 실패. 공개 배포 미확인, 재발행 금지.",
+      "deploymentStatus": "unconfirmed"
     }
   ]
 }
